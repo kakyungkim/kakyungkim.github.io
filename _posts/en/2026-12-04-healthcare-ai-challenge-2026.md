@@ -77,4 +77,8 @@ YBS, the grand prize team, combined clinical data, MRI and genetics to identify 
   <figcaption>The bronze award and my team nameplate at the November 20 ceremony.</figcaption>
 </figure>
 
+## Testing the same question in a real cohort
+
+I would like to follow people who were free of hypertension when they had their first MRI. My first question for the organizers is whether researchers can access a cohort that links those scans to subsequent hypertension diagnoses. If the data and follow-up are available, I plan to specify the brain regions and minimum gain in advance, then compare eight-year predictions from clinical data alone with predictions that also use MRI.
+
 My thanks to the judges, the Korea National Institute of Health and the Korean Society for Bioinformatics. In my next post I’ll return to GIW, where I gave our PseudoLab AutoBioX talk on single-cell modeling and contributed to our joint poster on pathology images.
