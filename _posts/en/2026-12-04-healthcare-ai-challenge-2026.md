@@ -18,9 +18,11 @@ header:
 
 {% include lang-switch.html %}
 
-In 10,000 synthetic records, adding regional brain volumes to clinical data raised the AUC for identifying existing hypertension from 0.761 to 0.803. In a separate cohort of 616 people initially free of hypertension, adding MRI fell short of the gain I had set as meaningful for predicting new cases within eight years.
+You have two brain scans from the same person. At the first visit, they were free of hypertension. A second scan was taken years later, at visit five. If your task were to identify who had hypertension at visit five, which scan would you choose?
 
-A glance out the window tells you whether it is raining. Deciding whether to pack an umbrella for tomorrow means making a forecast from what you know today. The challenge organizers had used disease status at the visit when generating the MRI volumes. That made me wonder what a model was picking up. Could it also find clues to future hypertension in a scan taken before the condition developed?
+In an exploratory analysis for the final, I compared the two scans in 455 people in the challenge’s synthetic data. I used AUC to measure how often the model ranked someone with hypertension above someone without it. The first scan gave an AUC of 0.5455 and the fifth-visit scan an AUC of 0.6336. The later scan ranked people better in this sample, although the difference was uncertain once I accounted for refitting the model. Think of checking the rain through a window. Deciding whether to pack an umbrella for tomorrow takes a forecast based on what you know today.
+
+At the final, I asked those two questions separately. In 10,000 synthetic records, adding regional brain volumes to clinical data raised the AUC for identifying existing hypertension from 0.761 to 0.803. In a separate cohort of 616 people initially free of hypertension, adding MRI fell short of my prespecified gain for predicting new cases within eight years.
 
 At the KNIH-KSBi Joint Healthcare AI Challenge final on November 17, a judge asked how I had chosen the brain regions in my model. My project, MoDelta, audits synthetic data before researchers use them for a particular task. For this analysis, I had used volumes from across the brain. Would regions associated with hypertension tell a different story? I entered the competition on my own as Team Modarit and received a bronze award on November 20. That question gave me an analysis to do after the event.
 
@@ -42,7 +44,7 @@ The cohorts had no participants in common. The follow-up cohort had no genetic d
 
 ## MRI and genetics in same-visit hypertension detection
 
-AUC measures how often a model ranks a randomly chosen case above a randomly chosen non-case. A value of 0.8 corresponds to the correct order in about eight of ten pairs. Counting correct individual diagnoses would also require a decision threshold.
+AUC measures how often a model ranks a randomly chosen case above a randomly chosen non-case. Random rankings average 0.5. A value of 0.8 corresponds to the correct order in about eight of ten pairs. Counting correct individual diagnoses would also require a decision threshold.
 
 I removed blood pressure and other variables used to define the outcome from the clinical inputs. Across five repeats of five-fold cross-validation, clinical variables alone gave an AUC of 0.761. Adding regional MRI volumes raised it to 0.803. In an exploratory extension after I had fixed the main analysis plan, adding genetic data brought it to 0.819. A second question from the judges concerned that last increment. It measured how much genetics contributed to identifying **current** hypertension.
 
@@ -55,6 +57,18 @@ Before the analysis, I had set an AUC increase of 0.01 as the smallest gain that
 ![Current hypertension AUC with clinical data, MRI and genetics was 0.761, 0.803 and 0.819 as inputs were added. For eight-year incidence, the refitted 95% interval for adding MRI was -0.039 to +0.003, below the prespecified gain of +0.01.](/assets/images/posts/healthcare-ai-challenge-2026/hypertension-mri-en.png)
 
 In panel A, points farther to the right indicate better discrimination at the visit. In panel B, the orange dashed line marks the gain I had set as meaningful. The first two rows give two intervals for the same comparison. The first resamples the evaluation observations while keeping the fitted predictions fixed. The second also refits the model. I used the second interval for the conclusion because it captures variation that matters if another sample is used to train the model.
+
+## Could the sample have missed a weak signal?
+
+I put a signal of known strength into the imaging data and counted how often the same analysis found it. After 25 repeats at each signal strength, I estimated that the imaging-only AUC needed to detect the signal about eight times out of ten was 0.666. The study could still have missed a weaker signal.
+
+## Comparing the results in the MoDelta app
+
+Open the Results dashboard. On the left are the models for identifying hypertension at the visit. On the right are the models for predicting new cases within eight years. Compare the clinical-only row with the clinical-plus-MRI row in each panel. Farther down, the detection-limit graph shows how often the analysis picked up signals of different strengths. On the Risk calculator tab, you can change hypothetical measurements to see how the model fitted to the synthetic cohort responds. It has not been validated for clinical use.
+
+![MoDelta results dashboard comparing model AUCs and their intervals for hypertension at the visit (left) and incident hypertension over eight years (right).](/assets/images/posts/healthcare-ai-challenge-2026/modelta-dashboard-en.png)
+
+[Open the MoDelta results dashboard](/modelta/?lang=en#dashboard)
 
 ## The judge’s question about hypertension-related brain regions
 
@@ -70,7 +84,11 @@ If I were handing these data to another researcher, I would tell them which ques
 
 ## Questions from two other award-winning teams
 
-YBS, the grand prize team, combined clinical data, MRI and genetics to identify hypertension at the visit. For 10-year incidence, they evaluated a clinical risk score separately. The gold award team, Cell to Brain (CTB), asked who might benefit from an additional test. They simulated whether changing a management decision on the strength of the result could yield enough benefit to cover the cost of testing.
+YBS, the grand prize team, combined clinical data, MRI and genetics to identify hypertension at the visit. They separately used a clinical risk score to study who developed hypertension during follow-up. The gold award team, Cell to Brain (CTB), asked who might benefit from an additional test. They simulated whether changing a management decision on the strength of the result could yield enough benefit to cover the cost of testing.
+
+What I took from YBS was the importance of telling the audience exactly which data went into each forecast, especially when the time horizon changes. CTB started with the decision a test might change. Looking back, I would open my own talk by asking what I would tell a researcher choosing data for an eight-year hypertension study.
+
+One part of MoDelta I would keep is deciding in advance how much of a gain would justify adding MRI. With that threshold and the signal-injection experiment, I could explain both the size of gain our results placed out of reach and the weaker signals a sample like ours could miss.
 
 <figure>
   <img src="/assets/images/posts/healthcare-ai-challenge-2026/modarit-bronze.jpg" alt="Bronze award certificate beside the MODARIT team nameplate." loading="lazy">
