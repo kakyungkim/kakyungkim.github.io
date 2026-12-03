@@ -20,7 +20,14 @@ header:
 
 In 10,000 synthetic records, adding regional brain volumes to clinical data raised the AUC for identifying existing hypertension from 0.761 to 0.803. In a separate cohort of 616 people initially free of hypertension, adding MRI fell short of the gain I had set as meaningful for predicting new cases within eight years.
 
+A glance out the window tells you whether it is raining. Deciding whether to pack an umbrella for tomorrow means making a forecast from what you know today. The challenge organizers had used disease status at the visit when generating the MRI volumes. That made me wonder what a model was picking up. Could it also find clues to future hypertension in a scan taken before the condition developed?
+
 At the KNIH-KSBi Joint Healthcare AI Challenge final on November 17, a judge asked how I had chosen the brain regions in my model. My project, MoDelta, audits synthetic data before researchers use them for a particular task. For this analysis, I had used volumes from across the brain. Would regions associated with hypertension tell a different story? I entered the competition on my own as Team Modarit and received a bronze award on November 20. That question gave me an analysis to do after the event.
+
+<figure>
+  <img src="/assets/images/posts/healthcare-ai-challenge-2026/giw-venue.jpg" alt="GIW 2026 program board at Yonsei University showing the November 17 Healthcare AI Challenge session." loading="lazy">
+  <figcaption>The GIW program at Yonsei University on November 17, the day of the challenge final.</figcaption>
+</figure>
 
 ## How current disease status enters synthetic brain MRI
 
@@ -47,7 +54,7 @@ Before the analysis, I had set an AUC increase of 0.01 as the smallest gain that
 
 ![Current hypertension AUC with clinical data, MRI and genetics was 0.761, 0.803 and 0.819 as inputs were added. For eight-year incidence, the refitted 95% interval for adding MRI was -0.039 to +0.003, below the prespecified gain of +0.01.](/assets/images/posts/healthcare-ai-challenge-2026/hypertension-mri-en.png)
 
-The lower panel shows two intervals for the main comparison. The first resamples the evaluation observations while keeping the fitted predictions fixed. The second also refits the model. I used the second interval for the conclusion because it captures variation that matters if another sample is used to train the model.
+In panel A, points farther to the right indicate better discrimination at the visit. In panel B, the orange dashed line marks the gain I had set as meaningful. The first two rows give two intervals for the same comparison. The first resamples the evaluation observations while keeping the fitted predictions fixed. The second also refits the model. I used the second interval for the conclusion because it captures variation that matters if another sample is used to train the model.
 
 ## The judge’s question about hypertension-related brain regions
 
@@ -64,5 +71,10 @@ If I were handing these data to another researcher, I would tell them which ques
 ## Questions from two other award-winning teams
 
 YBS, the grand prize team, combined clinical data, MRI and genetics to identify hypertension at the visit. For 10-year incidence, they evaluated a clinical risk score separately. The gold award team, Cell to Brain (CTB), asked who might benefit from an additional test. They simulated whether changing a management decision on the strength of the result could yield enough benefit to cover the cost of testing.
+
+<figure>
+  <img src="/assets/images/posts/healthcare-ai-challenge-2026/modarit-bronze.jpg" alt="Bronze award certificate beside the MODARIT team nameplate." loading="lazy">
+  <figcaption>The bronze award and my team nameplate at the November 20 ceremony.</figcaption>
+</figure>
 
 My thanks to the judges, the Korea National Institute of Health and the Korean Society for Bioinformatics. In my next post I’ll return to GIW, where I gave our PseudoLab AutoBioX talk on single-cell modeling and contributed to our joint poster on pathology images.
