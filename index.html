@@ -175,11 +175,11 @@ sitemap: true
 
       <div>
         <div class="prose">
-          <p class="kr-only">컴퓨터공학을 전공하던 중 교양으로 들은 생물학이 재미있었습니다. 어학연수 중에 인간 유전체 초안이 완성됐다는 기사를 읽고 유전체 연구로 진로를 바꿨습니다.</p>
+          <p class="kr-only">컴퓨터공학을 전공하며 교양 수업에서 생물학을 접했습니다. 어학연수 중 인간 유전체 초안 발표 소식을 읽고, 유전체 분석에 컴퓨터가 어떻게 쓰이는지 조사해 수업에서 발표했습니다. 이후 생명과학 대학원에 진학했습니다.</p>
           <p class="kr-only">그 뒤 국립보건연구원과 대학, 병원 연구실을 거쳐 유전체 분석 기업과 진단 기업에서 일했습니다. 임상시험 결과를 분석해 제약사에 보고하고, 국책 유전체 사업에서는 여러 기관에서 받은 검체의 분석과 품질 관리를 이끌었습니다.</p>
           <p class="kr-only">최근에는 AI가 제안한 변이 해석이 인용한 논문과 맞는지, 분석 보고서의 수치가 원자료와 일치하는지 확인하는 도구를 만들고 있습니다.</p>
           
-          <p class="en-only">I was studying computer engineering when an elective got me interested in biology. During a language course abroad I read that the draft human genome was complete, and I switched to genomics.</p>
+          <p class="en-only">I took a biology elective as a computer engineering student. Later, while studying abroad, I read about the draft human genome and prepared a class presentation on how computers were used to analyze it. I went on to graduate study in life science.</p>
           <p class="en-only">Since then I have worked at a national research institute, university and hospital labs, a genomics company and a diagnostics company, turning clinical trial, diagnostic and national genomics data into reports and services.</p>
           <p class="en-only">I now build tools to check variant interpretations against the papers they cite and reported results against the underlying data.</p>
           
@@ -557,7 +557,7 @@ sitemap: true
         <span class="k">Hackathon · Agent</span>
         <span class="emo" aria-hidden="true">💊 </span><a class="n" href="https://flygate.kr/" rel="noopener">FlyGate</a>
         <p class="d">
-          <span class="kr-only">단백질과 약물의 결합 예측(FlyDiscovery)부터 시판 후 약물감시(FlyVigilance)까지, 에이전트의 결론을 근거와 대조하는 워크플로입니다. 저는 5명 팀을 이끌며 NeMo Agent Toolkit과 Nemotron으로 작성 에이전트와 검증 에이전트를 나눈 하네스, BioNeMo NIM과 DiffDock의 연결, OpenShell 샌드박스 정책과 평가 체계를 맡았습니다. 검증 단계는 일부러 심은 과잉해석 16건을 모두 반려했고 정상 사례 17건에서는 잘못 반려한 것이 없었습니다. 제가 구상한 PharmaSignal에서 출발했습니다.</span>
+          <span class="kr-only">단백질과 약물의 결합 예측(FlyDiscovery)부터 시판 후 약물감시(FlyVigilance)까지, AI가 낸 결론을 근거와 대조합니다. 저는 다섯 명으로 구성된 팀을 이끌었습니다. NeMo Agent Toolkit과 Nemotron으로 분석 초안을 작성하는 AI와 이를 검토하는 AI를 나누고, BioNeMo NIM과 DiffDock을 연결했습니다. OpenShell의 접근 권한과 평가 기준도 정했습니다. 검토용 AI는 평가 자료에 넣은 과잉 해석 16건을 모두 찾아냈고, 정상 사례 17건은 모두 통과시켰습니다. 제가 구상한 PharmaSignal에서 출발했습니다.</span>
           <span class="en-only">A workflow that checks an agent's conclusions against evidence, from protein-drug binding prediction (FlyDiscovery) to post-market pharmacovigilance (FlyVigilance). I led the five-person team; my part was the writer and critic agent harness on NeMo Agent Toolkit and Nemotron, wiring DiffDock in through BioNeMo NIM, the OpenShell sandbox policy, and the evaluation. The critic rejected all 16 planted overclaims and flagged none of 17 clean cases. It grew out of PharmaSignal, which I started.</span>
         </p>
         <span class="lk"><a href="https://flygate.kr/" rel="noopener">Live ↗</a><a href="https://github.com/Team-FlyGate/Project-FlyGate" rel="noopener">GitHub ↗</a></span>
@@ -583,7 +583,7 @@ sitemap: true
         <span class="k">In-house · Vision</span>
         <span class="emo" aria-hidden="true">🔍 </span><span class="n"><span class="kr-only">세포 이미지 판독 보조 모델</span><span class="en-only">Cell image review assistant</span></span>
         <p class="d">
-          <span class="kr-only">판독자의 판정 기록에서 세포 1,531개를 모아 학습한 모델입니다. 슬라이드 단위 교차검증에서 나온 일치도 kappa 0.910은 과대평가였고 검체 단위로 다시 나눠 누수를 막자 0.704로 내려갔습니다. 낮아진 값을 그대로 밝히고 사내에 배포했으며 확신도에 따라 사람이 먼저 볼 세포를 골라 줍니다. 학습은 GPU에서, 추론은 사내 CPU에서 돌아가도록 나눴습니다.</span>
+          <span class="kr-only">판독자의 판정 기록에서 세포 1,531개를 모아 학습한 모델입니다. 슬라이드 단위 교차검증에서 나온 일치도 kappa 0.910은 과대평가였고 검체 단위로 다시 나눠 누수를 막자 0.704로 내려갔습니다. 검체 단위 평가 결과를 명시해 모델을 사내에 배포했습니다. 모델은 판정이 불확실한 세포부터 검토하도록 순서를 제시합니다. 학습에는 GPU를, 사내 판독에는 CPU를 사용합니다.</span>
           <span class="en-only">A confidence-based triage model for cell image review, trained on 1,531 cells drawn from reader decisions. Slide-level cross-validation had inflated agreement to kappa 0.910; re-splitting at the specimen level to block leakage brought it down to 0.704, and that corrected figure is what shipped. It ranks cells by confidence so reviewers see the uncertain ones first. Training runs on GPU, inference on in-house CPU.</span>
         </p>
       </li>
@@ -626,7 +626,7 @@ sitemap: true
         <span class="k">Open source · MCP</span>
         <span class="emo" aria-hidden="true">🧰 </span><a class="n" href="https://github.com/kakyungkim/chillmcp" rel="noopener">ChillMCP</a>
         <p class="d">
-          <span class="kr-only">FastMCP로 만든 MCP 서버입니다. 모델이 호출하는 도구 12개와 대화형 프롬프트 5종을 내보내고 MIT 라이선스로 공개했습니다. SKT AI Summit Hackathon 2025 사전 미션으로 만들었습니다.</span>
+          <span class="kr-only">FastMCP로 만든 MCP 서버입니다. 모델이 사용할 수 있는 도구 12개와 대화형 프롬프트 5종을 MIT 라이선스로 공개했습니다. SKT AI Summit Hackathon 2025 사전 미션으로 만들었습니다.</span>
           <span class="en-only">An MCP server built with FastMCP. It exposes 12 model-callable tools and 5 interactive prompts, released under the MIT license. Built as the pre-task for the SKT AI Summit Hackathon 2025.</span>
         </p>
         <span class="lk"><a href="https://github.com/kakyungkim/chillmcp" rel="noopener">GitHub ↗</a></span>
