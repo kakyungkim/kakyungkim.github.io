@@ -6,6 +6,7 @@ lang: en
 ref: data-scientist-in-drug-development
 categories: [Life Science, Data Science]
 tags: [AI, Multi-omics, Clinical Research, Biomarkers, CTC, scRNA-seq]
+excerpt: "An introduction to circulating tumor cell and single-cell analyses for biomarker discovery and patient selection in clinical trials."
 permalink: /en/2025/09/02/clinical-research-and-data-science/
 ---
 

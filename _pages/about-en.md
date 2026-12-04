@@ -4,10 +4,7 @@ title: "About"
 author_profile: true
 ---
 
-I build AI agents for biomedical research and check how far their conclusions can be trusted. My
-background is bioinformatics and clinical genomics: multi-omics analysis, Phase 1 to 3 clinical trial
-data, and reports and services that go to clinicians and pharma clients. That work now runs through
-LLMs and agents. I work at Cytogen as Chief Researcher in the Diagnosis Division.
+I studied cancer genomes with hospital researchers and led oncology trial analyses for pharmaceutical companies. At Cytogen I ran liquid biopsy services based on circulating tumor cells and deployed an AI model to assist cell review. My recent work includes tools for checking AI-generated variant interpretations and analyses against their sources.
 
 ## 2026 highlights
 
@@ -16,7 +13,9 @@ LLMs and agents. I work at Cytogen as Chief Researcher in the Diagnosis Division
   adverse event review. The critic agent rejected all 16 planted overclaims and flagged none of 17
   clean cases.
 - **ML4H 2026 Findings:** first and corresponding author of a paper on a reliability map for per-gene
-  RNA velocity parameters. The same study is an oral talk at BIOINFO/GIW ISCB-Asia 2026 on November 18.
+  RNA velocity parameters. I presented the study at GIW on November 18.
+- **GIW computational pathology poster P-082.** As co-first authors, Geongyu Lee and I studied how often image predictions and molecular tests assigned cases to different treatment groups. Geongyu is the corresponding author. He discussed the poster with visitors on November 18, and I did so on November 19.
+- **15th 2026 Leica Symposium x K-BioX, December 2.** I presented a poster reviewing how site effects influence pathology model evaluation.
 
 ## My part on the NVIDIA AI stack
 
@@ -25,30 +24,28 @@ DiffDock docking in through BioNeMo NIM, and wrote the OpenShell policy that lim
 hosts the agents can reach. I earned NVIDIA Certified Associate: AI Model & Application Development
 in November 2026.
 
-## Current work
+## Research and development
 
 - Built a model that assists cell image review, deployed it in house, and documented where it
   applies and where it does not.
-- Designed, built, and now run four internal data tools together with the portal that ties them
+- Designed, built, and ran four internal data tools together with the portal that ties them
   together.
 - Leading two Pseudo Lab projects: AutoBioX, a multi-agent research harness, and Falsify, a benchmark
   that measures how well AI reviewers catch planted flaws in papers.
-- Presenting VeriVar, an LLM variant interpretation pipeline with citation checking, as a poster at
+- Presented VeriVar, an LLM variant interpretation pipeline with citation checking, as a poster at
   K-BioX Global Bio Innovation Summit 2026 in Chuncheon on November 14.
-- Speaking at AWS Community Day 2026 on November 22 about multi-agent workflows for biomedical
+- Spoke at AWS Community Day 2026 on November 22 about multi-agent workflows for biomedical
   research.
 
 ## What this blog covers
 
-How the tools and pipelines I build actually came together, how far models and benchmarks hold
-up once they are checked, what designing AI agent harnesses has taught me, and what I find when I
-re-measure the numbers a paper reports. Most posts go up in both Korean and English.
+I write about methods I use in pathology and genomics, findings I revisit during model validation, and questions raised at conferences. Most posts are available in Korean and English.
 
 ## Links and contact
 
 - One-page profile: [kakyungkim.github.io](/)
-- English CV: [KaKyung-Kim-CV.pdf](/assets/home/KaKyung-Kim-CV.pdf)
-- Korean CV: [KaKyung-Kim-CV_KR.pdf](/assets/home/KaKyung-Kim-CV_KR.pdf)
+- English CV: [KaKyung-Kim-CV.pdf](/assets/home/KaKyung-Kim-CV.pdf?v=20261204)
+- Korean CV: [KaKyung-Kim-CV_KR.pdf](/assets/home/KaKyung-Kim-CV_KR.pdf?v=20261204)
 - GitHub: [kakyungkim](https://github.com/kakyungkim)
 - LinkedIn: [kakyungkim](https://www.linkedin.com/in/kakyungkim/)
 - Google Scholar: [profile](https://scholar.google.com/citations?user=jSjoINAAAAAJ)

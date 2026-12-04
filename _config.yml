@@ -2,6 +2,7 @@ title: "Ka-Kyung Kim"
 subtitle: "Bioinformatics · Clinical Genomics · AI Agents"
 description: "Research notes on drug discovery and precision medicine: genomic analysis, AI model validation, and the LLM agent harnesses I build and check."
 locale: "en-US"
+timezone: "Asia/Seoul"
 url: "https://kakyungkim.github.io"
 og_image: "/assets/home/og-card.png"   # 링크 미리보기 기본 이미지. 없으면 카카오톡이 랜딩의 프로필 사진을 크게 띄운다
 repository: "kakyungkim/kakyungkim.github.io"
@@ -13,7 +14,7 @@ minimal_mistakes_skin: "air"   # default | air | aqua | contrast | dark | dirt |
 # --- Author profile (sidebar) ---
 author:
   name: "Ka-Kyung Kim"
-  bio: "Building AI agents for biomedical research and checking their conclusions. Chief Researcher, Diagnosis Division, Cytogen."
+  bio: "Clinical genomics, oncology trial analysis, liquid biopsy services, and biomedical AI."
   location: "Seoul, Korea"
   links:
     - label: "Email"

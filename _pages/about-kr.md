@@ -4,10 +4,7 @@ title: "소개"
 author_profile: true
 ---
 
-AI 에이전트로 의생명 연구를 자동화하고 에이전트가 내린 결론을 어디까지 믿을 수 있는지 검증합니다.
-생물정보학과 임상 유전체 분석에서 출발해 멀티오믹스 데이터와 임상시험 1상부터 3상까지의 데이터를
-다뤘고 그 결과를 의료진과 제약사가 쓰는 리포트와 서비스로 만들어 왔습니다. 지금은 이 일을 LLM과
-에이전트로 합니다. 싸이토젠 진단서비스팀에서 수석연구원으로 일하고 있습니다.
+병원 연구진과 암 유전체를 분석하고 제약사의 항암제 임상시험 분석을 이끌었습니다. 싸이토젠에서는 순환종양세포를 이용한 액체생검 서비스를 운영하고 암세포 판독을 돕는 AI 모델을 사내에 배포했습니다. 최근에는 AI가 작성한 변이 해석과 분석 결과를 원자료에 비추어 검토하는 도구를 만듭니다.
 
 ## 2026년 주요 성과
 
@@ -16,7 +13,9 @@ AI 에이전트로 의생명 연구를 자동화하고 에이전트가 내린 �
   만들었습니다. 검증 에이전트는 일부러 심은 과잉해석 16건을 모두 반려했고 정상 사례 17건에서는
   잘못 반려한 것이 없었습니다.
 - **ML4H 2026 Findings 채택:** 제1저자 겸 교신저자로 쓴 논문입니다. 유전자별 RNA velocity 파라미터의
-  신뢰도 지도를 다뤘으며 11월 18일 BIOINFO/GIW ISCB-Asia 2026에서 구두로도 발표합니다.
+  신뢰도 지도를 다뤘으며 11월 18일 BIOINFO/GIW ISCB-Asia 2026에서 구두로 발표했습니다.
+- **GIW 계산병리 포스터 P-082**. 조직 사진에서 예측한 값과 분자검사 실측값을 사용했을 때 치료군 배정이 얼마나 달라지는지 살폈습니다. 이건규 님과 제가 공동 제1저자이며 교신저자는 이건규 님입니다. 11월 18일에는 이건규 님이, 19일에는 제가 포스터 앞에서 관람객에게 설명했습니다.
+- **12월 2일 Leica Symposium x K-BioX**. 병리 모델의 평가에 병원별 영상 차이가 미치는 영향을 다룬 논문을 포스터로 소개했습니다.
 
 ## NVIDIA AI 스택에서 맡은 일
 
@@ -25,27 +24,25 @@ FlyGate에서 NeMo Agent Toolkit과 Nemotron으로 작성 에이전트와 검증
 네트워크를 정책으로 제한했습니다. 2026년 11월에 NVIDIA Certified Associate: AI Model & Application Development
 자격을 취득했습니다.
 
-## 지금 하는 일
+## 연구와 개발 경험
 
-- 세포 이미지 판독을 돕는 모델을 만들어 사내에 배포하고 적용 범위와 한계를 문서로 남깁니다.
-- 사내 데이터 도구 네 가지와 통합 포털을 기획하고 구현해 운영합니다.
+- 세포 이미지 판독을 돕는 모델을 만들어 사내에 배포하고 적용 범위와 한계를 문서로 남겼습니다.
+- 사내 데이터 도구 네 가지와 통합 포털을 기획하고 구현해 운영했습니다.
 - 가짜연구소에서 다중 에이전트 연구 하네스 AutoBioX와 AI 검토기가 논문 결함을 얼마나 찾아내는지
   측정하는 벤치마크 Falsify를 이끌고 있습니다.
 - 인용 검증을 갖춘 LLM 변이 해석 파이프라인 VeriVar를 11월 14일 춘천 K-BioX Global Bio Innovation
-  Summit 2026에서 포스터로 발표합니다.
-- 11월 22일 AWS Community Day 2026에서 의생명 연구의 자동화 멀티에이전트 워크플로를 발표합니다.
+  Summit 2026에서 포스터로 발표했습니다.
+- 11월 22일 AWS Community Day 2026에서 의생명 연구의 자동화 멀티에이전트 워크플로를 발표했습니다.
 
 ## 이 블로그의 주제
 
-직접 만든 도구와 파이프라인이 어떻게 만들어졌는지, 모델과 벤치마크를 어디까지 믿을 수 있는지
-검증한 기록, AI 에이전트 하네스를 설계하며 배운 것, 논문이 내놓은 수치를 직접 다시 측정한
-결과를 적습니다. 글은 되도록 국문과 영문으로 함께 올립니다.
+병리 영상과 유전체 분석에 쓴 방법, 모델 검증 과정에서 다시 살펴본 결과, 학회에서 나눈 질문을 기록합니다. 대부분의 글은 한국어와 영어로 읽을 수 있습니다.
 
 ## 링크와 연락처
 
 - 프로필 한 장 요약: [kakyungkim.github.io](/)
-- 국문 이력서: [KaKyung-Kim-CV_KR.pdf](/assets/home/KaKyung-Kim-CV_KR.pdf)
-- English CV: [KaKyung-Kim-CV.pdf](/assets/home/KaKyung-Kim-CV.pdf)
+- 국문 이력서: [KaKyung-Kim-CV_KR.pdf](/assets/home/KaKyung-Kim-CV_KR.pdf?v=20261204)
+- English CV: [KaKyung-Kim-CV.pdf](/assets/home/KaKyung-Kim-CV.pdf?v=20261204)
 - GitHub: [kakyungkim](https://github.com/kakyungkim)
 - LinkedIn: [kakyungkim](https://www.linkedin.com/in/kakyungkim/)
 - Google Scholar: [프로필](https://scholar.google.com/citations?user=jSjoINAAAAAJ)

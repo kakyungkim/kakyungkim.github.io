@@ -7,7 +7,7 @@ ref: remeasuring-a-papers-claim
 categories: [AI & Tooling]
 tags: [Claude Code, AI Agents, Literature Survey, Research Automation, GPTers]
 permalink: /en/2026/08/05/remeasuring-a-papers-claim/
-excerpt: "Can an LLM stand in for an expert judge? I tested it on public data, missed the target, and found the reason wasn't the model."
+excerpt: "Using expert assessments of research hypotheses and published drug experiments, I checked how closely AI rankings agreed with experimental results."
 ---
 
 {% include lang-switch.html %}

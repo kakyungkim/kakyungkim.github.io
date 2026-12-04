@@ -6,6 +6,7 @@ lang: kr
 ref: data-scientist-in-drug-development
 categories: [Life Science, Data Science]
 tags: [AI, Multi-omics, Clinical Research, Biomarkers, CTC, scRNA-seq]
+excerpt: "임상시험 환자를 선별하고 바이오마커를 찾는 데 쓰이는 순환종양세포 분석과 단일세포 분석을 소개합니다."
 permalink: /kr/2025/09/02/clinical-research-and-data-science/
 ---
 

@@ -5,7 +5,7 @@ layout: archive
 author_profile: true
 ---
 
-<p class="page__lead">What I build, how far I check it, and what the checking turns up. Bioinformatics, model validation, and AI agents.</p>
+<p class="page__lead">Notes on methods in clinical genomics and biomedical AI, model validation, and discussions at conferences.</p>
 
 {% assign featured = site.posts | where: "lang", "en" | where: "featured", true %}
 {% if featured.size > 0 %}

@@ -7,7 +7,7 @@ ref: remeasuring-a-papers-claim
 categories: [AI & Tooling]
 tags: [Claude Code, AI Agents, 논문서베이, 연구자동화, GPTers]
 permalink: /kr/2026/08/05/remeasuring-a-papers-claim/
-excerpt: "AI가 전문가 심판을 대신할 수 있는가. 공개 데이터로 재보니 목표치에 못 미쳤는데, 미달의 원인이 AI가 아니었습니다."
+excerpt: "전문가들이 채점한 연구 가설과 약물 실험 결과를 바탕으로, AI가 매긴 순위가 실제 실험값과 얼마나 일치하는지 확인했습니다."
 ---
 
 {% include lang-switch.html %}

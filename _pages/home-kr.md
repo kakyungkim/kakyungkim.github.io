@@ -5,7 +5,7 @@ layout: archive
 author_profile: true
 ---
 
-<p class="page__lead">무엇을 만들었고 어디까지 검증했는지, 그 과정에서 배운 것을 적습니다. 바이오인포매틱스, 모델 검증, AI 에이전트.</p>
+<p class="page__lead">임상 유전체와 의료 AI 연구에 쓴 분석법, 결과를 검증하며 발견한 점, 학회에서 나눈 질문을 기록합니다.</p>
 
 {% assign featured = site.posts | where: "lang", "kr" | where: "featured", true %}
 {% if featured.size > 0 %}
