@@ -14,7 +14,7 @@ minimal_mistakes_skin: "air"   # default | air | aqua | contrast | dark | dirt |
 # --- Author profile (sidebar) ---
 author:
   name: "Ka-Kyung Kim"
-  bio: "Clinical genomics, oncology trial analysis, liquid biopsy services, and biomedical AI."
+  bio: "Clinical genomics, oncology trial analysis, liquid biopsy services, and AI agents for drug development."
   location: "Seoul, Korea"
   links:
     - label: "Email"

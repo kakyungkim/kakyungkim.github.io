@@ -4,7 +4,7 @@ title: "About"
 author_profile: true
 ---
 
-I studied cancer genomes with hospital researchers and led oncology trial analyses for pharmaceutical companies. At Cytogen I ran liquid biopsy services based on circulating tumor cells and deployed an AI model to assist cell review. My recent work includes tools for checking AI-generated variant interpretations and analyses against their sources.
+I studied cancer genomes with hospital researchers and led oncology trial analyses for pharmaceutical companies. At Cytogen I ran liquid biopsy services based on circulating tumor cells and deployed an AI model to assist cell review. I also design AI agents for drug development. At FlyGate, I separated drafting from evidence review and tested whether the reviewing agent could detect overinterpretation.
 
 ## 2026 highlights
 
