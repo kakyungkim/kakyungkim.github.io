@@ -9,18 +9,15 @@ author_profile: true
 ## 2026년 주요 성과
 
 - **NVIDIA Agentic AI Hackathon 2026 1위:** 5명으로 꾸린 팀 [FlyGate](https://flygate.kr/)를 이끌었습니다.
-  단백질과 약물의 도킹부터 시판 후 이상사례 검토까지 잇는 에이전트 워크플로를 NVIDIA 스택으로
-  만들었습니다. 검증 에이전트는 일부러 심은 과잉해석 16건을 모두 반려했고 정상 사례 17건에서는
-  잘못 반려한 것이 없었습니다.
+  단백질과 약물의 결합 예측부터 시판 후 이상사례 검토까지, AI가 제시한 결과의 근거를 확인하는 시스템을 개발했습니다. 평가 자료에 넣은 과잉 해석 16건을 모두 찾아냈고 정상 사례 17건은 모두 통과시켰습니다.
 - **ML4H 2026 Findings 채택:** 제1저자 겸 교신저자로 쓴 논문입니다. 유전자별 RNA velocity 파라미터의
   신뢰도 지도를 다뤘으며 11월 18일 BIOINFO/GIW ISCB-Asia 2026에서 구두로 발표했습니다.
 - **GIW 계산병리 포스터 P-082**. 조직 사진에서 예측한 값과 분자검사 실측값을 사용했을 때 치료군 배정이 얼마나 달라지는지 살폈습니다. 이건규 님과 제가 공동 제1저자이며 교신저자는 이건규 님입니다. 11월 18일에는 이건규 님이, 19일에는 제가 포스터 앞에서 관람객에게 설명했습니다.
 - **12월 2일 Leica Symposium x K-BioX**. 병리 모델의 평가에 병원별 영상 차이가 미치는 영향을 다룬 논문을 포스터로 소개했습니다.
 
-## NVIDIA AI 스택에서 맡은 일
+## FlyGate 개발에서 맡은 역할
 
-FlyGate에서 NeMo Agent Toolkit과 Nemotron으로 작성 에이전트와 검증 에이전트를 나눈 하네스를
-만들었습니다. BioNeMo NIM으로 DiffDock 도킹을 연결했고 OpenShell로 에이전트가 접근하는 파일과
+FlyGate에서는 NeMo Agent Toolkit과 Nemotron으로 분석 초안을 작성하는 AI와 인용 근거를 검토하는 AI를 따로 설계했습니다. BioNeMo NIM으로 DiffDock 도킹을 연결했고 OpenShell로 에이전트가 접근하는 파일과
 네트워크를 정책으로 제한했습니다. 2026년 11월에 NVIDIA Certified Associate: AI Model & Application Development
 자격을 취득했습니다.
 
@@ -28,8 +25,7 @@ FlyGate에서 NeMo Agent Toolkit과 Nemotron으로 작성 에이전트와 검증
 
 - 세포 이미지 판독을 돕는 모델을 만들어 사내에 배포하고 적용 범위와 한계를 문서로 남겼습니다.
 - 사내 데이터 도구 네 가지와 통합 포털을 기획하고 구현해 운영했습니다.
-- 가짜연구소에서 다중 에이전트 연구 하네스 AutoBioX와 AI 검토기가 논문 결함을 얼마나 찾아내는지
-  측정하는 벤치마크 Falsify를 이끌고 있습니다.
+- 가짜연구소에서 AI가 연구 자료 준비와 분석, 원고 검토를 나눠 맡는 AutoBioX와 AI가 논문의 오류를 얼마나 잘 찾는지 평가하는 Falsify를 이끌고 있습니다.
 - 인용 검증을 갖춘 LLM 변이 해석 파이프라인 VeriVar를 11월 14일 춘천 K-BioX Global Bio Innovation
   Summit 2026에서 포스터로 발표했습니다.
 - 11월 22일 AWS Community Day 2026에서 의생명 연구의 자동화 멀티에이전트 워크플로를 발표했습니다.
