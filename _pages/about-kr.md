@@ -37,7 +37,7 @@ FlyGate에서는 NeMo Agent Toolkit과 Nemotron으로 분석 초안을 작성하
 ## 링크와 연락처
 
 - 프로필 한 장 요약: [kakyungkim.github.io](/)
-- 국문 이력서: [KaKyung-Kim-CV_KR.pdf](/assets/home/KaKyung-Kim-CV_KR.pdf?v=20261204)
+- 국문 이력서: [KaKyung-Kim-CV_KR.pdf](/assets/home/KaKyung-Kim-CV_KR.pdf?v=20261204b)
 - English CV: [KaKyung-Kim-CV.pdf](/assets/home/KaKyung-Kim-CV.pdf?v=20261204)
 - GitHub: [kakyungkim](https://github.com/kakyungkim)
 - LinkedIn: [kakyungkim](https://www.linkedin.com/in/kakyungkim/)

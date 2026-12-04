@@ -45,7 +45,7 @@ I write about methods I use in pathology and genomics, findings I revisit during
 
 - One-page profile: [kakyungkim.github.io](/)
 - English CV: [KaKyung-Kim-CV.pdf](/assets/home/KaKyung-Kim-CV.pdf?v=20261204)
-- Korean CV: [KaKyung-Kim-CV_KR.pdf](/assets/home/KaKyung-Kim-CV_KR.pdf?v=20261204)
+- Korean CV: [KaKyung-Kim-CV_KR.pdf](/assets/home/KaKyung-Kim-CV_KR.pdf?v=20261204b)
 - GitHub: [kakyungkim](https://github.com/kakyungkim)
 - LinkedIn: [kakyungkim](https://www.linkedin.com/in/kakyungkim/)
 - Google Scholar: [profile](https://scholar.google.com/citations?user=jSjoINAAAAAJ)
