@@ -187,8 +187,8 @@ html[data-lang="kr"] .hero__badge{font-size:0.8125rem}
 .facts ul{display:grid;grid-template-columns:repeat(4,1fr);column-gap:clamp(1rem,3vw,2.5rem)}
 .facts li{padding:calc(var(--unit)*2) 0;border-inline-start:1px solid var(--rule-soft);padding-inline-start:clamp(1rem,3vw,2.5rem)}
 .facts li:first-child{border-inline-start:0;padding-inline-start:0}
-.facts .n{display:block;font-size:clamp(1.375rem,1.1rem + 1.1vw,2rem);line-height:1;letter-spacing:-0.02em}
-.facts .l{display:block;margin-top:7px;font-family:var(--mono);font-size:0.625rem;letter-spacing:0.09em;text-transform:uppercase;color:var(--ink-3)}
+.facts .n{display:block;font-size:clamp(1.125rem,1rem + 0.7vw,1.5rem);line-height:1.25;letter-spacing:-0.02em}
+.facts .l{display:block;margin-top:7px;font-size:0.9375rem;line-height:1.5;color:var(--ink-2)}
 
 /* ============ sections ============ */
 .sec{padding-block:clamp(3rem,7vw,5.75rem);border-bottom:1px solid var(--rule)}
