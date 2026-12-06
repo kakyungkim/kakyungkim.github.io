@@ -7,7 +7,7 @@ ref: giw-pathology-poster
 categories: [Bioinformatics, Research & Community]
 tags: ["GIW 2026", "AutoBioX", "Computational Pathology", "H&E"]
 permalink: /kr/2026/12/06/giw-pathology-poster/
-excerpt: "GIW 2026 포스터 P-082에서 두경부암 HPV는 학습에 쓰지 않은 기관의 검체에서도 AUROC 0.959로 구별됐습니다. 한 환자에게서 슬라이드가 여러 장 나와 학회 뒤 유방암 환자 95명을 환자 단위로 다시 배정해 보니, 수용체 검사로 항HER2군에 해당한 13명이 영상 예측으로는 모두 내분비치료군에 들어갔습니다."
+excerpt: "GIW 2026 포스터 P-082에서 두경부암 HPV는 학습에 쓰지 않은 기관의 검체에서도 AUROC 0.959로 구별됐습니다. 학회 뒤 유방암 환자 95명을 환자 단위로 다시 배정해 보니 수용체 검사로 항HER2군에 해당한 13명이 영상 예측으로는 모두 내분비치료군에 들어갔습니다."
 header:
   teaser: /assets/images/posts/giw-pathology-poster/routing-kr.png
   og_image: /assets/images/posts/giw-pathology-poster/routing-kr.png
