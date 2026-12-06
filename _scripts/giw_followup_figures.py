@@ -46,8 +46,8 @@ for lang in ("kr", "en"):
     ko = lang == "kr"
     labels = ["내분비치료", "항HER2", "화학요법"] if ko else ["Endocrine", "Anti-HER2", "Chemotherapy"]
     fig = plt.figure(figsize=(10.0, 6.2), facecolor="#faf9f6")
-    fig.text(.055,.89,"조직 사진으로 배정하면 어느 군에 들어갈까?" if ko else
-             "Where do patients go under the image-based rule?", size=23, weight="bold", color=ink)
+    fig.text(.055,.89,"수용체 검사 기준군과 영상 예측 배정 비교" if ko else
+             "Reference receptor groups and image-based assignment", size=23, weight="bold", color=ink)
     fig.text(.055,.81, f'CPTAC-BRCA   /   {data["n_patients"]}명   /   환자별 평균 영상 점수' if ko else
              f'CPTAC-BRCA   /   {data["n_patients"]} patients   /   mean image score per patient',size=14,color=blue)
     ax = fig.add_axes([.23,.12,.71,.56])
