@@ -77,6 +77,33 @@ GIW 2026 포스터 P-082에서 저희는 다섯 암종의 조직 슬라이드를
 
 GINGER 포스터(P-280)에서는 조직에서 측정하지 않은 유전자의 발현을 단일세포 참조 자료로 추정했습니다. 어떤 세포를 참조 대상으로 고르느냐에 따라 추정값이 달라질 수 있어 참조 자료에 얼마나 의존하는지도 이야기를 나눴습니다. 저희 포스터에서는 사진이 분자검사를 얼마나 대신할 수 있는지 물었고 이 포스터에서는 다른 세포가 측정하지 못한 발현을 얼마나 잘 설명하는지 물었습니다. 두 대화를 마치고 나니 저희 자료에서도 예측 점수가 높은 환자보다 **두 측정 방법이 다른 결론을 내린 환자**부터 들여다보고 싶어졌습니다.
 
+<figure class="half">
+  <a href="/assets/images/posts/giw-pathology-poster/p083-exhibit.jpg"><img loading="lazy" width="960" height="1280" src="/assets/images/posts/giw-pathology-poster/p083-exhibit.jpg" alt="P-083 암육종 전사체 포스터"></a>
+  <a href="/assets/images/posts/giw-pathology-poster/p280-exhibit.jpg"><img loading="lazy" width="960" height="1280" src="/assets/images/posts/giw-pathology-poster/p280-exhibit.jpg" alt="P-280 GINGER 포스터"></a>
+  <figcaption>11월 19일 촬영한 P-083과 GINGER(P-280).</figcaption>
+</figure>
+
+## 전시장에서 본 수상 포스터와 후속 연구
+
+현장에서 찍은 포스터 사진을 다시 보면서, 저희 단일세포 연구(BIOP01)와 병리 영상 연구(BIOP02)를 이어 갈 때 참고하고 싶은 수상작 세 편을 골랐습니다.
+
+**P-271 · SSAF-T · BioNexus 우수 포스터상.** 부산대 Yuhui Jeong 님 연구팀은 공간 전사체에서 세포 경계를 먼저 그으면 경계 가까이 있는 RNA가 이웃 세포에 잘못 배정될 수 있다는 문제를 다뤘습니다. 연구팀은 공간 발현 패턴에서 세포 유형을 먼저 추정한 뒤 그 정보를 이용해 경계를 다시 잡았습니다. 포스터에서 같은 조직 부위에 두 방법의 결과를 나란히 놓은 그림을 볼 수 있습니다. 저희 유방암 자료에서도 슬라이드 전체의 HER2 점수가 낮을 때, 종양 부위에서도 점수가 낮은지 주변 조직을 함께 넣으면서 낮아졌는지 살펴보고 싶습니다. [SSAF-T 프리프린트](https://doi.org/10.64898/2026.11.05.764509)
+
+**P-336 · scDiSP · CSBJ 우수 포스터상.** 중앙대 Yonghee Kim 님과 Daewon Lee 님은 약물을 처리하기 전후에 서로 다른 세포를 측정한 자료로, 약물 처리 뒤 세포 집단의 발현 분포가 어떻게 달라질지 예측했습니다. BIOP01에서는 모델에 따라 유전자의 반응 순서가 달라졌습니다. 실제 시간대별로 채취한 약물 처리 자료가 있다면, 두 모델이 이른 반응을 예측한 유전자들이 첫 측정 시점부터 변하는지 비교해 볼 수 있겠습니다. 집단 평균에서 보인 변화가 일부 세포에만 나타났는지도 발현 분포에서 확인하고 싶습니다.
+
+**P-099 · SCOOP · CSBJ 우수 포스터상.** Wooseung Lee 님이 수상한 이 연구는 정상 세포의 염색질 접근성 지도와 종양 유전체의 돌연변이 분포를 대조해 암이 어느 세포에서 시작됐을지 추정했습니다. 소세포폐암에서는 기저세포가 후보로 나왔습니다. 저희에게 흥미로운 대목은 참조 자료의 선택입니다. BIOP01에서 염색질과 전사를 비교할 때도, BIOP02에서 영상에 잡힌 조직을 해석할 때도 여러 세포 상태가 한데 섞일 수 있습니다. 비슷한 세포끼리 나눠 분석해도 처음의 유전자 순위와 영상 점수가 유지되는지 확인해 보고 싶습니다. [SCOOP 논문](https://www.nature.com/articles/s41467-025-63957-3)
+
+<figure class="third">
+  <a href="/assets/images/posts/giw-pathology-poster/p271-exhibit.jpg"><img loading="lazy" width="960" height="1280" src="/assets/images/posts/giw-pathology-poster/p271-exhibit.jpg" alt="P-271 SSAF-T"></a>
+  <a href="/assets/images/posts/giw-pathology-poster/p336-exhibit.jpg"><img loading="lazy" width="960" height="1280" src="/assets/images/posts/giw-pathology-poster/p336-exhibit.jpg" alt="P-336 scDiSP"></a>
+  <a href="/assets/images/posts/giw-pathology-poster/p099-exhibit.jpg"><img loading="lazy" width="960" height="1280" src="/assets/images/posts/giw-pathology-poster/p099-exhibit.jpg" alt="P-099 SCOOP"></a>
+  <figcaption>11월 19일 전시 사진. 왼쪽부터 SSAF-T, scDiSP, SCOOP.</figcaption>
+</figure>
+
+### 먼저 해보고 싶은 분석
+
+두 프로젝트를 잇는 첫 분석으로는 같은 유방암 절편에서 종양 영역을 어디까지 포함하느냐에 따라 영상 점수가 얼마나 변하는지 보고 싶습니다. BIOP01에서 두 모델의 유전자 순위가 엇갈린 사례를 살폈듯, 여기서는 같은 환자의 절편에서 전체 조직과 종양 영역만 넣었을 때 HER2 예측이 달라지는 사례부터 볼 수 있습니다. Andersson 연구팀은 HER2 양성 환자 8명의 절편 36장에서 H&E 사진과 공간 발현량을 공개했고, 환자마다 한 절편에는 병리의가 조직 영역을 표시했습니다. 이 여덟 절편에서 같은 영상 모델로 두 점수를 구한 뒤, 차이가 큰 부위의 ERBB2 발현과 종양 세포 비중을 대조해 볼 수 있겠습니다. 이 자료로 살필 수 있는 것은 양성 종양 안에서 점수가 달라지는 이유입니다. 음성 환자까지 구별하는 성능이나 약물 반응 순서는 각각 별도 자료가 필요합니다. [연구 논문](https://www.nature.com/articles/s41467-021-26271-2) · [공개 영상과 공간 발현 자료](https://zenodo.org/records/4751624)
+
 ## 함께한 분들과 다음 글
 
 포스터를 함께 준비한 이건규 님과 논문을 함께 쓴 Sejin Park, Jaemyun Lyu, Jeong-Han Seo, 지용기 님께 감사드립니다. 이 연구는 과학기술정보통신부가 지원하는 Open Source AI·SW Developer and Community Support Program의 지원을 받아 가짜연구소 프로젝트로 진행했습니다. 포스터 앞에서 질문해 주시고 연구 이야기를 들려주신 분들께도 감사드립니다.

@@ -77,6 +77,33 @@ At P-083, the carcinosarcoma team described how little separation they saw in ge
 
 At the GINGER poster, P-280, the researchers used reference single-cell data to estimate expression for genes missing from a spatial assay. We discussed how the choice of reference cells might influence those estimates. Their study used other cells to fill a gap in a measurement. Ours used a tissue image to estimate a molecular result. After those two conversations, I want to look first at the patients in our own data for whom the two measurements point to different decisions.
 
+<figure class="half">
+  <a href="/assets/images/posts/giw-pathology-poster/p083-exhibit.jpg"><img loading="lazy" width="960" height="1280" src="/assets/images/posts/giw-pathology-poster/p083-exhibit.jpg" alt="P-083 carcinosarcoma transcriptomics poster"></a>
+  <a href="/assets/images/posts/giw-pathology-poster/p280-exhibit.jpg"><img loading="lazy" width="960" height="1280" src="/assets/images/posts/giw-pathology-poster/p280-exhibit.jpg" alt="P-280 GINGER poster"></a>
+  <figcaption>P-083 and GINGER (P-280), photographed on November 19.</figcaption>
+</figure>
+
+## Award-winning posters I want to follow up on
+
+Looking back through my photos from the poster hall, I picked three award winners to revisit alongside our single-cell project (BIOP01) and our pathology image study (BIOP02).
+
+**P-271 · SSAF-T · BioNexus Excellent Poster Award.** Yuhui Jeong and colleagues at Pusan National University examined what happens to transcripts near cell boundaries in spatial data. They inferred cell types from spatial expression first, then used those assignments to refine cell boundaries. Their poster placed the resulting maps side by side for the same field of tissue. That comparison suggests a check for our breast study: when a whole slide has a low HER2 score, does the tumor region also score low, or does the score drop when surrounding tissue is included? [SSAF-T preprint](https://doi.org/10.64898/2026.11.05.764509)
+
+**P-336 · scDiSP · CSBJ Excellent Poster Award.** Yonghee Kim and Daewon Lee at Chung-Ang University predicted how the distribution of expression across a cell population shifts after drug exposure, using different cells measured before and after treatment. In BIOP01, our models disagreed on which genes respond first. With a drug-perturbation time course, I would compare each model’s early-ranked genes with the changes already visible at the first measured time point. The distribution would also show whether a change in the population mean was confined to a subset of cells.
+
+**P-099 · SCOOP · CSBJ Excellent Poster Award.** Wooseung Lee received the award for work comparing chromatin accessibility in normal cells with mutation distributions in tumors to infer candidate cells of origin. Basal cells emerged as a candidate for small-cell lung cancer. My interest here is in the choice of reference cells. Both our chromatin–RNA comparisons and the tissue seen by our image model can mix different cell states. I would check which gene rankings and image scores hold up when we compare like cell populations. [SCOOP paper](https://www.nature.com/articles/s41467-025-63957-3)
+
+<figure class="third">
+  <a href="/assets/images/posts/giw-pathology-poster/p271-exhibit.jpg"><img loading="lazy" width="960" height="1280" src="/assets/images/posts/giw-pathology-poster/p271-exhibit.jpg" alt="P-271 SSAF-T"></a>
+  <a href="/assets/images/posts/giw-pathology-poster/p336-exhibit.jpg"><img loading="lazy" width="960" height="1280" src="/assets/images/posts/giw-pathology-poster/p336-exhibit.jpg" alt="P-336 scDiSP"></a>
+  <a href="/assets/images/posts/giw-pathology-poster/p099-exhibit.jpg"><img loading="lazy" width="960" height="1280" src="/assets/images/posts/giw-pathology-poster/p099-exhibit.jpg" alt="P-099 SCOOP"></a>
+  <figcaption>Posters photographed on November 19. From left: SSAF-T, scDiSP and SCOOP.</figcaption>
+</figure>
+
+### A first analysis across our two projects
+
+I would start by changing the amount of tumor tissue in view while keeping the patient, section and image model fixed. In BIOP01 we examined genes whose rankings disagreed between models. Here I would examine HER2 scores that disagree between a whole section and its tumor region. Andersson and colleagues released H&E images and spatial expression from 36 sections from eight HER2-positive breast cancer patients. A pathologist annotated tissue regions in one section per patient. In those eight annotated sections, we could compare whole-section and tumor-only scores, then inspect local ERBB2 expression and estimated tumor cell abundance where the scores diverge. This cohort could help explain score variation within positive tumors. Testing separation from negative cases would require negative tumors, and testing drug-response timing would require time-course measurements. [Study](https://www.nature.com/articles/s41467-021-26271-2) · [Images and spatial expression data](https://zenodo.org/records/4751624)
+
 ## Thanks and next post
 
 Thanks to Geongyu Lee and to my co-authors Sejin Park, Jaemyun Lyu, Jeong-Han Seo and Yong Gi Ji. This research was supported by the Open Source AI·SW Developer and Community Support Program funded by the Ministry of Science and ICT, Republic of Korea, and conducted as an independent Pseudo Lab project. Thanks also to everyone who stopped by the poster with questions and stories.
