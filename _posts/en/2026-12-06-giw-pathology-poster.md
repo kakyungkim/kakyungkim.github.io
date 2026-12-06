@@ -19,13 +19,21 @@ If a model can predict a molecular test result from a pathology slide, would usi
 
 HPV status in head and neck cancer was clearly separable from tissue images. Yet when we fed image predictions into the same routing rule for breast cancer, all 13 patients that receptor testing placed in the anti-HER2 group moved to the endocrine group. That gap is why we titled the poster “Predictability Is Not Substitutability.”
 
+## Poster, long abstract and code
+
+The long abstract we submitted and the analysis code are public. Click the poster below or open the PDF to read it at full size.
+
+[![The original GIW 2026 poster P-082: background and the cost-of-substitution definition at the top, a schematic of how a prediction error becomes a treatment-routing error in the middle, and the results table and breast routing-cost figure below.](/assets/images/posts/giw-pathology-poster/poster-p082.jpg)](/assets/decks/giw-pathology-poster/giw2026-p082-poster.pdf)
+
+[Open the poster PDF](/assets/decks/giw-pathology-poster/giw2026-p082-poster.pdf) · [Long abstract (Zenodo)](https://doi.org/10.5281/zenodo.24068874) · [Analysis code (GitHub)](https://github.com/Geongyu/predictability-substitutability)
+
 ## What a high score on a tissue image tells us
 
 An H&E stain shows the shapes of cells and the tissue around them. Sometimes those features carry a signal for a molecular marker. In head and neck cancer, our model distinguished HPV-positive from HPV-negative samples at held-out institutions with an AUROC of 0.959. This statistic asks how often a positive sample scores above a negative one. A patient’s treatment assignment also depends on where we set a threshold and what decision follows.
 
 The setup: slides were tiled at 20× into 256×256 patches, embedded with the UNI v1 pathology foundation model and scored with CLAM-SB attention pooling. We evaluated only on institutions held out from training.
 
-Of seven prespecified candidates, only head and neck HPV met the evaluation criteria: at least 25 held-out positives and an AUROC more than two standard deviations above the mean of label-shuffled control models. The six others had fewer than 25 positive cases in their held-out sets, too few for us to reach a conclusion under the study protocol. At the poster we discussed when looking at an image might prompt an additional molecular test. To answer that, I would want to see which patients change groups when the prediction is wrong. Geongyu’s [poster and research summary](https://kr.linkedin.com/posts/geongyu-lee_medicalai-drugdiscovery-computationalpathology-activity-7531739711875362817-kNEt) are on LinkedIn, and the poster PDF and code are in the [GitHub repository](https://github.com/Geongyu/predictability-substitutability).
+Of seven prespecified candidates, only head and neck HPV met the evaluation criteria: at least 25 held-out positives and an AUROC more than two standard deviations above the mean of label-shuffled control models. The six others had fewer than 25 positive cases in their held-out sets, too few for us to reach a conclusion under the study protocol. At the poster we discussed when looking at an image might prompt an additional molecular test. To answer that, I would want to see which patients change groups when the prediction is wrong.
 
 ## From 35 slides to 13 patients
 
