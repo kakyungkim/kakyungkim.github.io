@@ -63,10 +63,10 @@ for lang in ("kr", "en"):
 
     fig, ax = plt.subplots(figsize=(10,5.5),facecolor="#faf9f6")
     fig.subplots_adjust(left=.25,right=.92,top=.67,bottom=.14)
-    fig.text(.045,.88,"행동을 고른 뒤, 설명까지 맞혔을까?" if ko else
-             "Did the explanation match the action?",size=25,weight="bold",color=ink)
-    fig.text(.045,.79,"한국어 질문 6개  /  조건별 1회 실행" if ko else
-             "Six questions in Korean  /  one run per condition",size=15,color=blue)
+    fig.text(.045,.88,"조건별 행동 선택과 설명까지 맞힌 문항 수" if ko else
+             "Correct actions and correct explanations by condition",size=25,weight="bold",color=ink)
+    fig.text(.045,.79,"GPT-4o-mini  /  한국어 질문 6개  /  조건별 1회 실행" if ko else
+             "GPT-4o-mini  /  six questions in Korean  /  one run per condition",size=15,color=blue)
     y = np.arange(4)
     for offset, series, color, label in [
         (-.17, actions, blue, "행동과 인자" if ko else "Action and arguments"),
