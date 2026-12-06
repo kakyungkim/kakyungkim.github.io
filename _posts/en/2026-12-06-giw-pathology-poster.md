@@ -7,7 +7,7 @@ ref: giw-pathology-poster
 categories: [Bioinformatics, Research & Community]
 tags: ["GIW 2026", "AutoBioX", "Computational Pathology", "H&E"]
 permalink: /en/2026/12/06/giw-pathology-poster/
-excerpt: "In our GIW 2026 poster P-082, HPV status in head and neck cancer reached an AUROC of 0.959 at held-out institutions. Regrouping 294 breast cancer slides into 95 patients after the conference, all 13 patients in the reference anti-HER2 group were assigned to endocrine therapy by the image model."
+excerpt: "In our GIW 2026 poster P-082, HPV status in head and neck cancer reached an AUROC of 0.959 at held-out institutions. Because one patient can contribute several slides, I reassigned the 95 breast cancer patients once each after the conference: all 13 patients in the reference anti-HER2 group were assigned to endocrine therapy by the image model."
 header:
   teaser: /assets/images/posts/giw-pathology-poster/routing-en.png
   og_image: /assets/images/posts/giw-pathology-poster/routing-en.png
