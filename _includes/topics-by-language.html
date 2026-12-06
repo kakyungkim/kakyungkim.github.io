@@ -1,0 +1,12 @@
+{% assign topics = site.categories | sort %}
+{% for category in topics %}
+{% assign posts = category[1] | where: "lang", include.lang %}
+{% if posts.size > 0 %}
+## {{ category[0] | escape }}
+<ul class="topic-list">
+{% for post in posts %}
+  <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a> <small>· {{ post.date | date: "%Y-%m-%d" }}</small></li>
+{% endfor %}
+</ul>
+{% endif %}
+{% endfor %}
