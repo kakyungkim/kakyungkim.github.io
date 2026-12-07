@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Trying Paper2Agent and Virtual Lab after GIW 2026"
+title: "Applying Paper2Agent and Virtual Lab to Our Single-Cell Research | GIW 2026"
 date: 2026-12-07 00:00:00 +0900
 lang: en
 ref: giw-research-agents

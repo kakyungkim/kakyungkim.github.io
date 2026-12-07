@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "GIW 강연 뒤 써 본 Paper2Agent와 Virtual Lab"
+title: "단일세포 연구에 적용한 Paper2Agent와 Virtual Lab | GIW 2026"
 date: 2026-12-07 00:00:00 +0900
 lang: kr
 ref: giw-research-agents

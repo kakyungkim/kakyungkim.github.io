@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Spatial genomics, long reads and patient-derived organoids at GIW 2026"
+title: "GIW 2026 Session Notes | Spatial Genomics, Long-Read Sequencing and Patient-Derived Organoids"
 date: 2026-12-07 00:00:00 +0900
 lang: en
 ref: giw-spatial-long-reads-organoids

@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "GIW 2026에서 본 공간유전체, 롱리드와 환자 유래 오가노이드"
+title: "GIW 2026 세션 후기 | 공간유전체, 롱리드 시퀀싱, 환자 유래 오가노이드"
 date: 2026-12-07 00:00:00 +0900
 lang: kr
 ref: giw-spatial-long-reads-organoids
