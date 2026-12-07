@@ -68,3 +68,5 @@ AutoBioX에서 분석을 진행하며 기록한 글 가운데 세 편을 골랐�
 ## ML4H 2026 포스터 발표
 
 12월 7일(월)에는 공저자인 이건규 님이 시드니에서 열리는 ML4H 2026에서 이 연구를 Findings 트랙 포스터로 발표합니다. 두 번째 포스터 세션은 현지 시각 오후 3시 10분부터 4시 10분까지 Ionic에서 열립니다. 저희 포스터는 70번입니다. [공식 포스터 배정표](https://docs.google.com/spreadsheets/d/13q9oUtmPjraLbHqAz8llRpVbEB5GRwlZyautGeDqCys/edit?usp=sharing) / [학회 시간표](https://ml4h.ahli.cc/attend/schedule/)
+
+이 연구는 과학기술정보통신부의 지원을 받아 AutoBioX 팀원들과 함께 진행했습니다. 함께 연구할 기회를 마련해 주신 가짜연구소와 팀 활동을 후원해 주신 정보통신산업진흥원(NIPA)에 감사드립니다. 발표를 듣고 질문해 주신 분들께도 감사드립니다.

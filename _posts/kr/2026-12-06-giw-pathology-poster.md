@@ -106,6 +106,8 @@ GINGER 포스터(P-280)에서는 조직에서 측정하지 않은 유전자의 �
 
 ## 함께한 분들과 다음 글
 
-포스터를 함께 준비한 이건규 님과 논문을 함께 쓴 Sejin Park, Jaemyun Lyu, Jeong-Han Seo, 지용기 님께 감사드립니다. 이 연구는 과학기술정보통신부가 지원하는 Open Source AI·SW Developer and Community Support Program의 지원을 받아 가짜연구소 프로젝트로 진행했습니다. 포스터 앞에서 질문해 주시고 연구 이야기를 들려주신 분들께도 감사드립니다.
+포스터를 함께 준비한 이건규 님과 논문을 함께 쓴 Sejin Park, Jaemyun Lyu, Jeong-Han Seo, 지용기 님께 감사드립니다. 이 연구는 과학기술정보통신부가 지원하는 Open Source AI·SW Developer and Community Support Program의 지원을 받아 가짜연구소 프로젝트로 진행했습니다.
+
+포스터 앞에서 질문해 주시고 연구 이야기를 들려주신 분들께 감사드립니다. 함께 연구할 기회를 마련해 주신 가짜연구소와 저희 팀의 활동을 후원해 주신 정보통신산업진흥원(NIPA)에도 감사드립니다.
 
 다음 글에서는 GIW에서 들은 [연구용 AI 에이전트 강연과 학회 뒤 직접 써 본 경험](/kr/2026/12/07/giw-research-agents/)을 정리합니다.

@@ -106,6 +106,8 @@ I would start by changing the amount of tumor tissue in view while keeping the p
 
 ## Thanks and next post
 
-Thanks to Geongyu Lee and to my co-authors Sejin Park, Jaemyun Lyu, Jeong-Han Seo and Yong Gi Ji. This research was supported by the Open Source AI·SW Developer and Community Support Program funded by the Ministry of Science and ICT, Republic of Korea, and conducted as an independent Pseudo Lab project. Thanks also to everyone who stopped by the poster with questions and stories.
+Thanks to Geongyu Lee and to my co-authors Sejin Park, Jaemyun Lyu, Jeong-Han Seo and Yong Gi Ji. This research was supported by the Open Source AI·SW Developer and Community Support Program funded by the Ministry of Science and ICT, Republic of Korea, and conducted as an independent Pseudo Lab project.
+
+Thanks to everyone who stopped by the poster with questions and stories. I’m grateful to PseudoLab for bringing our team together and to the National IT Industry Promotion Agency (NIPA) for supporting our team’s activities.
 
 In the next post, I write about the [research-agent talks at GIW and what happened when I tried the tools](/en/2026/12/07/giw-research-agents/).

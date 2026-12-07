@@ -68,3 +68,5 @@ Three earlier AutoBioX posts document the analysis in Korean.
 ## ML4H 2026 poster presentation
 
 My co-author Geongyu Lee will present this work as a Findings poster at ML4H 2026 in Sydney on Monday, December 7. You can find him at poster 70 in Ionic during the second poster session, from 3:10 to 4:10 p.m. Sydney time. [Poster assignments](https://docs.google.com/spreadsheets/d/13q9oUtmPjraLbHqAz8llRpVbEB5GRwlZyautGeDqCys/edit?usp=sharing) / [Conference schedule](https://ml4h.ahli.cc/attend/schedule/)
+
+My AutoBioX teammates and I carried out this research with support from the Korean Ministry of Science and ICT. Thank you to everyone who asked questions after the talk. I’m grateful to PseudoLab for bringing our team together and to the National IT Industry Promotion Agency (NIPA) for supporting our team’s activities.
