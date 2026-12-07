@@ -99,6 +99,17 @@ The statistician suggested varying the lag interval and using a dataset known to
 
 My follow-up was narrower. Hold the 538 shared genes, the cells and the MultiVeloVAE estimates fixed, then vary only MultiVelo’s lag definition. The 0.364 and 0.163 above come from executing that comparison myself. The meeting supplied a criterion for choosing control data. It still took a researcher to decide which columns to hold fixed and to run the calculation. [Virtual Lab version used](https://github.com/zou-group/virtual-lab/tree/8a3a4fd9ccc0cd297bd523751e03bc9527c91832)
 
+## HITS showed how to retrace a single-nucleus RNA analysis
+
+On November 19, Haelim Cho of HITS introduced HyperLab and showed how agents select tools for a research question and review the results. In a thyroid cancer example, the team filtered single nuclei for quality, corrected for batch effects across samples and compared cell-type proportions. The slide placed the cell maps before and after correction side by side. The workflow returned the analysis code along with the report.
+
+In my own trial, changing the definition of lag changed the gene rankings. In the HITS example, I would start one step earlier and look at which nuclei passed the filter. With the code in hand, a researcher could change the cutoff and see how much the estimated proportions move. [HyperLab Bio Co-Scientist](https://hyperlab.ai/en/bio-co-scientist)
+
+<figure>
+  <a href="/assets/images/posts/giw-research-agents/hits-single-nucleus.jpg"><img src="/assets/images/posts/giw-research-agents/hits-single-nucleus.jpg" alt="Five steps in a thyroid cancer single-nucleus RNA analysis with cell maps before and after batch correction" loading="lazy"></a>
+  <figcaption>HITS industry session, November 19. The plots on the right show the same cells before and after Harmony batch correction.</figcaption>
+</figure>
+
 Other GIW speakers showed what it takes to measure a biological quantity directly. I collected the colorectal tissue maps, long-read isoforms and patient-derived drug-response curves in a [companion post on spatial genomics, long reads and organoids](/en/2026/12/07/giw-spatial-long-reads-organoids/).
 
 Earlier GIW posts · [Healthcare AI Challenge bronze](/en/2026/12/04/healthcare-ai-challenge-2026/) · [Single-cell oral presentation](/en/2026/12/05/giw-2026-rna-velocity/) · [Pathology poster](/en/2026/12/06/giw-pathology-poster/)

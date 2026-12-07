@@ -84,4 +84,10 @@ In a lung cancer example, control and candidate drugs were compared across sever
 
 In our breast cancer poster we could identify patients whose image-based assignment differed from their receptor-based assignment. We had no drug-response measurements for them. A follow-up I would like to see is whether organoids from patients with discordant assignments also show different responses across the relevant drugs. Linking what grows in a well to a patient’s treatment outcome would be a further step.
 
+## Selecting tissue regions with Meteor Biotech’s SLACS
+
+On November 19, Yoonyoung Lee of Meteor Biotech introduced SLACS. Researchers select cells or regions on a tissue image and isolate them with a laser. They can sample a tumor and the surrounding tissue separately on the same section, keeping track of where each RNA or protein measurement came from. Lee showed a triple-negative breast cancer example comparing transcript and protein profiles across regions. [Meteor Biotech’s introduction to SLACS](https://meteorbiotech.com/about-us)
+
+In his colorectal cancer talk, Jian Ma showed how expression patterns varied with a cell’s neighbors. The SLACS talk made me think of a comparison between a tumor’s center and its margin. Sampling the two regions separately in one patient’s section would let us ask whether a difference seen in RNA also shows up in protein.
+
 [Companion post on the GIW agent talks and my Paper2Agent and Virtual Lab trials](/en/2026/12/07/giw-research-agents/) · [GIW plenary program](https://giw2026.ksbi.or.kr/plenary-lectures)

@@ -99,6 +99,17 @@ Virtual Lab에서는 같은 모델에 통계 담당자와 검토자 역할을 �
 
 제가 취할 수 있는 비교는 더 좁았습니다. 같은 세포에서 얻은 공통 유전자 538개와 MultiVeloVAE의 값을 고정하고 MultiVelo의 시간차 정의만 바꾸는 것입니다. 위의 0.364와 0.163은 그 비교를 직접 계산한 값입니다. Virtual Lab이 이 값을 계산한 것은 아닙니다. 이번 회의에서 건진 것은 대조 자료를 고르는 조건이었고 어떤 열을 고정해 다시 계산할지는 회의 뒤에 제가 정했습니다. [실습에 사용한 Virtual Lab 버전](https://github.com/zou-group/virtual-lab/tree/8a3a4fd9ccc0cd297bd523751e03bc9527c91832)
 
+## HITS의 HyperLab과 단일핵 RNA 분석
+
+11월 19일 HITS의 Haelim Cho 님은 HyperLab에서 연구자의 질문을 받아 분석 도구를 고르고 그 결과를 검토하는 과정을 소개했습니다. 갑상선암 단일핵 RNA 분석 사례에서는 품질 기준을 통과한 세포만 남긴 뒤 검체 간 배치 효과를 보정했습니다. 화면에는 보정 전후에 세포들이 어떻게 모였는지가 나란히 보였습니다. 그다음 세포 유형별 비율을 비교했고, 마지막에는 분석에 쓴 코드와 보고서를 함께 제공했습니다.
+
+제 실습에서는 시간차를 어떻게 정의하느냐에 따라 같은 유전자에서도 순위가 달라졌습니다. 이 발표에서 다시 들여다보고 싶었던 건 세포를 거르는 단계였습니다. 어떤 세포를 제외했는지 코드에 남아 있으면 연구자가 기준을 바꿔 세포 유형별 비율을 다시 계산해 볼 수 있습니다. [HITS의 HyperLab 소개](https://hyperlab.ai/en/bio-co-scientist)
+
+<figure>
+  <a href="/assets/images/posts/giw-research-agents/hits-single-nucleus.jpg"><img src="/assets/images/posts/giw-research-agents/hits-single-nucleus.jpg" alt="갑상선암 단일핵 RNA 분석의 다섯 단계와 배치 보정 전후의 세포 분포" loading="lazy"></a>
+  <figcaption>HITS 기업 발표, 11월 19일. 오른쪽에는 같은 세포를 Harmony 보정 전후로 그린 결과가 나란히 놓여 있다.</figcaption>
+</figure>
+
 학회에서 들은 다른 발표 중에는 어떤 측정이 있어야 답할 수 있는지를 구체적으로 보여준 사례들이 있었습니다. 대장암 조직에서 세포의 이웃을 찾은 방법, 롱리드가 구별한 RNA 형태, 환자 유래 오가노이드의 약물 반응은 [공간유전체·롱리드·오가노이드 세션 기록](/kr/2026/12/07/giw-spatial-long-reads-organoids/)에 따로 정리했습니다.
 
 앞선 GIW 글 ·  [Healthcare AI Challenge 동상](/kr/2026/12/04/healthcare-ai-challenge-2026/) · [단일세포 구두 발표](/kr/2026/12/05/giw-2026-rna-velocity/) · [병리 영상 포스터](/kr/2026/12/06/giw-pathology-poster/)
