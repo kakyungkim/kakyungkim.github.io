@@ -22,7 +22,7 @@ I asked Claude Haiku 4.5 to review three results from our computational patholog
 
 The theme in Seoul was cloud operations in the age of AI agents. In his recap, Yongho Choi wrote that the AWSKRUG organizers had spent three months preparing for a gathering of over 400 developers. He also described a point Darko Mesaroš made in his opening keynote, “Be an Engineer.” When an agent does the work, the engineer still answers for the design and operation of the system. That rang true in our lab. A model could flag a problem, but a researcher had to check the data and decide what we could publish. [Yongho Choi’s Seoul recap (Korean)](https://kr.linkedin.com/posts/yongho1037_awscommunityday-awskrug-aws-activity-7530329993709584384-J50z)
 
-The day before, November 21, PyTorchKR hosted PyTorch Day Korea 2026. Yongho Choi’s account highlighted Channy Yun’s keynote on TorchNeuron and a hands-on workshop on building an AI agent with Python and AWS. Eunji Lee was among the volunteers at the AWS booth. The following day, PyTorchKR had a booth at AWS Community Day in turn. I liked seeing the two user groups take part in each other’s events. [PyTorch Day Korea program](https://pytorchday.kr/)
+The day before my talk, I attended PyTorch Day Korea. I enjoyed Yoonseo Kim and Jaebin J.’s hands-on Python and AWS agent workshop and Channy Yun’s TorchNeuron keynote, especially as someone building agents for research. [PyTorch Day program](https://pytorchday.kr/) · [Event video](https://kr.linkedin.com/posts/yongho1037_pytorch-pytorchkr-pytorchkoreausergroup-activity-7530315656144244736-G7CQ)
 
 ## What we ask a research agent to review
 

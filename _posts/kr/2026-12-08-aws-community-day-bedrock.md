@@ -22,7 +22,7 @@ header:
 
 올해 주제는 ‘AI 에이전트 시대의 클라우드 운영 배우기’였습니다. 최용호 님의 행사 후기를 보니 AWSKRUG 운영진이 8월부터 석 달간 준비했고 개발자 400여 명이 참석했다고 합니다. 첫 키노트 ‘Be an Engineer’에서 Darko Mesaroš는 AI가 작업을 수행해도 시스템을 어떻게 설계하고 운영할지는 엔지니어가 결정하고 책임진다고 이야기했습니다. 저희 연구에서도 모델이 검토 의견을 낸 뒤 논문에 실을 결론은 연구자가 원자료를 확인하고 결정했습니다. [최용호 님의 서울 행사 후기](https://kr.linkedin.com/posts/yongho1037_awscommunityday-awskrug-aws-activity-7530329993709584384-J50z)
 
-전날인 11월 21일에는 PyTorchKR이 주최한 PyTorch Day Korea 2026도 열렸습니다. 최용호 님의 현장 기록에는 윤석찬 님의 TorchNeuron 키노트와 Python과 AWS로 AI 에이전트를 만드는 실습이 나옵니다. 이은지 님과 김영익 님은 AWS 부스를 함께 운영했습니다. 하루 뒤에는 PyTorchKR이 AWS Community Day에 부스를 열었습니다. 두 사용자 모임이 서로의 행사에 참여한 것도 반가웠습니다. [PyTorch Day Korea 프로그램](https://pytorchday.kr/)
+전날인 11월 21일에는 PyTorch Day Korea에서 김윤서 님과 Jaebin J. 님의 Python·AWS 에이전트 핸즈온에 참여하고 윤석찬 님의 TorchNeuron 키노트를 들었습니다. 연구용 에이전트를 만들고 있는 제게 반가운 프로그램이었고, 이틀 동안 두 사용자 모임의 행사를 함께할 수 있어 좋았습니다. [PyTorch Day 프로그램](https://pytorchday.kr/) · [현장 영상](https://kr.linkedin.com/posts/yongho1037_pytorch-pytorchkr-pytorchkoreausergroup-activity-7530315656144244736-G7CQ)
 
 ## 가짜연구소에서 연구 결과를 검토하는 방법
 
