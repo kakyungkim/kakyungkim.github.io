@@ -15,7 +15,7 @@ header:
 
 {% include lang-switch.html %}
 
-I asked Claude Haiku 4.5 to review three results from our computational pathology research, twice each. All six reports came back in the format my code expected. When I compared what they actually said, the two reviews agreed on only eight of 21 judgments. I brought that experiment to AWS Community Day Seoul on November 22 as part of my talk on the research agents we've been building at PseudoLab.
+I asked Claude Haiku 4.5 to review three results from our computational pathology research, twice each. All six reports came back in the format my code expected. When I compared what they actually said, the two reviews agreed on only eight of 21 judgments. I brought that experiment to AWS Community Day Seoul on November 22 where I spoke on behalf of PseudoLab. At GIW we had presented our single-cell and pathology findings. For the AWS audience, I wanted to explain how we decided which of those findings we could put in a paper.
 
 ![The AWS Community Day Seoul 2026 audience and stage, seen from the back of the room](/assets/images/posts/aws-community-day-bedrock/hall.jpg)
 *I took this photo before my talk. My session was at 2 p.m. in the Delpino Hall, on Track 3.* [My title slide (Korean)](/assets/images/posts/aws-community-day-bedrock/talk-title.png) · [Event program](https://event-us.kr/awskrug/event/137627)
@@ -51,11 +51,19 @@ In our first four weeks of Falsify, we scored the reviewers against an answer ke
 
 ## Paper Workbench at the PseudoLab booth
 
-Shinick Han built Paper Workbench so an editor could select a passage, produce a modified PDF and see what the AI reviewer flagged. At the PseudoLab booth, visitors took the editor’s role. They submitted a change to a paper and could see whether the reviewer picked up on it. [Paper Workbench](https://shinick-han.github.io/falsify-workbench/)
+Yongho Choi filmed an interview at our booth with Soohyun Kim, one of PseudoLab’s builders. At PseudoLab, builders organize a study or research project, and runners join the team to work on it. Soohyun explained how people can get involved. [Soohyun Kim’s booth interview (Korean)](https://kr.linkedin.com/posts/yongho1037_aws-pseudolab-%EA%B0%80%EC%A7%9C%EC%97%B0%EA%B5%AC%EC%86%8C-activity-7535179152501604352-c78-)
+
+Shinick Han, a runner on the Falsify team, built Paper Workbench so an editor could select a passage, produce a modified PDF and see what the AI reviewer flagged. At the PseudoLab booth, visitors took the editor’s role. They submitted a change to a paper and could see whether the reviewer picked up on it. [Paper Workbench](https://shinick-han.github.io/falsify-workbench/)
 
 Shinick’s event tally counted each valid edit once. Of 51 edits, the reviewer caught 38, partially caught four and missed nine. Numerical changes accounted for many of the misses. A similar problem came up at our team meeting the following day. Several people independently reviewed the same paper and everyone missed a change to a constant in an equation. Recalculating it from the means in a table would have exposed the error. For the next comparison, we agreed to record both the passage a reviewer flagged and the evidence or calculation behind the finding.
 
 ![The green Pseudo Lab banner and laptops at our community booth](/assets/images/posts/aws-community-day-bedrock/booth.jpg)
 *Our booth on November 22. We set out laptops so visitors could explore the projects.*
 
-Thank you to the AWS Korea User Group organizers for inviting me to speak, to AWS for the credits that funded these experiments, and to our PseudoLab booth volunteers and colleagues in AutoBioX and Falsify. The organizers told us the talk would be released on YouTube. The public photo album and the interview at the PseudoLab booth are already available. [Event photo album](https://photos.google.com/share/AF1QipNIhdXLiGZBkCfPIrgVnpFhogq7wbdBZGvPtRvj15cUsXBU6r6mXe5ZkJEJJoJG0g?key=YkItMUtVUUlSSUxUaU9zLUdXdkdqTU8tZHltOXhB) · [PseudoLab booth interview](https://kr.linkedin.com/posts/yongho1037_aws-pseudolab-%EA%B0%80%EC%A7%9C%EC%97%B0%EA%B5%AC%EC%86%8C-activity-7535179152501604352-c78-)
+The booth gave us a set of edits that our own team hadn't chosen. In AutoBioX, conflicting reviews told us which part of an analysis to reopen. In Falsify, the numerical changes that slipped past reviewers gave us specific calculations to revisit. Thanks especially to Shinick Han for building Paper Workbench, preparing the hands-on activity and working through the results after the event.
+
+Other speakers and attendees have already shared their accounts of the day on LinkedIn. I’m grateful to the AWS Korea User Group (AWSKRUG) organizers for giving PseudoLab a place in the program, and to everyone in the AWS community who came to our talk or stopped at the booth. Thank you to AWS for the credits we used for the experiments and to my AutoBioX and Falsify teammates for preparing the session with me. [Scenes from Community Day in Seoul](https://kr.linkedin.com/posts/yongho1037_awscommunityday-awskrug-aws-activity-7530329993709584384-J50z)
+
+As I was writing this, Yongho Choi shared news from AWS re:Invent 2026 in Las Vegas. Eunji Lee took second place in the Agentic Football Cup and was named AWS Student Builder Group Leader of the Year. Congratulations, Eunji, on both counts! AUSG leader TaeKyung Lee spoke about Kirothon at the User Group Mixer, and Chris Park and TaeSeong Park joined Matt Garman on the keynote stage as representatives of the AWS Heroes community. After speaking with this community in Seoul, I was glad to hear what its members had gone on to do in Las Vegas. [Watch the re:Invent CEO keynote](https://www.youtube.com/watch?v=Q4zmoZfJdEs)
+
+The organizers told us the talk would be released on YouTube. More photos from Seoul are in the public event album. [Event photo album](https://photos.google.com/share/AF1QipNIhdXLiGZBkCfPIrgVnpFhogq7wbdBZGvPtRvj15cUsXBU6r6mXe5ZkJEJJoJG0g?key=YkItMUtVUUlSSUxUaU9zLUdXdkdqTU8tZHltOXhB)

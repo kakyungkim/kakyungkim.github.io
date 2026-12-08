@@ -15,7 +15,7 @@ header:
 
 {% include lang-switch.html %}
 
-11월 22일 AWS Community Day Seoul 2026에서 가짜연구소의 의생명 연구 에이전트를 소개했습니다. 발표를 준비하면서 저희 병리 영상 연구의 분석 결과 세 건을 Amazon Bedrock에서 두 번씩 검토해 보았습니다. Claude Haiku 4.5는 여섯 번 모두 요청한 형식으로 답했습니다. 그런데 답을 항목별로 나란히 놓고 보니 스물한 쌍 가운데 두 번의 판단이 같았던 건 여덟 쌍이었습니다. 발표에서는 이렇게 답이 갈린 사례와 연구자가 원자료로 돌아가야 했던 이유를 다뤘습니다.
+11월 22일 AWS Community Day Seoul 2026에서 가짜연구소 발표자로 참여했습니다. GIW에서는 AutoBioX의 단일세포와 병리 영상 연구 결과를 소개했습니다. 이번에는 그 결과를 논문에 어디까지 써도 될지 저희가 어떻게 판단했는지 이야기했습니다. 발표를 준비하면서 저희 병리 영상 연구의 분석 결과 세 건을 Amazon Bedrock에서 두 번씩 검토해 보았습니다. Claude Haiku 4.5는 여섯 번 모두 요청한 형식으로 답했습니다. 그런데 답을 항목별로 나란히 놓고 보니 스물한 쌍 가운데 두 번의 판단이 같았던 건 여덟 쌍이었습니다. 발표에서는 이렇게 답이 갈린 사례와 연구자가 원자료로 돌아가야 했던 이유를 다뤘습니다.
 
 ![객석 뒤에서 찍은 AWS Community Day Seoul 2026 행사장](/assets/images/posts/aws-community-day-bedrock/hall.jpg)
 *발표를 앞두고 객석 뒤에서 찍은 행사장. 제 발표는 오후 2시 트랙 3 델피노홀에서 진행했습니다.* [발표 표지](/assets/images/posts/aws-community-day-bedrock/talk-title.png) · [행사 프로그램](https://event-us.kr/awskrug/event/137627)
@@ -54,11 +54,19 @@ AWS를 적용하면서 먼저 정한 것은 모델이 읽을 파일이었습니�
 
 ## 가짜연구소 부스의 Paper Workbench
 
-한신익 님이 만든 Paper Workbench에서는 논문에서 바꿀 대목을 고르고 수정본 PDF를 만든 뒤 AI의 검토 결과까지 한 화면에서 볼 수 있습니다. 행사 당일에는 가짜연구소 부스에서 참가자가 직접 논문을 고쳐 제출하고 AI가 어디를 지적하는지 확인할 수 있게 했습니다. 발표에서 설명한 Falsify의 두 역할 중 오류를 심는 쪽을 방문자가 맡은 겁니다. [Paper Workbench](https://shinick-han.github.io/falsify-workbench/)
+최용호 님이 행사장에서 촬영한 인터뷰에는 가짜연구소 빌더 김수현 님이 나옵니다. 가짜연구소에서는 스터디나 연구를 기획해 이끄는 사람을 빌더, 프로젝트에 참여하는 팀원을 러너라고 부릅니다. 김수현 님은 이 활동에 어떻게 참여할 수 있는지 소개해 주셨습니다. [김수현 님의 가짜연구소 부스 인터뷰](https://kr.linkedin.com/posts/yongho1037_aws-pseudolab-%EA%B0%80%EC%A7%9C%EC%97%B0%EA%B5%AC%EC%86%8C-activity-7535179152501604352-c78-)
+
+Falsify 러너인 한신익 님이 만든 Paper Workbench에서는 논문에서 바꿀 대목을 고르고 수정본 PDF를 만든 뒤 AI의 검토 결과까지 한 화면에서 볼 수 있습니다. 행사 당일에는 가짜연구소 부스에서 참가자가 직접 논문을 고쳐 제출하고 AI가 어디를 지적하는지 확인할 수 있게 했습니다. 발표에서 설명한 Falsify의 두 역할 중 오류를 심는 쪽을 방문자가 맡은 겁니다. [Paper Workbench](https://shinick-han.github.io/falsify-workbench/)
 
 행사 뒤 한신익 님이 정리한 기록을 보면 참가자가 제출한 유효한 수정 51건 중 AI가 찾아낸 것은 38건이었습니다. 4건은 일부만 찾아냈고 9건은 놓쳤습니다. 놓친 사례에는 수치를 바꾼 경우가 많았습니다. 다음 날 팀 모임에서도 비슷한 일이 있었습니다. 여러 사람이 같은 논문을 독립적으로 검토했는데, 수식의 상수를 바꾼 오류 하나는 아무도 찾지 못했습니다. 표에 실린 평균으로 다시 계산하면 확인할 수 있는 오류였습니다. 다음 실험에서 같은 지적을 비교할 수 있도록, 어느 문장을 의심했는지와 어떤 근거나 계산으로 확인했는지를 함께 기록하기로 했습니다.
 
 ![가짜연구소 현장 부스의 녹색 Pseudo Lab 현수막과 전시 테이블](/assets/images/posts/aws-community-day-bedrock/booth.jpg)
 *행사 당일 직접 찍은 가짜연구소 부스. 책상 위에는 방문자들이 프로젝트를 살펴볼 수 있도록 노트북을 놓았습니다.*
 
-가짜연구소에서 함께 연구한 내용을 AWS 사용자분들께 소개할 기회를 주신 AWSKRUG 운영진, 실험에 필요한 크레딧을 지원해 주신 AWS, 발표와 부스를 함께 준비한 가짜연구소 동료들과 AutoBioX, Falsify 팀원들께 감사드립니다. 발표 영상은 유튜브에 공개될 예정이라고 안내받았습니다. 행사 분위기는 공개 사진 앨범과 가짜연구소 부스 인터뷰에서도 보실 수 있습니다. [행사 사진 앨범](https://photos.google.com/share/AF1QipNIhdXLiGZBkCfPIrgVnpFhogq7wbdBZGvPtRvj15cUsXBU6r6mXe5ZkJEJJoJG0g?key=YkItMUtVUUlSSUxUaU9zLUdXdkdqTU8tZHltOXhB) · [가짜연구소 현장 인터뷰](https://kr.linkedin.com/posts/yongho1037_aws-pseudolab-%EA%B0%80%EC%A7%9C%EC%97%B0%EA%B5%AC%EC%86%8C-activity-7535179152501604352-c78-)
+이번 행사에서 저희가 얻은 건 다음 검토에서 어디부터 볼지 정할 수 있는 사례였습니다. AutoBioX에서는 같은 결과를 두고 모델의 판단이 갈린 항목이, Falsify에서는 사람과 AI가 함께 놓친 숫자가 그런 사례였습니다. 특히 부스에 오신 분들이 저마다 다른 대목을 고쳐 주신 덕분에 저희 팀이 준비한 예시 바깥에서도 검토 도구를 시험할 수 있었습니다. Paper Workbench를 만들고 현장 체험부터 결과 정리까지 맡아 주신 한신익 님께 감사드립니다.
+
+행사가 끝난 뒤 LinkedIn에서 다른 연사와 참가자분들의 후기를 먼저 읽었습니다. 가짜연구소에서 연구한 내용을 소개할 자리를 마련해 주신 AWS 한국사용자모임(AWSKRUG) 운영진과 발표를 들어 주시고 부스에 들러 주신 AWS 커뮤니티 여러분께 감사드립니다. 실험에 쓸 크레딧을 지원해 주신 AWS와 발표를 함께 준비한 가짜연구소 AutoBioX, Falsify 동료들께도 감사드립니다. [서울 행사 스케치](https://kr.linkedin.com/posts/yongho1037_awscommunityday-awskrug-aws-activity-7530329993709584384-J50z)
+
+발표 후기를 쓰는 사이 최용호 님이 라스베이거스에서 열린 AWS re:Invent 2026 소식을 전해 주셨습니다. 학생 커뮤니티를 이끄는 이은지 님은 Agentic Football Cup에서 2위에 올랐고 AWS Student Builder Group Leader of the Year로도 선정됐습니다. 두 성과 모두 축하드립니다! AUSG 리더 이태경 님은 세계 각국의 사용자 모임 리더가 모인 User Group Mixer에서 Kirothon을 소개했습니다. 박상운 님과 박태성 님은 AWS Heroes를 대표해 맷 가먼 CEO의 키노트 무대에 올랐습니다. 서울에서 발표할 자리를 마련해 주신 커뮤니티의 활동을 이렇게 라스베이거스 소식으로도 접하니 반가웠습니다. [AWS re:Invent CEO 키노트 영상](https://www.youtube.com/watch?v=Q4zmoZfJdEs)
+
+서울 발표 영상은 유튜브에 공개될 예정이라고 안내받았습니다. 행사장에서 찍은 다른 사진들은 공개 앨범에서 보실 수 있습니다. [행사 사진 앨범](https://photos.google.com/share/AF1QipNIhdXLiGZBkCfPIrgVnpFhogq7wbdBZGvPtRvj15cUsXBU6r6mXe5ZkJEJJoJG0g?key=YkItMUtVUUlSSUxUaU9zLUdXdkdqTU8tZHltOXhB)
