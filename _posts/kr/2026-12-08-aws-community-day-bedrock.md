@@ -20,6 +20,10 @@ header:
 ![객석 뒤에서 찍은 AWS Community Day Seoul 2026 행사장](/assets/images/posts/aws-community-day-bedrock/hall.jpg)
 *발표를 앞두고 객석 뒤에서 찍은 행사장. 제 발표는 오후 2시 트랙 3 델피노홀에서 진행했습니다.* [발표 표지](/assets/images/posts/aws-community-day-bedrock/talk-title.png) · [행사 프로그램](https://event-us.kr/awskrug/event/137627)
 
+올해 주제는 ‘AI 에이전트 시대의 클라우드 운영 배우기’였습니다. 최용호 님의 행사 후기를 보니 AWSKRUG 운영진이 8월부터 석 달간 준비했고 개발자 400여 명이 참석했다고 합니다. 첫 키노트 ‘Be an Engineer’에서 Darko Mesaroš는 AI가 작업을 수행해도 시스템을 어떻게 설계하고 운영할지는 엔지니어가 결정하고 책임진다고 이야기했습니다. 저희 연구에서도 모델이 검토 의견을 낸 뒤 논문에 실을 결론은 연구자가 원자료를 확인하고 결정했습니다. [최용호 님의 서울 행사 후기](https://kr.linkedin.com/posts/yongho1037_awscommunityday-awskrug-aws-activity-7530329993709584384-J50z)
+
+전날인 11월 21일에는 PyTorchKR이 주최한 PyTorch Day Korea 2026도 열렸습니다. 최용호 님의 현장 기록에는 윤석찬 님의 TorchNeuron 키노트와 Python과 AWS로 AI 에이전트를 만드는 실습이 나옵니다. 이은지 님과 김영익 님은 AWS 부스를 함께 운영했습니다. 하루 뒤에는 PyTorchKR이 AWS Community Day에 부스를 열었습니다. 두 사용자 모임이 서로의 행사에 참여한 것도 반가웠습니다. [PyTorch Day Korea 프로그램](https://pytorchday.kr/)
+
 ## 가짜연구소에서 연구 결과를 검토하는 방법
 
 가짜연구소 AutoBioX에서는 데이터를 다루는 일, 모델을 돌리는 일, 분석 결과를 비평하는 일, 문헌에서 근거를 찾는 일을 에이전트에 나눠 맡겼습니다. 어떤 결론을 발표할지는 연구자가 결정했습니다. GIW에서 발표한 단일세포 연구가 한 예입니다. 같은 세포에서 두 방법으로 전사 속도를 추정하자 어느 유전자가 더 빠른지 순위는 비슷했습니다. 반면 염색질이 열린 뒤 전사가 시작되기까지 얼마나 걸리는지는 계산 방법에 따라 순위가 크게 달라졌습니다. 그래서 두 방법에서 공통으로 확인한 결과는 전사 속도의 순위까지로 한정했습니다. [단일세포 연구 발표 후기](/kr/2026/12/05/giw-2026-rna-velocity/)
@@ -63,9 +67,9 @@ Falsify 러너인 한신익 님이 만든 Paper Workbench에서는 논문에서 
 ![가짜연구소 현장 부스의 녹색 Pseudo Lab 현수막과 전시 테이블](/assets/images/posts/aws-community-day-bedrock/booth.jpg)
 *행사 당일 직접 찍은 가짜연구소 부스. 책상 위에는 방문자들이 프로젝트를 살펴볼 수 있도록 노트북을 놓았습니다.*
 
-이번 행사에서 저희가 얻은 건 다음 검토에서 어디부터 볼지 정할 수 있는 사례였습니다. AutoBioX에서는 같은 결과를 두고 모델의 판단이 갈린 항목이, Falsify에서는 사람과 AI가 함께 놓친 숫자가 그런 사례였습니다. 특히 부스에 오신 분들이 저마다 다른 대목을 고쳐 주신 덕분에 저희 팀이 준비한 예시 바깥에서도 검토 도구를 시험할 수 있었습니다. Paper Workbench를 만들고 현장 체험부터 결과 정리까지 맡아 주신 한신익 님께 감사드립니다.
+팀 안에서 실험할 때는 저희가 고친 논문으로 도구를 시험했습니다. 이번에는 부스에 오신 분들이 저마다 다른 대목을 고쳐 주신 덕분에 팀에서 미처 생각하지 못한 수정까지 검토해 볼 수 있었습니다. Paper Workbench를 만들고 현장 체험부터 결과 정리까지 맡아 주신 한신익 님께 감사드립니다.
 
-행사가 끝난 뒤 LinkedIn에서 다른 연사와 참가자분들의 후기를 먼저 읽었습니다. 가짜연구소에서 연구한 내용을 소개할 자리를 마련해 주신 AWS 한국사용자모임(AWSKRUG) 운영진과 발표를 들어 주시고 부스에 들러 주신 AWS 커뮤니티 여러분께 감사드립니다. 실험에 쓸 크레딧을 지원해 주신 AWS와 발표를 함께 준비한 가짜연구소 AutoBioX, Falsify 동료들께도 감사드립니다. [서울 행사 스케치](https://kr.linkedin.com/posts/yongho1037_awscommunityday-awskrug-aws-activity-7530329993709584384-J50z)
+행사가 끝난 뒤 LinkedIn에서 다른 연사와 참가자분들의 후기를 먼저 읽었습니다. 가짜연구소에서 연구한 내용을 소개할 자리를 마련해 주신 AWS 한국사용자모임(AWSKRUG) 운영진과 서포터분들, 발표를 들어 주시고 부스에 들러 주신 AWS 커뮤니티 여러분께 감사드립니다. 실험에 쓸 크레딧을 지원해 주신 AWS와 발표를 함께 준비한 가짜연구소 AutoBioX, Falsify 동료들께도 감사드립니다.
 
 발표 후기를 쓰는 사이 최용호 님이 라스베이거스에서 열린 AWS re:Invent 2026 소식을 전해 주셨습니다. 학생 커뮤니티를 이끄는 이은지 님은 Agentic Football Cup에서 2위에 올랐고 AWS Student Builder Group Leader of the Year로도 선정됐습니다. 두 성과 모두 축하드립니다! AUSG 리더 이태경 님은 세계 각국의 사용자 모임 리더가 모인 User Group Mixer에서 Kirothon을 소개했습니다. 박상운 님과 박태성 님은 AWS Heroes를 대표해 맷 가먼 CEO의 키노트 무대에 올랐습니다. 서울에서 발표할 자리를 마련해 주신 커뮤니티의 활동을 이렇게 라스베이거스 소식으로도 접하니 반가웠습니다. [AWS re:Invent CEO 키노트 영상](https://www.youtube.com/watch?v=Q4zmoZfJdEs)
 
