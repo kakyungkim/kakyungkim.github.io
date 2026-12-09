@@ -107,7 +107,7 @@ For the AWS talk, I tested what the contextual grounding check in Amazon Bedrock
 
 The two unedited statements both came from the paper. The median score was 0.97 for sentences in the supplied passage and 0.07 for sentences drawn from elsewhere. One planted error cited a nonexistent figure panel and still scored 0.99. A grounding score tells us how well the passage supports a statement. Checking whether the cited panel actually exists requires opening the figure itself.
 
-In our first four weeks of Falsify, we scored the reviewers against an answer key we had written ourselves. One finding outside the key initially counted as a false positive. When we went back to the paper, it was the key that needed correcting. It helped to record the editor’s change, the reviewer’s finding and the researcher’s check against the paper separately. [Our account of Falsify’s first four weeks at PseudoLab (Korean)](https://pseudo-lab.com/blog/e0592b65-a798-42bf-bd56-bcb3ce192bec)
+In the first round I showed at the talk, the reviewer flagged 38 issues in one paper. It found all eight errors we planted. Our team traced another 19 findings to errors already in the paper and classified the remaining 11 as concerns about overstated conclusions. The answer key could tell us whether the reviewer found our edits. To assess its other findings, we had to go back to the paper. [Our account of Falsify’s first four weeks at PseudoLab (Korean)](https://pseudo-lab.com/blog/e0592b65-a798-42bf-bd56-bcb3ce192bec)
 
 ## Paper Workbench at the PseudoLab booth
 
