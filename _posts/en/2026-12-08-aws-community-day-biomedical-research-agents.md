@@ -18,6 +18,7 @@ header:
 On November 22, I spoke for PseudoLab at AWS Community Day Seoul 2026. A few days earlier, our team had presented its single-cell and pathology results at GIW. In Seoul I got to share another part of that work. I explained how we decided which findings we could put in a paper. At our booth, visitors tried a version of the experiment themselves by planting errors in papers and looking for ones we had hidden.
 
 <a class="btn btn--primary" href="/assets/decks/aws-community-day-biomedical-research-agents.pdf">View the slides (PDF, Korean, 45 pages)</a>
+<a class="btn" href="#event-schedule">Event schedule</a>
 
 ![The AWS Community Day Seoul 2026 audience and stage, seen from the back of the room](/assets/images/posts/aws-community-day-bedrock/hall.jpg)
 *I took this photo before my talk. My session was at 2 p.m. in the Delpino Hall, on Track 3.* [My title slide (Korean)](/assets/images/posts/aws-community-day-bedrock/talk-title.png) · [Event program](https://event-us.kr/awskrug/event/137627)
@@ -61,10 +62,36 @@ Shinick Han from the Falsify team built Paper Workbench so visitors could select
 
 Shinick’s event tally counted each valid edit once. Of 51 edits, the reviewer caught 38, partially caught four and missed nine. Numerical changes accounted for many of the misses. A similar problem came up at our team meeting the following day. Several people independently reviewed the same paper and everyone missed a change to a constant in an equation. Recalculating it from the means in a table would have exposed the error. For the next comparison, we agreed to record both the passage a reviewer flagged and the evidence or calculation behind the finding.
 
-![The green Pseudo Lab banner and laptops at our community booth](/assets/images/posts/aws-community-day-bedrock/booth.jpg)
-*Our booth on November 22. We set out laptops so visitors could explore the projects.*
+![A visitor talking with the booth team behind the green PseudoLab banner](/assets/images/posts/aws-community-day-bedrock/booth-overview.jpg)
+*Introducing the projects to visitors at the PseudoLab booth.* [Closer view of the booth table](/assets/images/posts/aws-community-day-bedrock/booth.jpg)
 
 Letting visitors choose what to change gave us examples we would never have picked within the team. Thanks especially to Shinick for building Paper Workbench, preparing the activity and going through the results afterward.
+
+## Event schedule
+{: #event-schedule}
+
+![The glass-roofed entrance leading down to the venue](/assets/images/posts/aws-community-day-bedrock/venue-entrance.jpg)
+*Entrance to Space Share Samsung Station Center on November 22.*
+
+[Open the printed schedule (photo, Korean)](/assets/images/posts/aws-community-day-bedrock/onsite-agenda.jpg)
+
+<div style="overflow-x:auto" role="region" aria-labelledby="event-schedule" tabindex="0">
+<table style="min-width:42em"><thead><tr><th scope="col">Time (KST)</th><th scope="col">Regency Hall</th><th scope="col">Galaxy Hall</th><th scope="col">Delpino Hall</th><th scope="col">Conference Room B</th></tr></thead>
+<tbody>
+<tr><th scope="row">13:00–13:30</th><td>Registration</td><td>Registration</td><td>Registration</td><td>Registration</td></tr>
+<tr><th scope="row">13:30–14:00</th><td>Be an Engineer</td><td>Keynote simulcast</td><td>Keynote simulcast</td><td>—</td></tr>
+<tr><th scope="row">14:00–14:30</th><td>Manufacturing AI with Codex</td><td>Optimum Neuron inference costs</td><td>Biomedical research agents</td><td>Strands Agents workshop</td></tr>
+<tr><th scope="row">14:30–14:50</th><td>Break and booth visits</td><td>Break and booth visits</td><td>Break and booth visits</td><td>Strands Agents (cont.)</td></tr>
+<tr><th scope="row">14:50–15:00</th><td>AWS Golden Jacket</td><td>New Relic monitoring</td><td>AUSG and ASBG</td><td>Strands Agents (cont.)</td></tr>
+<tr><th scope="row">15:00–15:30</th><td>Samsung Account operations</td><td>EKS Auto Mode</td><td>Genomics with HealthOmics</td><td>Strands Agents (cont.)</td></tr>
+<tr><th scope="row">15:30–16:00</th><td>Isolating agent tools</td><td>Incident response in Slack</td><td>Testing AWS DevOps Agent</td><td>Strands Agents (cont.)</td></tr>
+<tr><th scope="row">16:00–16:20</th><td>Break and booth visits</td><td>Break and booth visits</td><td>Break and booth visits</td><td>Break and booth visits</td></tr>
+<tr><th scope="row">16:20–16:30</th><td>Athena and Snowflake</td><td>GitLab code review</td><td>AWS community</td><td>Lightsail workshop</td></tr>
+<tr><th scope="row">16:30–17:00</th><td>Lambda MicroVMs</td><td>AI family trees</td><td>OWASP agent security</td><td>Lightsail (cont.)</td></tr>
+<tr><th scope="row">17:00–17:30</th><td>Aurora failover</td><td>Bedrock gateway</td><td>Detecting changes with EventBridge</td><td>Lightsail (cont.)</td></tr>
+<tr><th scope="row">17:30–18:00</th><td>Closing and prize draw</td><td>—</td><td>—</td><td>—</td></tr>
+</tbody></table>
+</div>
 
 ## Genomics and cloud operations in the afternoon sessions
 
@@ -81,6 +108,9 @@ At 5 in the same room, Byeonghun Kim from Toss Income described deciding which A
 ## The communities behind the event
 
 The previous day at PyTorch Day Korea, I attended Channy Yun’s TorchNeuron keynote and joined Yoonseo Kim and Jaebin J.’s hands-on Python and AWS agent workshop. Over one weekend, the two communities gave me a chance to learn as a participant and share our work as a speaker. [PyTorch Day program](https://pytorchday.kr/)
+
+![The audience and stage seen from the back of the hall during closing](/assets/images/posts/aws-community-day-bedrock/closing-audience.jpg)
+*The closing session, seen from the back of the hall.* [Event photo album](https://photos.app.goo.gl/6DwgB88nGgGQRyaG7)
 
 The closing quiz brought back something from Byeonghun Kim’s talk. Which AWS service records API calls in an account? We’d just seen the answer in his presentation. It was CloudTrail.
 

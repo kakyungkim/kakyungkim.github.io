@@ -18,6 +18,7 @@ header:
 11월 22일, 가짜연구소 발표자로 AWS Community Day Seoul 2026에 참여했습니다. GIW에서 단일세포와 병리 영상 연구 결과를 발표하고 돌아온 지 며칠 만이었습니다. 이번에는 발표에서 결론 하나를 내리기까지 저희 팀이 어떤 검토를 거쳤는지 소개했습니다. 오후에는 가짜연구소 부스에서 참가자분들과 논문에 오류를 심고 찾아보기도 했습니다.
 
 <a class="btn btn--primary" href="/assets/decks/aws-community-day-biomedical-research-agents.pdf">발표자료 보기 (PDF, 45쪽)</a>
+<a class="btn" href="#event-schedule">행사 시간표</a>
 
 ![객석 뒤에서 찍은 AWS Community Day Seoul 2026 행사장](/assets/images/posts/aws-community-day-bedrock/hall.jpg)
 *발표를 앞두고 객석 뒤에서 찍은 행사장. 제 발표는 오후 2시 트랙 3 델피노홀에서 진행했습니다.* [발표 표지](/assets/images/posts/aws-community-day-bedrock/talk-title.png) · [행사 프로그램](https://event-us.kr/awskrug/event/137627)
@@ -64,10 +65,36 @@ Falsify 팀의 한신익 님은 논문 PDF에서 문장이나 수치를 골라 �
 
 행사 뒤 한신익 님이 정리한 기록을 보면 참가자가 제출한 유효한 수정 51건 중 AI가 찾아낸 것은 38건이었습니다. 4건은 일부만 찾아냈고 9건은 놓쳤습니다. 놓친 사례에는 수치를 바꾼 경우가 많았습니다. 다음 날 팀 모임에서도 비슷한 일이 있었습니다. 여러 사람이 같은 논문을 독립적으로 검토했는데, 수식의 상수를 바꾼 오류 하나는 아무도 찾지 못했습니다. 표에 실린 평균으로 다시 계산하면 확인할 수 있는 오류였습니다. 다음 실험에서 같은 지적을 비교할 수 있도록, 어느 문장을 의심했는지와 어떤 근거나 계산으로 확인했는지를 함께 기록하기로 했습니다.
 
-![가짜연구소 현장 부스의 녹색 Pseudo Lab 현수막과 전시 테이블](/assets/images/posts/aws-community-day-bedrock/booth.jpg)
-*행사 당일 직접 찍은 가짜연구소 부스. 책상 위에는 방문자들이 프로젝트를 살펴볼 수 있도록 노트북을 놓았습니다.*
+![초록색 가짜연구소 현수막 앞에서 부스를 찾은 참가자와 이야기하는 모습](/assets/images/posts/aws-community-day-bedrock/booth-overview.jpg)
+*가짜연구소 부스에서 참가자들에게 프로젝트를 소개하는 모습.* [부스 테이블 사진](/assets/images/posts/aws-community-day-bedrock/booth.jpg)
 
 팀 안에서 시험할 때는 오류를 준비하는 사람도 몇 명으로 정해져 있었습니다. 부스에 오신 분들이 저마다 다른 문장과 수치를 고쳐 주신 덕분에 다음 실험에서 어떤 사례를 더 살펴볼지 알 수 있었습니다. 체험을 준비하고 결과까지 정리해 주신 한신익 님께 감사드립니다.
+
+## 행사 시간표
+{: #event-schedule}
+
+![유리 지붕 아래 행사장으로 내려가는 입구](/assets/images/posts/aws-community-day-bedrock/venue-entrance.jpg)
+*11월 22일 스페이스쉐어 삼성역센터 입구.*
+
+[현장 배포 시간표 사진 확대](/assets/images/posts/aws-community-day-bedrock/onsite-agenda.jpg)
+
+<div style="overflow-x:auto" role="region" aria-labelledby="event-schedule" tabindex="0">
+<table style="min-width:42em"><thead><tr><th scope="col">시간 (KST)</th><th scope="col">리젠시홀</th><th scope="col">갤럭시홀</th><th scope="col">델피노홀</th><th scope="col">컨퍼런스 B룸</th></tr></thead>
+<tbody>
+<tr><th scope="row">13:00–13:30</th><td>등록·입장</td><td>등록·입장</td><td>등록·입장</td><td>등록·입장</td></tr>
+<tr><th scope="row">13:30–14:00</th><td>Be an Engineer</td><td>키노트 중계</td><td>키노트 중계</td><td>—</td></tr>
+<tr><th scope="row">14:00–14:30</th><td>Codex 제조 AI · 공준호</td><td>Optimum Neuron · 김준재</td><td>의생명 연구 에이전트 · 김가경</td><td>Strands Agents 시작</td></tr>
+<tr><th scope="row">14:30–14:50</th><td>휴식·부스 투어</td><td>휴식·부스 투어</td><td>휴식·부스 투어</td><td>Strands Agents 계속</td></tr>
+<tr><th scope="row">14:50–15:00</th><td>골든 자켓 · 최영훈</td><td>New Relic 모니터링 · 나요안나</td><td>AUSG와 ASBG · 이태경, 이은지</td><td>Strands Agents 계속</td></tr>
+<tr><th scope="row">15:00–15:30</th><td>삼성계정 · 김제민</td><td>EKS Auto Mode · 신홍석</td><td>유전체 분석 · 예성철</td><td>Strands Agents 계속</td></tr>
+<tr><th scope="row">15:30–16:00</th><td>도구 실행 격리 · 정영진</td><td>Slack 장애 대응 · 이승연</td><td>DevOps Agent 검증 · 김동현</td><td>Strands Agents 계속</td></tr>
+<tr><th scope="row">16:00–16:20</th><td>휴식·부스 투어</td><td>휴식·부스 투어</td><td>휴식·부스 투어</td><td>휴식·부스 투어</td></tr>
+<tr><th scope="row">16:20–16:30</th><td>Athena와 Snowflake · 엄상렬</td><td>GitLab 코드 리뷰 · 안병욱</td><td>AWS 커뮤니티 · 박태성</td><td>Lightsail 시작</td></tr>
+<tr><th scope="row">16:30–17:00</th><td>Lambda MicroVM · 박상운</td><td>AI 가계도 · 임채성</td><td>OWASP 에이전트 보안 · 유주훈</td><td>Lightsail 계속</td></tr>
+<tr><th scope="row">17:00–17:30</th><td>Aurora 장애 전환 · 김수빈</td><td>Bedrock 게이트웨이 · 문재승</td><td>EventBridge 변경 탐지 · 김병훈</td><td>Lightsail 계속</td></tr>
+<tr><th scope="row">17:30–18:00</th><td>클로징·럭키 드로우</td><td>—</td><td>—</td><td>—</td></tr>
+</tbody></table>
+</div>
 
 ## 오후 세션에서 들은 유전체 분석과 클라우드 운영 사례
 
@@ -84,6 +111,9 @@ Falsify 팀의 한신익 님은 논문 PDF에서 문장이나 수치를 골라 �
 ## 가짜연구소와 AWS 커뮤니티에서 함께한 분들
 
 전날 PyTorch Day Korea에서는 윤석찬 님의 TorchNeuron 키노트를 듣고 김윤서 님과 Jaebin J. 님의 Python·AWS 에이전트 핸즈온에도 참여했습니다. 이틀 동안 두 사용자 모임 덕분에 직접 실습도 하고 저희 연구도 소개할 수 있었습니다. [PyTorch Day 프로그램](https://pytorchday.kr/)
+
+![폐회 순서에 객석 뒤에서 바라본 참가자들과 무대](/assets/images/posts/aws-community-day-bedrock/closing-audience.jpg)
+*폐회 때의 무대와 객석.* [행사 공개 앨범](https://photos.app.goo.gl/6DwgB88nGgGQRyaG7)
 
 마지막 퀴즈에는 그날 들은 내용이 다시 나왔습니다. AWS 계정에서 어떤 API를 호출했는지 기록하는 서비스의 이름을 묻는 문제였는데, 바로 앞서 김병훈 님 발표에 나왔던 CloudTrail이 답이었습니다.
 
