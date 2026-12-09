@@ -15,46 +15,26 @@ header:
 
 {% include lang-switch.html %}
 
-11월 22일, 가짜연구소 발표자로 AWS Community Day Seoul 2026에 참여했습니다. GIW에서 단일세포와 병리 영상 연구 결과를 발표하고 돌아온 지 며칠 만이었습니다. 이번에는 발표에서 결론 하나를 내리기까지 저희 팀이 어떤 검토를 거쳤는지 소개했습니다. 오후에는 가짜연구소 부스에서 참가자분들과 논문에 오류를 심고 찾아보기도 했습니다.
+<figure style="display:block;margin:0;text-align:center">
+<a href="/assets/images/posts/aws-community-day-bedrock/venue-entrance.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/venue-entrance.jpg" alt="스페이스쉐어 삼성역센터 입구" style="width:100%;height:auto;object-fit:contain"></a>
+<figcaption>스페이스쉐어 삼성역센터 입구</figcaption>
+</figure>
 
-<a class="btn btn--primary" href="/assets/decks/aws-community-day-biomedical-research-agents.pdf">발표자료 보기 (PDF, 45쪽)</a>
-<a class="btn" href="#event-schedule">행사 시간표</a>
-
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:0.8rem;align-items:start">
-<figure style="display:block;margin:0;text-align:center">
-<a href="/assets/images/posts/aws-community-day-bedrock/speaker-card.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/speaker-card.jpg" alt="김가경 연사 카드와 의생명 연구 멀티에이전트 발표 안내" style="width:100%;height:auto;max-height:17rem;object-fit:contain"></a>
-<figcaption>김가경 연사 소개 · <a href="https://x.com/awskrug/status/2120306083382133163/photo/2">AWSKRUG</a></figcaption>
-</figure>
-<figure style="display:block;margin:0;text-align:center">
-<a href="/assets/images/posts/aws-community-day-bedrock/onsite-agenda.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/onsite-agenda.jpg" alt="트랙별 세션과 핸즈온이 인쇄된 행사 시간표" style="width:100%;height:auto;max-height:17rem;object-fit:contain"></a>
-<figcaption>현장 배포 시간표 (확대)</figcaption>
-</figure>
-</div>
-
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr));gap:0.8rem;align-items:start">
-<figure style="display:block;margin:0;text-align:center">
-<a href="/assets/images/posts/aws-community-day-bedrock/venue-entrance.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/venue-entrance.jpg" alt="스페이스쉐어 삼성역센터 입구" style="width:100%;height:auto;max-height:12rem;object-fit:contain"></a>
-<figcaption>행사장 입구</figcaption>
-</figure>
-<figure style="display:block;margin:0;text-align:center">
-<a href="/assets/images/posts/aws-community-day-bedrock/booth-overview.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/booth-overview.jpg" alt="초록색 가짜연구소 현수막 앞에서 부스를 찾은 참가자와 이야기하는 모습" style="width:100%;height:auto;max-height:12rem;object-fit:contain"></a>
-<figcaption>가짜연구소 부스 전경</figcaption>
-</figure>
-<figure style="display:block;margin:0;text-align:center">
-<a href="/assets/images/posts/aws-community-day-bedrock/closing-audience.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/closing-audience.jpg" alt="폐회 순서에 객석 뒤에서 바라본 참가자들과 무대" style="width:100%;height:auto;max-height:12rem;object-fit:contain"></a>
-<figcaption>폐회 때 무대와 객석 · <a href="https://photos.app.goo.gl/6DwgB88nGgGQRyaG7">행사 공개 앨범</a></figcaption>
-</figure>
-</div>
+11월 22일, 가짜연구소 발표자로 AWS Community Day Seoul 2026에 참여했습니다. GIW에서 단일세포와 병리 영상 연구 결과를 발표하고 돌아온 지 며칠 만이었습니다. 이번에는 발표에서 결론 하나를 내리기까지 저희 팀이 어떤 검토를 거쳤는지 소개했습니다. 가짜연구소 부스에서는 참가자분들과 논문에 오류를 심고 찾아보기도 했습니다.
 
 ## 행사 시간표
 {: #event-schedule}
+
+오후에 열린 이번 행사는 Darko Mesaroš의 키노트로 시작했습니다. 저는 키노트 직후 델피노홀의 첫 발표를 맡았습니다. 세 트랙에서 발표가 이어지는 동안 별도 실습실에서는 핸즈온도 진행되었습니다.
+
+<a class="btn btn--primary" href="/assets/decks/aws-community-day-biomedical-research-agents.pdf">발표자료 보기 (PDF, 45쪽)</a>
 
 <div style="overflow-x:auto" role="region" aria-labelledby="event-schedule" tabindex="0">
 <table style="min-width:42em"><thead><tr><th scope="col">시간 (KST)</th><th scope="col">리젠시홀</th><th scope="col">갤럭시홀</th><th scope="col">델피노홀</th><th scope="col">컨퍼런스 B룸</th></tr></thead>
 <tbody>
 <tr><th scope="row">13:00–13:30</th><td>등록·입장</td><td>등록·입장</td><td>등록·입장</td><td>등록·입장</td></tr>
 <tr><th scope="row">13:30–14:00</th><td>Be an Engineer</td><td>키노트 중계</td><td>키노트 중계</td><td>—</td></tr>
-<tr><th scope="row">14:00–14:30</th><td>Codex 제조 AI · 공준호</td><td>Optimum Neuron · 김준재</td><td>의생명 연구 에이전트 · 김가경</td><td>Strands Agents 시작</td></tr>
+<tr><th scope="row">14:00–14:30</th><td>Codex 제조 AI · 공준호</td><td>Optimum Neuron · 김준재</td><td style="background-color:#fff1cf;color:#302313;border-left:4px solid #b36b00"><strong>의생명 연구 에이전트 · 김가경</strong></td><td>Strands Agents 시작</td></tr>
 <tr><th scope="row">14:30–14:50</th><td>휴식·부스 투어</td><td>휴식·부스 투어</td><td>휴식·부스 투어</td><td>Strands Agents 계속</td></tr>
 <tr><th scope="row">14:50–15:00</th><td>골든 자켓 · 최영훈</td><td>New Relic 모니터링 · 나요안나</td><td>AUSG와 ASBG · 이태경, 이은지</td><td>Strands Agents 계속</td></tr>
 <tr><th scope="row">15:00–15:30</th><td>삼성계정 · 김제민</td><td>EKS Auto Mode · 신홍석</td><td>유전체 분석 · 예성철</td><td>Strands Agents 계속</td></tr>
@@ -67,8 +47,19 @@ header:
 </tbody></table>
 </div>
 
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:0.8rem;align-items:start">
+<figure style="display:block;margin:0;text-align:center">
+<a href="/assets/images/posts/aws-community-day-bedrock/onsite-agenda.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/onsite-agenda.jpg" alt="트랙별 세션과 핸즈온이 인쇄된 행사 시간표" style="width:100%;height:auto;max-height:17rem;object-fit:contain"></a>
+<figcaption>현장 배포 시간표 (확대)</figcaption>
+</figure>
+<figure style="display:block;margin:0;text-align:center">
+<a href="/assets/images/posts/aws-community-day-bedrock/speaker-card.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/speaker-card.jpg" alt="김가경 연사 카드와 의생명 연구 멀티에이전트 발표 안내" style="width:100%;height:auto;max-height:17rem;object-fit:contain"></a>
+<figcaption>김가경 연사 소개 · <a href="https://x.com/awskrug/status/2120306083382133163/photo/2">AWSKRUG</a></figcaption>
+</figure>
+</div>
+
 ![객석 뒤에서 찍은 AWS Community Day Seoul 2026 행사장](/assets/images/posts/aws-community-day-bedrock/hall.jpg)
-*발표를 앞두고 객석 뒤에서 찍은 행사장. 제 발표는 오후 2시 트랙 3 델피노홀에서 진행했습니다.* [발표 표지](/assets/images/posts/aws-community-day-bedrock/talk-title.png) · [행사 프로그램](https://event-us.kr/awskrug/event/137627)
+*발표 전 객석 뒤에서 찍은 행사장.* [발표 표지](/assets/images/posts/aws-community-day-bedrock/talk-title.png) · [행사 프로그램](https://event-us.kr/awskrug/event/137627)
 
 이날 키노트 ‘Be an Engineer’에서 Darko Mesaroš는 무대에 ‘서울’과 자신의 이름 ‘다르코’를 띄우고 한글을 읽었습니다. 한국에 도착한 뒤 공항에서 호텔로 가는 길에 배웠다고 합니다. AI에게 설명을 듣고 나면 이해한 것 같지만 혼자서도 읽을 수 있는지는 직접 해 봐야 안다는 이야기였습니다. 코드 리뷰에 대해서도 AI가 작성한 요약을 읽고 승인하기 전에 어느 줄이 어떻게 바뀌었는지 직접 보라고 했습니다. 바로 다음 시간에 제가 발표할 내용과도 통했습니다. 저희도 에이전트가 논문에서 오류를 찾았다고 하면 해당 문장과 표를 다시 열어 봅니다. [키노트 발표자료](https://docs.google.com/presentation/d/1KavNe8haFHsrKVN3PZxuvSPgTqBmfJec/edit)
 
@@ -108,6 +99,11 @@ NVIDIA 해커톤에서 만든 FlyGate에서는 Nemotron이 작성한 약물 안�
 
 최용호 님이 행사장에서 촬영한 인터뷰에는 가짜연구소 빌더 김수현 님이 나옵니다. 가짜연구소에서는 스터디나 연구를 기획해 이끄는 사람을 빌더, 프로젝트에 참여하는 팀원을 러너라고 부릅니다. 김수현 님은 이 활동에 어떻게 참여할 수 있는지 소개해 주셨습니다. [김수현 님의 가짜연구소 부스 인터뷰](https://kr.linkedin.com/posts/yongho1037_aws-pseudolab-%EA%B0%80%EC%A7%9C%EC%97%B0%EA%B5%AC%EC%86%8C-activity-7535179152501604352-c78-)
 
+<figure style="display:block;margin:0;text-align:center">
+<a href="/assets/images/posts/aws-community-day-bedrock/booth-overview.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/booth-overview.jpg" alt="초록색 가짜연구소 현수막 앞에서 부스를 찾은 참가자와 이야기하는 모습" style="width:100%;height:auto;object-fit:contain"></a>
+<figcaption>가짜연구소 부스 전경</figcaption>
+</figure>
+
 [부스 테이블 사진](/assets/images/posts/aws-community-day-bedrock/booth.jpg)
 
 Falsify 팀의 한신익 님은 논문 PDF에서 문장이나 수치를 골라 직접 고칠 수 있는 Paper Workbench를 만들어 오셨습니다. 부스에서는 두 가지를 해 봤습니다. 참가자분들은 논문에 직접 오류를 심고 AI가 어디를 지적하는지 확인했습니다. 저희가 미리 고쳐 둔 논문에서는 참가자분들이 직접 오류를 찾았습니다. 체험에 시간이 좀 걸렸는데도 차례를 기다려 주셨고, 쉬는 시간이 끝난 뒤 다시 오신 분도 있었습니다. 공들여 준비한 오류를 곧잘 찾아내시는 모습을 보니 뿌듯했습니다. [Paper Workbench](https://shinick-han.github.io/falsify-workbench/)
@@ -116,7 +112,7 @@ Falsify 팀의 한신익 님은 논문 PDF에서 문장이나 수치를 골라 �
 
 팀 안에서 시험할 때는 오류를 준비하는 사람도 몇 명으로 정해져 있었습니다. 부스에 오신 분들이 저마다 다른 문장과 수치를 고쳐 주신 덕분에 다음 실험에서 어떤 사례를 더 살펴볼지 알 수 있었습니다. 체험을 준비하고 결과까지 정리해 주신 한신익 님께 감사드립니다.
 
-## 오후 세션에서 들은 유전체 분석과 클라우드 운영 사례
+## 발표를 마치고 들은 유전체 분석과 클라우드 운영 사례
 
 오후 3시, 델피노홀에서 예성철 님은 공개 유전체 자료로 AWS HealthOmics에서 종양과 정상 시료를 분석한 경험을 소개하셨습니다. 두 파일만 약 329GB라 어디로 내려받을지부터 고민이었다고 합니다. 데이터가 있는 리전에서 작은 구간을 먼저 돌리면 파일을 옮기고 결과를 기다리는 수고를 줄일 수 있습니다. Kiro Crew에는 분석 절차와 입력 설정의 초안을 작성하고 승인된 작업의 진행 상황을 확인하는 일을 맡기셨습니다.
 
@@ -131,6 +127,11 @@ Falsify 팀의 한신익 님은 논문 PDF에서 문장이나 수치를 골라 �
 ## 가짜연구소와 AWS 커뮤니티에서 함께한 분들
 
 전날 PyTorch Day Korea에서는 윤석찬 님의 TorchNeuron 키노트를 듣고 김윤서 님과 Jaebin J. 님의 Python·AWS 에이전트 핸즈온에도 참여했습니다. 이틀 동안 두 사용자 모임 덕분에 직접 실습도 하고 저희 연구도 소개할 수 있었습니다. [PyTorch Day 프로그램](https://pytorchday.kr/)
+
+<figure style="display:block;margin:0;text-align:center">
+<a href="/assets/images/posts/aws-community-day-bedrock/closing-audience.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/closing-audience.jpg" alt="폐회 순서에 객석 뒤에서 바라본 참가자들과 무대" style="width:100%;height:auto;object-fit:contain"></a>
+<figcaption>폐회 때 무대와 객석 · <a href="https://photos.app.goo.gl/6DwgB88nGgGQRyaG7">행사 공개 앨범</a></figcaption>
+</figure>
 
 마지막 퀴즈에는 그날 들은 내용이 다시 나왔습니다. AWS 계정에서 어떤 API를 호출했는지 기록하는 서비스의 이름을 묻는 문제였는데, 바로 앞서 김병훈 님 발표에 나왔던 CloudTrail이 답이었습니다.
 

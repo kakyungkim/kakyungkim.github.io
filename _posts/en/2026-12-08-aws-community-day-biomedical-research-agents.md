@@ -15,46 +15,26 @@ header:
 
 {% include lang-switch.html %}
 
+<figure style="display:block;margin:0;text-align:center">
+<a href="/assets/images/posts/aws-community-day-bedrock/venue-entrance.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/venue-entrance.jpg" alt="Entrance to Space Share Samsung Station Center" style="width:100%;height:auto;object-fit:contain"></a>
+<figcaption>Entrance to Space Share Samsung Station Center</figcaption>
+</figure>
+
 On November 22, I spoke for PseudoLab at AWS Community Day Seoul 2026. A few days earlier, our team had presented its single-cell and pathology results at GIW. In Seoul I got to share another part of that work. I explained how we decided which findings we could put in a paper. At our booth, visitors tried a version of the experiment themselves by planting errors in papers and looking for ones we had hidden.
-
-<a class="btn btn--primary" href="/assets/decks/aws-community-day-biomedical-research-agents.pdf">View the slides (PDF, Korean, 45 pages)</a>
-<a class="btn" href="#event-schedule">Event schedule</a>
-
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:0.8rem;align-items:start">
-<figure style="display:block;margin:0;text-align:center">
-<a href="/assets/images/posts/aws-community-day-bedrock/speaker-card.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/speaker-card.jpg" alt="AWSKRUG speaker card for Ka-Kyung Kim’s talk on biomedical research agents" style="width:100%;height:auto;max-height:17rem;object-fit:contain"></a>
-<figcaption>Ka-Kyung Kim, speaker · <a href="https://x.com/awskrug/status/2120306083382133163/photo/2">AWSKRUG</a></figcaption>
-</figure>
-<figure style="display:block;margin:0;text-align:center">
-<a href="/assets/images/posts/aws-community-day-bedrock/onsite-agenda.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/onsite-agenda.jpg" alt="Printed timetable for all three tracks and the hands-on workshops" style="width:100%;height:auto;max-height:17rem;object-fit:contain"></a>
-<figcaption>Printed schedule (enlarge)</figcaption>
-</figure>
-</div>
-
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr));gap:0.8rem;align-items:start">
-<figure style="display:block;margin:0;text-align:center">
-<a href="/assets/images/posts/aws-community-day-bedrock/venue-entrance.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/venue-entrance.jpg" alt="Entrance to Space Share Samsung Station Center" style="width:100%;height:auto;max-height:12rem;object-fit:contain"></a>
-<figcaption>Venue entrance</figcaption>
-</figure>
-<figure style="display:block;margin:0;text-align:center">
-<a href="/assets/images/posts/aws-community-day-bedrock/booth-overview.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/booth-overview.jpg" alt="A visitor talking with the booth team behind the green PseudoLab banner" style="width:100%;height:auto;max-height:12rem;object-fit:contain"></a>
-<figcaption>PseudoLab booth</figcaption>
-</figure>
-<figure style="display:block;margin:0;text-align:center">
-<a href="/assets/images/posts/aws-community-day-bedrock/closing-audience.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/closing-audience.jpg" alt="The audience and stage seen from the back of the hall during closing" style="width:100%;height:auto;max-height:12rem;object-fit:contain"></a>
-<figcaption>Stage and audience at closing · <a href="https://photos.app.goo.gl/6DwgB88nGgGQRyaG7">Event album</a></figcaption>
-</figure>
-</div>
 
 ## Event schedule
 {: #event-schedule}
+
+Darko Mesaroš opened the afternoon with his keynote. I gave the first talk in Delpino Hall immediately afterward. Talks ran across three tracks, with hands-on workshops in a separate room.
+
+<a class="btn btn--primary" href="/assets/decks/aws-community-day-biomedical-research-agents.pdf">View the slides (PDF, Korean, 45 pages)</a>
 
 <div style="overflow-x:auto" role="region" aria-labelledby="event-schedule" tabindex="0">
 <table style="min-width:42em"><thead><tr><th scope="col">Time (KST)</th><th scope="col">Regency Hall</th><th scope="col">Galaxy Hall</th><th scope="col">Delpino Hall</th><th scope="col">Conference Room B</th></tr></thead>
 <tbody>
 <tr><th scope="row">13:00–13:30</th><td>Registration</td><td>Registration</td><td>Registration</td><td>Registration</td></tr>
 <tr><th scope="row">13:30–14:00</th><td>Be an Engineer</td><td>Keynote simulcast</td><td>Keynote simulcast</td><td>—</td></tr>
-<tr><th scope="row">14:00–14:30</th><td>Manufacturing AI with Codex</td><td>Optimum Neuron inference costs</td><td>Biomedical research agents</td><td>Strands Agents workshop</td></tr>
+<tr><th scope="row">14:00–14:30</th><td>Manufacturing AI with Codex</td><td>Optimum Neuron inference costs</td><td style="background-color:#fff1cf;color:#302313;border-left:4px solid #b36b00"><strong>Biomedical research agents · Ka-Kyung Kim</strong></td><td>Strands Agents workshop</td></tr>
 <tr><th scope="row">14:30–14:50</th><td>Break and booth visits</td><td>Break and booth visits</td><td>Break and booth visits</td><td>Strands Agents (cont.)</td></tr>
 <tr><th scope="row">14:50–15:00</th><td>AWS Golden Jacket</td><td>New Relic monitoring</td><td>AUSG and ASBG</td><td>Strands Agents (cont.)</td></tr>
 <tr><th scope="row">15:00–15:30</th><td>Samsung Account operations</td><td>EKS Auto Mode</td><td>Genomics with HealthOmics</td><td>Strands Agents (cont.)</td></tr>
@@ -67,8 +47,19 @@ On November 22, I spoke for PseudoLab at AWS Community Day Seoul 2026. A few day
 </tbody></table>
 </div>
 
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:0.8rem;align-items:start">
+<figure style="display:block;margin:0;text-align:center">
+<a href="/assets/images/posts/aws-community-day-bedrock/onsite-agenda.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/onsite-agenda.jpg" alt="Printed timetable for all three tracks and the hands-on workshops" style="width:100%;height:auto;max-height:17rem;object-fit:contain"></a>
+<figcaption>Printed schedule (enlarge)</figcaption>
+</figure>
+<figure style="display:block;margin:0;text-align:center">
+<a href="/assets/images/posts/aws-community-day-bedrock/speaker-card.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/speaker-card.jpg" alt="AWSKRUG speaker card for Ka-Kyung Kim’s talk on biomedical research agents" style="width:100%;height:auto;max-height:17rem;object-fit:contain"></a>
+<figcaption>Ka-Kyung Kim, speaker · <a href="https://x.com/awskrug/status/2120306083382133163/photo/2">AWSKRUG</a></figcaption>
+</figure>
+</div>
+
 ![The AWS Community Day Seoul 2026 audience and stage, seen from the back of the room](/assets/images/posts/aws-community-day-bedrock/hall.jpg)
-*I took this photo before my talk. My session was at 2 p.m. in the Delpino Hall, on Track 3.* [My title slide (Korean)](/assets/images/posts/aws-community-day-bedrock/talk-title.png) · [Event program](https://event-us.kr/awskrug/event/137627)
+*The view from the back of the room before my talk.* [My title slide (Korean)](/assets/images/posts/aws-community-day-bedrock/talk-title.png) · [Event program](https://event-us.kr/awskrug/event/137627)
 
 In “Be an Engineer,” Darko Mesaroš put 서울 (Seoul) and 다르코 (Darko) on screen and read them aloud. He had started learning to read Korean on the way from the airport to his hotel. Standing in front of an audience was a good test of what he could do on his own after getting an explanation from AI. He made a similar point about code review. Before approving a change, read the diff yourself. I was about to present our own version of that advice. When an agent says it has found an error in a paper, we reopen the passage and check the table. [Keynote slides](https://docs.google.com/presentation/d/1KavNe8haFHsrKVN3PZxuvSPgTqBmfJec/edit)
 
@@ -105,6 +96,11 @@ In our first four weeks of Falsify, we scored the reviewers against an answer ke
 
 Yongho Choi filmed an interview at our booth with Soohyun Kim, one of PseudoLab’s builders. At PseudoLab, builders organize a study or research project, and runners join the team to work on it. Soohyun explained how people can get involved. [Soohyun Kim’s booth interview (Korean)](https://kr.linkedin.com/posts/yongho1037_aws-pseudolab-%EA%B0%80%EC%A7%9C%EC%97%B0%EA%B5%AC%EC%86%8C-activity-7535179152501604352-c78-)
 
+<figure style="display:block;margin:0;text-align:center">
+<a href="/assets/images/posts/aws-community-day-bedrock/booth-overview.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/booth-overview.jpg" alt="A visitor talking with the booth team behind the green PseudoLab banner" style="width:100%;height:auto;object-fit:contain"></a>
+<figcaption>PseudoLab booth</figcaption>
+</figure>
+
 [Closer view of the booth table](/assets/images/posts/aws-community-day-bedrock/booth.jpg)
 
 Shinick Han from the Falsify team built Paper Workbench so visitors could select a sentence or number in a paper, change it and see whether the AI reviewer caught the edit. We also gave visitors papers with errors we had planted and let them try their hand at finding them. Some people waited for a turn or came back after the break. It was gratifying to see how readily they spotted changes we had worked hard to hide. [Paper Workbench](https://shinick-han.github.io/falsify-workbench/)
@@ -113,7 +109,7 @@ Shinick’s event tally counted each valid edit once. Of 51 edits, the reviewer 
 
 Letting visitors choose what to change gave us examples we would never have picked within the team. Thanks especially to Shinick for building Paper Workbench, preparing the activity and going through the results afterward.
 
-## Genomics and cloud operations in the afternoon sessions
+## Genomics and cloud operations talks I attended after mine
 
 At 3 p.m. in Delpino Hall, Seongcheol Ye (예성철) from Yonsei University described running a tumor–normal pair from the public Genome in a Bottle project on AWS HealthOmics. The two files alone came to about 329 GB. Trying a small interval in the region where the data already lived could save a long transfer and a long wait. Kiro Crew helped draft the workflow and inputs and monitored approved runs.
 
@@ -128,6 +124,11 @@ At 5 in the same room, Byeonghun Kim from Toss Income described deciding which A
 ## The communities behind the event
 
 The previous day at PyTorch Day Korea, I attended Channy Yun’s TorchNeuron keynote and joined Yoonseo Kim and Jaebin J.’s hands-on Python and AWS agent workshop. Over one weekend, the two communities gave me a chance to learn as a participant and share our work as a speaker. [PyTorch Day program](https://pytorchday.kr/)
+
+<figure style="display:block;margin:0;text-align:center">
+<a href="/assets/images/posts/aws-community-day-bedrock/closing-audience.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/closing-audience.jpg" alt="The audience and stage seen from the back of the hall during closing" style="width:100%;height:auto;object-fit:contain"></a>
+<figcaption>Stage and audience at closing · <a href="https://photos.app.goo.gl/6DwgB88nGgGQRyaG7">Event album</a></figcaption>
+</figure>
 
 The closing quiz brought back something from Byeonghun Kim’s talk. Which AWS service records API calls in an account? We’d just seen the answer in his presentation. It was CloudTrail.
 
