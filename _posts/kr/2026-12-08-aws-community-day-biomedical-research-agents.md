@@ -91,7 +91,7 @@ AWS 발표에서는 이 과정에서 Amazon Bedrock Guardrails의 근거 확인 
 
 ## 가짜연구소 부스의 Paper Workbench
 
-최용호 님이 행사장에서 촬영한 인터뷰에는 가짜연구소 빌더 김수현 님이 나옵니다. 가짜연구소에서는 스터디나 연구를 기획해 이끄는 사람을 빌더, 프로젝트에 참여하는 팀원을 러너라고 부릅니다. 김수현 님은 이 활동에 어떻게 참여할 수 있는지 소개해 주셨습니다. [김수현 님의 가짜연구소 부스 인터뷰](https://kr.linkedin.com/posts/yongho1037_aws-pseudolab-%EA%B0%80%EC%A7%9C%EC%97%B0%EA%B5%AC%EC%86%8C-activity-7535179152501604352-c78-)
+김수현 님은 최용호 님과의 부스 인터뷰에서 가짜연구소 프로젝트에 참여하는 방법을 소개해 주셨습니다. [김수현 님의 가짜연구소 부스 인터뷰](https://kr.linkedin.com/posts/yongho1037_aws-pseudolab-%EA%B0%80%EC%A7%9C%EC%97%B0%EA%B5%AC%EC%86%8C-activity-7535179152501604352-c78-)
 
 <figure style="display:block;margin:0;text-align:center">
 <a href="/assets/images/posts/aws-community-day-bedrock/booth-overview.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/booth-overview.jpg" alt="초록색 가짜연구소 현수막 앞에서 부스를 찾은 참가자와 이야기하는 모습" style="width:100%;height:auto;object-fit:contain"></a>

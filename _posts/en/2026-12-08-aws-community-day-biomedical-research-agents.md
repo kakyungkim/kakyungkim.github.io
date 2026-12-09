@@ -93,7 +93,7 @@ In the first round I showed at the talk, the reviewer flagged 38 issues in one p
 
 ## Paper Workbench at the PseudoLab booth
 
-Yongho Choi filmed an interview at our booth with Soohyun Kim, one of PseudoLab's builders. At PseudoLab, builders organize a study or research project, and runners join the team to work on it. Soohyun explained how people can get involved. [Soohyun Kim's booth interview (Korean)](https://kr.linkedin.com/posts/yongho1037_aws-pseudolab-%EA%B0%80%EC%A7%9C%EC%97%B0%EA%B5%AC%EC%86%8C-activity-7535179152501604352-c78-)
+At our booth, Soohyun Kim spoke with Yongho Choi about how to join a PseudoLab project. [Soohyun Kim's booth interview (Korean)](https://kr.linkedin.com/posts/yongho1037_aws-pseudolab-%EA%B0%80%EC%A7%9C%EC%97%B0%EA%B5%AC%EC%86%8C-activity-7535179152501604352-c78-)
 
 <figure style="display:block;margin:0;text-align:center">
 <a href="/assets/images/posts/aws-community-day-bedrock/booth-overview.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/booth-overview.jpg" alt="A visitor talking with the booth team behind the green PseudoLab banner" style="width:100%;height:auto;object-fit:contain"></a>
