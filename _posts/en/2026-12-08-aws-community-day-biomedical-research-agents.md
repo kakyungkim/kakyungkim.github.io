@@ -34,7 +34,7 @@ Darko Mesaroš opened the afternoon with his keynote. I gave the first talk in D
 <tbody>
 <tr><th scope="row">13:00–13:30</th><td>Registration</td><td>Registration</td><td>Registration</td><td>Registration</td></tr>
 <tr><th scope="row">13:30–14:00</th><td>Be an Engineer</td><td>Keynote simulcast</td><td>Keynote simulcast</td><td>—</td></tr>
-<tr><th scope="row">14:00–14:30</th><td>Manufacturing AI with Codex</td><td>Optimum Neuron inference costs</td><td style="background-color:#fff1cf;color:#302313;border-left:4px solid #b36b00"><strong>Biomedical research agents · Ka-Kyung Kim</strong></td><td>Strands Agents workshop</td></tr>
+<tr><th scope="row">14:00–14:30</th><td>Manufacturing AI with Codex</td><td>Optimum Neuron inference costs</td><td style="background-color:#eaf3fa;color:#000;border-left:4px solid #477492"><strong>Biomedical research agents · Ka-Kyung Kim</strong></td><td>Strands Agents workshop</td></tr>
 <tr><th scope="row">14:30–14:50</th><td>Break and booth visits</td><td>Break and booth visits</td><td>Break and booth visits</td><td>Strands Agents (cont.)</td></tr>
 <tr><th scope="row">14:50–15:00</th><td>AWS Golden Jacket</td><td>New Relic monitoring</td><td>AUSG and ASBG</td><td>Strands Agents (cont.)</td></tr>
 <tr><th scope="row">15:00–15:30</th><td>Samsung Account operations</td><td>EKS Auto Mode</td><td>Genomics with HealthOmics</td><td>Strands Agents (cont.)</td></tr>
