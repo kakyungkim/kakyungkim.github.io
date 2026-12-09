@@ -17,6 +17,8 @@ header:
 
 On November 22, I spoke for PseudoLab at AWS Community Day Seoul 2026. A few days earlier, our team had presented its single-cell and pathology results at GIW. In Seoul I got to share another part of that work. I explained how we decided which findings we could put in a paper. At our booth, visitors tried a version of the experiment themselves by planting errors in papers and looking for ones we had hidden.
 
+<a class="btn btn--primary" href="/assets/decks/aws-community-day-biomedical-research-agents.pdf">View the slides (PDF, Korean, 45 pages)</a>
+
 ![The AWS Community Day Seoul 2026 audience and stage, seen from the back of the room](/assets/images/posts/aws-community-day-bedrock/hall.jpg)
 *I took this photo before my talk. My session was at 2 p.m. in the Delpino Hall, on Track 3.* [My title slide (Korean)](/assets/images/posts/aws-community-day-bedrock/talk-title.png) · [Event program](https://event-us.kr/awskrug/event/137627)
 
@@ -32,7 +34,7 @@ Our pathology work posed a different problem. We could distinguish HPV-positive 
 
 In FlyGate, our NVIDIA hackathon project, we checked numbers in Nemotron’s drug safety reports against the source documents. For the AWS talk, I wanted to see how consistently a model could review an analysis we had already finished. The pathology slides and code stayed on our server. I chose which result files the model could read and checked for identifiers and email addresses before sending them through the Bedrock Converse API. The model assessed the baseline comparison and the evidence for our claims. We read its responses and ran our preset rules locally. [Architecture diagram from the talk (Korean)](/assets/images/posts/aws-community-day-bedrock/workflow.png)
 
-I enabled model invocation logging to S3 and verified that a test call produced a log file through an administrator account. With credentials scoped to model invocation, I received a response and a request ID but lacked the permission to read the log. Matching that request to the stored record still requires a separate reader. [My full slide deck (PDF, Korean)](https://drive.google.com/file/d/1RdUNvb2WoTU-ywpgYbw_qzU1B_wLvwxa/view)
+I enabled model invocation logging to S3 and verified that a test call produced a log file through an administrator account. With credentials scoped to model invocation, I received a response and a request ID but lacked the permission to read the log. Matching that request to the stored record still requires a separate reader. [My full slide deck (PDF, Korean)](/assets/decks/aws-community-day-biomedical-research-agents.pdf)
 
 ## Two reviews of the same result
 

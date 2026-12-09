@@ -17,6 +17,8 @@ header:
 
 11월 22일, 가짜연구소 발표자로 AWS Community Day Seoul 2026에 참여했습니다. GIW에서 단일세포와 병리 영상 연구 결과를 발표하고 돌아온 지 며칠 만이었습니다. 이번에는 발표에서 결론 하나를 내리기까지 저희 팀이 어떤 검토를 거쳤는지 소개했습니다. 오후에는 가짜연구소 부스에서 참가자분들과 논문에 오류를 심고 찾아보기도 했습니다.
 
+<a class="btn btn--primary" href="/assets/decks/aws-community-day-biomedical-research-agents.pdf">발표자료 보기 (PDF, 45쪽)</a>
+
 ![객석 뒤에서 찍은 AWS Community Day Seoul 2026 행사장](/assets/images/posts/aws-community-day-bedrock/hall.jpg)
 *발표를 앞두고 객석 뒤에서 찍은 행사장. 제 발표는 오후 2시 트랙 3 델피노홀에서 진행했습니다.* [발표 표지](/assets/images/posts/aws-community-day-bedrock/talk-title.png) · [행사 프로그램](https://event-us.kr/awskrug/event/137627)
 
@@ -35,7 +37,7 @@ NVIDIA 해커톤에서 만든 FlyGate에서는 Nemotron이 작성한 약물 안�
 ![병리 영상과 계산은 로컬에 두고 허용한 결과 파일만 Amazon Bedrock에 보내 비평을 받는 흐름](/assets/images/posts/aws-community-day-bedrock/workflow.png)
 *발표자료 17쪽. 왼쪽은 저희 서버에 남긴 자료와 코드, 오른쪽은 이번에 사용한 AWS 서비스입니다.*
 
-호출 기록은 S3에 저장했습니다. 관리자 계정으로는 시험 호출 뒤 로그 파일이 생긴 것을 확인했습니다. 모델 호출 권한만 준 계정으로도 응답과 요청 ID를 받았지만, 이 계정으로는 저장된 로그를 읽을 수 없었습니다. 해당 요청을 로그에서 찾는 일은 별도 권한으로 확인할 과제로 남았습니다. [제 발표자료 전체(PDF)](https://drive.google.com/file/d/1RdUNvb2WoTU-ywpgYbw_qzU1B_wLvwxa/view)
+호출 기록은 S3에 저장했습니다. 관리자 계정으로는 시험 호출 뒤 로그 파일이 생긴 것을 확인했습니다. 모델 호출 권한만 준 계정으로도 응답과 요청 ID를 받았지만, 이 계정으로는 저장된 로그를 읽을 수 없었습니다. 해당 요청을 로그에서 찾는 일은 별도 권한으로 확인할 과제로 남았습니다. [제 발표자료 전체(PDF)](/assets/decks/aws-community-day-biomedical-research-agents.pdf)
 
 ## 같은 분석을 두 번 검토한 결과
 
