@@ -20,6 +20,53 @@ header:
 <a class="btn btn--primary" href="/assets/decks/aws-community-day-biomedical-research-agents.pdf">발표자료 보기 (PDF, 45쪽)</a>
 <a class="btn" href="#event-schedule">행사 시간표</a>
 
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:0.8rem;align-items:start">
+<figure style="display:block;margin:0;text-align:center">
+<a href="/assets/images/posts/aws-community-day-bedrock/speaker-card.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/speaker-card.jpg" alt="김가경 연사 카드와 의생명 연구 멀티에이전트 발표 안내" style="width:100%;height:auto;max-height:17rem;object-fit:contain"></a>
+<figcaption>김가경 연사 소개 · <a href="https://x.com/awskrug/status/2120306083382133163/photo/2">AWSKRUG</a></figcaption>
+</figure>
+<figure style="display:block;margin:0;text-align:center">
+<a href="/assets/images/posts/aws-community-day-bedrock/onsite-agenda.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/onsite-agenda.jpg" alt="트랙별 세션과 핸즈온이 인쇄된 행사 시간표" style="width:100%;height:auto;max-height:17rem;object-fit:contain"></a>
+<figcaption>현장 배포 시간표 (확대)</figcaption>
+</figure>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr));gap:0.8rem;align-items:start">
+<figure style="display:block;margin:0;text-align:center">
+<a href="/assets/images/posts/aws-community-day-bedrock/venue-entrance.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/venue-entrance.jpg" alt="스페이스쉐어 삼성역센터 입구" style="width:100%;height:auto;max-height:12rem;object-fit:contain"></a>
+<figcaption>행사장 입구</figcaption>
+</figure>
+<figure style="display:block;margin:0;text-align:center">
+<a href="/assets/images/posts/aws-community-day-bedrock/booth-overview.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/booth-overview.jpg" alt="초록색 가짜연구소 현수막 앞에서 부스를 찾은 참가자와 이야기하는 모습" style="width:100%;height:auto;max-height:12rem;object-fit:contain"></a>
+<figcaption>가짜연구소 부스 전경</figcaption>
+</figure>
+<figure style="display:block;margin:0;text-align:center">
+<a href="/assets/images/posts/aws-community-day-bedrock/closing-audience.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/closing-audience.jpg" alt="폐회 순서에 객석 뒤에서 바라본 참가자들과 무대" style="width:100%;height:auto;max-height:12rem;object-fit:contain"></a>
+<figcaption>폐회 때 무대와 객석 · <a href="https://photos.app.goo.gl/6DwgB88nGgGQRyaG7">행사 공개 앨범</a></figcaption>
+</figure>
+</div>
+
+## 행사 시간표
+{: #event-schedule}
+
+<div style="overflow-x:auto" role="region" aria-labelledby="event-schedule" tabindex="0">
+<table style="min-width:42em"><thead><tr><th scope="col">시간 (KST)</th><th scope="col">리젠시홀</th><th scope="col">갤럭시홀</th><th scope="col">델피노홀</th><th scope="col">컨퍼런스 B룸</th></tr></thead>
+<tbody>
+<tr><th scope="row">13:00–13:30</th><td>등록·입장</td><td>등록·입장</td><td>등록·입장</td><td>등록·입장</td></tr>
+<tr><th scope="row">13:30–14:00</th><td>Be an Engineer</td><td>키노트 중계</td><td>키노트 중계</td><td>—</td></tr>
+<tr><th scope="row">14:00–14:30</th><td>Codex 제조 AI · 공준호</td><td>Optimum Neuron · 김준재</td><td>의생명 연구 에이전트 · 김가경</td><td>Strands Agents 시작</td></tr>
+<tr><th scope="row">14:30–14:50</th><td>휴식·부스 투어</td><td>휴식·부스 투어</td><td>휴식·부스 투어</td><td>Strands Agents 계속</td></tr>
+<tr><th scope="row">14:50–15:00</th><td>골든 자켓 · 최영훈</td><td>New Relic 모니터링 · 나요안나</td><td>AUSG와 ASBG · 이태경, 이은지</td><td>Strands Agents 계속</td></tr>
+<tr><th scope="row">15:00–15:30</th><td>삼성계정 · 김제민</td><td>EKS Auto Mode · 신홍석</td><td>유전체 분석 · 예성철</td><td>Strands Agents 계속</td></tr>
+<tr><th scope="row">15:30–16:00</th><td>도구 실행 격리 · 정영진</td><td>Slack 장애 대응 · 이승연</td><td>DevOps Agent 검증 · 김동현</td><td>Strands Agents 계속</td></tr>
+<tr><th scope="row">16:00–16:20</th><td>휴식·부스 투어</td><td>휴식·부스 투어</td><td>휴식·부스 투어</td><td>휴식·부스 투어</td></tr>
+<tr><th scope="row">16:20–16:30</th><td>Athena와 Snowflake · 엄상렬</td><td>GitLab 코드 리뷰 · 안병욱</td><td>AWS 커뮤니티 · 박태성</td><td>Lightsail 시작</td></tr>
+<tr><th scope="row">16:30–17:00</th><td>Lambda MicroVM · 박상운</td><td>AI 가계도 · 임채성</td><td>OWASP 에이전트 보안 · 유주훈</td><td>Lightsail 계속</td></tr>
+<tr><th scope="row">17:00–17:30</th><td>Aurora 장애 전환 · 김수빈</td><td>Bedrock 게이트웨이 · 문재승</td><td>EventBridge 변경 탐지 · 김병훈</td><td>Lightsail 계속</td></tr>
+<tr><th scope="row">17:30–18:00</th><td>클로징·럭키 드로우</td><td>—</td><td>—</td><td>—</td></tr>
+</tbody></table>
+</div>
+
 ![객석 뒤에서 찍은 AWS Community Day Seoul 2026 행사장](/assets/images/posts/aws-community-day-bedrock/hall.jpg)
 *발표를 앞두고 객석 뒤에서 찍은 행사장. 제 발표는 오후 2시 트랙 3 델피노홀에서 진행했습니다.* [발표 표지](/assets/images/posts/aws-community-day-bedrock/talk-title.png) · [행사 프로그램](https://event-us.kr/awskrug/event/137627)
 
@@ -61,40 +108,13 @@ NVIDIA 해커톤에서 만든 FlyGate에서는 Nemotron이 작성한 약물 안�
 
 최용호 님이 행사장에서 촬영한 인터뷰에는 가짜연구소 빌더 김수현 님이 나옵니다. 가짜연구소에서는 스터디나 연구를 기획해 이끄는 사람을 빌더, 프로젝트에 참여하는 팀원을 러너라고 부릅니다. 김수현 님은 이 활동에 어떻게 참여할 수 있는지 소개해 주셨습니다. [김수현 님의 가짜연구소 부스 인터뷰](https://kr.linkedin.com/posts/yongho1037_aws-pseudolab-%EA%B0%80%EC%A7%9C%EC%97%B0%EA%B5%AC%EC%86%8C-activity-7535179152501604352-c78-)
 
+[부스 테이블 사진](/assets/images/posts/aws-community-day-bedrock/booth.jpg)
+
 Falsify 팀의 한신익 님은 논문 PDF에서 문장이나 수치를 골라 직접 고칠 수 있는 Paper Workbench를 만들어 오셨습니다. 부스에서는 두 가지를 해 봤습니다. 참가자분들은 논문에 직접 오류를 심고 AI가 어디를 지적하는지 확인했습니다. 저희가 미리 고쳐 둔 논문에서는 참가자분들이 직접 오류를 찾았습니다. 체험에 시간이 좀 걸렸는데도 차례를 기다려 주셨고, 쉬는 시간이 끝난 뒤 다시 오신 분도 있었습니다. 공들여 준비한 오류를 곧잘 찾아내시는 모습을 보니 뿌듯했습니다. [Paper Workbench](https://shinick-han.github.io/falsify-workbench/)
 
 행사 뒤 한신익 님이 정리한 기록을 보면 참가자가 제출한 유효한 수정 51건 중 AI가 찾아낸 것은 38건이었습니다. 4건은 일부만 찾아냈고 9건은 놓쳤습니다. 놓친 사례에는 수치를 바꾼 경우가 많았습니다. 다음 날 팀 모임에서도 비슷한 일이 있었습니다. 여러 사람이 같은 논문을 독립적으로 검토했는데, 수식의 상수를 바꾼 오류 하나는 아무도 찾지 못했습니다. 표에 실린 평균으로 다시 계산하면 확인할 수 있는 오류였습니다. 다음 실험에서 같은 지적을 비교할 수 있도록, 어느 문장을 의심했는지와 어떤 근거나 계산으로 확인했는지를 함께 기록하기로 했습니다.
 
-![초록색 가짜연구소 현수막 앞에서 부스를 찾은 참가자와 이야기하는 모습](/assets/images/posts/aws-community-day-bedrock/booth-overview.jpg)
-*가짜연구소 부스에서 참가자들에게 프로젝트를 소개하는 모습.* [부스 테이블 사진](/assets/images/posts/aws-community-day-bedrock/booth.jpg)
-
 팀 안에서 시험할 때는 오류를 준비하는 사람도 몇 명으로 정해져 있었습니다. 부스에 오신 분들이 저마다 다른 문장과 수치를 고쳐 주신 덕분에 다음 실험에서 어떤 사례를 더 살펴볼지 알 수 있었습니다. 체험을 준비하고 결과까지 정리해 주신 한신익 님께 감사드립니다.
-
-## 행사 시간표
-{: #event-schedule}
-
-![유리 지붕 아래 행사장으로 내려가는 입구](/assets/images/posts/aws-community-day-bedrock/venue-entrance.jpg)
-*11월 22일 스페이스쉐어 삼성역센터 입구.*
-
-[현장 배포 시간표 사진 확대](/assets/images/posts/aws-community-day-bedrock/onsite-agenda.jpg)
-
-<div style="overflow-x:auto" role="region" aria-labelledby="event-schedule" tabindex="0">
-<table style="min-width:42em"><thead><tr><th scope="col">시간 (KST)</th><th scope="col">리젠시홀</th><th scope="col">갤럭시홀</th><th scope="col">델피노홀</th><th scope="col">컨퍼런스 B룸</th></tr></thead>
-<tbody>
-<tr><th scope="row">13:00–13:30</th><td>등록·입장</td><td>등록·입장</td><td>등록·입장</td><td>등록·입장</td></tr>
-<tr><th scope="row">13:30–14:00</th><td>Be an Engineer</td><td>키노트 중계</td><td>키노트 중계</td><td>—</td></tr>
-<tr><th scope="row">14:00–14:30</th><td>Codex 제조 AI · 공준호</td><td>Optimum Neuron · 김준재</td><td>의생명 연구 에이전트 · 김가경</td><td>Strands Agents 시작</td></tr>
-<tr><th scope="row">14:30–14:50</th><td>휴식·부스 투어</td><td>휴식·부스 투어</td><td>휴식·부스 투어</td><td>Strands Agents 계속</td></tr>
-<tr><th scope="row">14:50–15:00</th><td>골든 자켓 · 최영훈</td><td>New Relic 모니터링 · 나요안나</td><td>AUSG와 ASBG · 이태경, 이은지</td><td>Strands Agents 계속</td></tr>
-<tr><th scope="row">15:00–15:30</th><td>삼성계정 · 김제민</td><td>EKS Auto Mode · 신홍석</td><td>유전체 분석 · 예성철</td><td>Strands Agents 계속</td></tr>
-<tr><th scope="row">15:30–16:00</th><td>도구 실행 격리 · 정영진</td><td>Slack 장애 대응 · 이승연</td><td>DevOps Agent 검증 · 김동현</td><td>Strands Agents 계속</td></tr>
-<tr><th scope="row">16:00–16:20</th><td>휴식·부스 투어</td><td>휴식·부스 투어</td><td>휴식·부스 투어</td><td>휴식·부스 투어</td></tr>
-<tr><th scope="row">16:20–16:30</th><td>Athena와 Snowflake · 엄상렬</td><td>GitLab 코드 리뷰 · 안병욱</td><td>AWS 커뮤니티 · 박태성</td><td>Lightsail 시작</td></tr>
-<tr><th scope="row">16:30–17:00</th><td>Lambda MicroVM · 박상운</td><td>AI 가계도 · 임채성</td><td>OWASP 에이전트 보안 · 유주훈</td><td>Lightsail 계속</td></tr>
-<tr><th scope="row">17:00–17:30</th><td>Aurora 장애 전환 · 김수빈</td><td>Bedrock 게이트웨이 · 문재승</td><td>EventBridge 변경 탐지 · 김병훈</td><td>Lightsail 계속</td></tr>
-<tr><th scope="row">17:30–18:00</th><td>클로징·럭키 드로우</td><td>—</td><td>—</td><td>—</td></tr>
-</tbody></table>
-</div>
 
 ## 오후 세션에서 들은 유전체 분석과 클라우드 운영 사례
 
@@ -111,9 +131,6 @@ Falsify 팀의 한신익 님은 논문 PDF에서 문장이나 수치를 골라 �
 ## 가짜연구소와 AWS 커뮤니티에서 함께한 분들
 
 전날 PyTorch Day Korea에서는 윤석찬 님의 TorchNeuron 키노트를 듣고 김윤서 님과 Jaebin J. 님의 Python·AWS 에이전트 핸즈온에도 참여했습니다. 이틀 동안 두 사용자 모임 덕분에 직접 실습도 하고 저희 연구도 소개할 수 있었습니다. [PyTorch Day 프로그램](https://pytorchday.kr/)
-
-![폐회 순서에 객석 뒤에서 바라본 참가자들과 무대](/assets/images/posts/aws-community-day-bedrock/closing-audience.jpg)
-*폐회 때의 무대와 객석.* [행사 공개 앨범](https://photos.app.goo.gl/6DwgB88nGgGQRyaG7)
 
 마지막 퀴즈에는 그날 들은 내용이 다시 나왔습니다. AWS 계정에서 어떤 API를 호출했는지 기록하는 서비스의 이름을 묻는 문제였는데, 바로 앞서 김병훈 님 발표에 나왔던 CloudTrail이 답이었습니다.
 
