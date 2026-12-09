@@ -3,10 +3,10 @@ layout: single
 title: "Amazon Bedrock에 연구 결과 검토를 맡겨 보니 | AWS Community Day Seoul 2026"
 date: 2026-12-08 09:00:00 +0900
 lang: kr
-ref: aws-community-day-bedrock
+ref: aws-community-day-biomedical-research-agents
 categories: [AI & Tooling, Research & Community]
 tags: [AWS Community Day, AWSKRUG, Amazon Bedrock, AI Agents, AutoBioX, Falsify, PseudoLab]
-permalink: /kr/2026/12/08/aws-community-day-bedrock/
+permalink: /kr/2026/12/08/aws-community-day-biomedical-research-agents/
 excerpt: "분석 결과 세 건을 Amazon Bedrock에서 두 번씩 검토했습니다. 같은 모델의 판단이 달라진 항목과, 논문에 일부러 넣은 오류가 높은 근거 점수를 받은 사례를 소개합니다."
 header:
   teaser: /assets/images/posts/aws-community-day-bedrock/review-kr.png
@@ -15,14 +15,12 @@ header:
 
 {% include lang-switch.html %}
 
-11월 22일 AWS Community Day Seoul 2026에서 가짜연구소 발표자로 참여했습니다. GIW에서는 AutoBioX의 단일세포와 병리 영상 연구 결과를 소개했습니다. 이번에는 그 결과를 논문에 어디까지 써도 될지 저희가 어떻게 판단했는지 이야기했습니다. 발표를 준비하면서 저희 병리 영상 연구의 분석 결과 세 건을 Amazon Bedrock에서 두 번씩 검토해 보았습니다. Claude Haiku 4.5는 여섯 번 모두 요청한 형식으로 답했습니다. 그런데 답을 항목별로 나란히 놓고 보니 스물한 쌍 가운데 두 번의 판단이 같았던 건 여덟 쌍이었습니다. 발표에서는 이렇게 답이 갈린 사례와 연구자가 원자료로 돌아가야 했던 이유를 다뤘습니다.
+11월 22일, 가짜연구소 발표자로 AWS Community Day Seoul 2026에 참여했습니다. GIW에서 단일세포와 병리 영상 연구 결과를 발표하고 돌아온 지 며칠 만이었습니다. 이번에는 발표에서 결론 하나를 내리기까지 저희 팀이 어떤 검토를 거쳤는지 소개했습니다. 오후에는 가짜연구소 부스에서 참가자분들과 논문에 오류를 심고 찾아보기도 했습니다.
 
 ![객석 뒤에서 찍은 AWS Community Day Seoul 2026 행사장](/assets/images/posts/aws-community-day-bedrock/hall.jpg)
 *발표를 앞두고 객석 뒤에서 찍은 행사장. 제 발표는 오후 2시 트랙 3 델피노홀에서 진행했습니다.* [발표 표지](/assets/images/posts/aws-community-day-bedrock/talk-title.png) · [행사 프로그램](https://event-us.kr/awskrug/event/137627)
 
-올해 주제는 ‘AI 에이전트 시대의 클라우드 운영 배우기’였습니다. 최용호 님의 행사 후기를 보니 AWSKRUG 운영진이 8월부터 석 달간 준비했고 개발자 400여 명이 참석했다고 합니다. 첫 키노트 ‘Be an Engineer’에서 Darko Mesaroš는 AI가 작업을 수행해도 시스템을 어떻게 설계하고 운영할지는 엔지니어가 결정하고 책임진다고 이야기했습니다. 저희 연구에서도 모델이 검토 의견을 낸 뒤 논문에 실을 결론은 연구자가 원자료를 확인하고 결정했습니다. [최용호 님의 서울 행사 후기](https://kr.linkedin.com/posts/yongho1037_awscommunityday-awskrug-aws-activity-7530329993709584384-J50z)
-
-전날인 11월 21일에는 PyTorch Day Korea에서 김윤서 님과 Jaebin J. 님의 Python·AWS 에이전트 핸즈온에 참여하고 윤석찬 님의 TorchNeuron 키노트를 들었습니다. 연구용 에이전트를 만들고 있는 제게 반가운 프로그램이었고, 이틀 동안 두 사용자 모임의 행사를 함께할 수 있어 좋았습니다. [PyTorch Day 프로그램](https://pytorchday.kr/) · [현장 영상](https://kr.linkedin.com/posts/yongho1037_pytorch-pytorchkr-pytorchkoreausergroup-activity-7530315656144244736-G7CQ)
+이날 키노트 ‘Be an Engineer’에서 Darko Mesaroš는 무대에 ‘서울’과 자신의 이름 ‘다르코’를 띄우고 한글을 읽었습니다. 한국에 도착한 뒤 공항에서 호텔로 가는 길에 배웠다고 합니다. AI에게 설명을 듣고 나면 이해한 것 같지만 혼자서도 읽을 수 있는지는 직접 해 봐야 안다는 이야기였습니다. 코드 리뷰에 대해서도 AI가 작성한 요약을 읽고 승인하기 전에 어느 줄이 어떻게 바뀌었는지 직접 보라고 했습니다. 바로 다음 시간에 제가 발표할 내용과도 통했습니다. 저희도 에이전트가 논문에서 오류를 찾았다고 하면 해당 문장과 표를 다시 열어 봅니다. [키노트 발표자료](https://docs.google.com/presentation/d/1KavNe8haFHsrKVN3PZxuvSPgTqBmfJec/edit)
 
 ## 가짜연구소에서 연구 결과를 검토하는 방법
 
@@ -32,12 +30,12 @@ header:
 
 ## Amazon Bedrock으로 보낸 자료
 
-AWS를 적용하면서 먼저 정한 것은 모델이 읽을 파일이었습니다. 환자의 병리 영상과 분석 코드는 기존 서버에 두고 분석도 거기서 마쳤습니다. 검토에 필요한 결과 파일만 전송 대상으로 지정하고 식별자나 이메일 주소 같은 정보가 섞였는지 확인한 뒤 Bedrock의 Converse API를 호출했습니다. 모델에는 비교 기준과 연구 결론을 뒷받침할 근거가 충분한지 등을 항목별로 판단해 달라고 했습니다. 응답을 받아 해석하는 코드와 미리 정한 판정 규칙도 기존 서버에서 실행했습니다.
+NVIDIA 해커톤에서 만든 FlyGate에서는 Nemotron이 작성한 약물 안전성 평가 메모의 숫자를 원문과 대조했습니다. 이번에는 이미 끝난 분석을 모델이 어떻게 검토하는지 궁금했습니다. 환자의 병리 영상과 분석 코드는 저희 서버에 두고, 결과 파일에 식별자나 이메일 주소가 섞였는지 확인한 뒤 필요한 파일만 Amazon Bedrock으로 보냈습니다. 모델은 비교 기준이 적절한지, 확보한 근거로 그만큼 결론을 내려도 되는지 등을 검토했습니다. 응답을 읽고 미리 정한 규칙에 따라 판정하는 코드는 저희 서버에서 실행했습니다.
 
 ![병리 영상과 계산은 로컬에 두고 허용한 결과 파일만 Amazon Bedrock에 보내 비평을 받는 흐름](/assets/images/posts/aws-community-day-bedrock/workflow.png)
 *발표자료 17쪽. 왼쪽은 저희 서버에 남긴 자료와 코드, 오른쪽은 이번에 사용한 AWS 서비스입니다.*
 
-모델 호출 기록은 Amazon S3에 남기도록 설정했습니다. 11월 20일에는 관리자 콘솔에서 시험 호출 뒤 약 1분 만에 로그 파일이 생긴 것을 확인했습니다. 다음 날에는 호출 전용 권한으로 Nova Lite를 실행했습니다. 응답과 요청 ID는 받았지만 이 권한으로는 S3의 파일 목록을 볼 수 없어 그 요청의 기록까지 대조하지는 못했습니다. 다음 검증에서는 로그를 읽을 수 있는 별도 권한으로 같은 요청 ID를 찾아볼 계획입니다. 호출 기록에는 모델에 보낸 내용도 담길 수 있어 처음에 어떤 파일을 보내기로 했는지가 여기서도 중요했습니다. [Amazon Bedrock 모델 호출 기록 문서](https://docs.aws.amazon.com/bedrock/latest/userguide/model-invocation-logging.html)
+호출 기록은 S3에 저장했습니다. 관리자 계정으로는 시험 호출 뒤 로그 파일이 생긴 것을 확인했습니다. 모델 호출 권한만 준 계정으로도 응답과 요청 ID를 받았지만, 이 계정으로는 저장된 로그를 읽을 수 없었습니다. 해당 요청을 로그에서 찾는 일은 별도 권한으로 확인할 과제로 남았습니다. [제 발표자료 전체(PDF)](https://drive.google.com/file/d/1RdUNvb2WoTU-ywpgYbw_qzU1B_wLvwxa/view)
 
 ## 같은 분석을 두 번 검토한 결과
 
@@ -60,16 +58,36 @@ AWS를 적용하면서 먼저 정한 것은 모델이 읽을 파일이었습니�
 
 최용호 님이 행사장에서 촬영한 인터뷰에는 가짜연구소 빌더 김수현 님이 나옵니다. 가짜연구소에서는 스터디나 연구를 기획해 이끄는 사람을 빌더, 프로젝트에 참여하는 팀원을 러너라고 부릅니다. 김수현 님은 이 활동에 어떻게 참여할 수 있는지 소개해 주셨습니다. [김수현 님의 가짜연구소 부스 인터뷰](https://kr.linkedin.com/posts/yongho1037_aws-pseudolab-%EA%B0%80%EC%A7%9C%EC%97%B0%EA%B5%AC%EC%86%8C-activity-7535179152501604352-c78-)
 
-Falsify 러너인 한신익 님이 만든 Paper Workbench에서는 논문에서 바꿀 대목을 고르고 수정본 PDF를 만든 뒤 AI의 검토 결과까지 한 화면에서 볼 수 있습니다. 행사 당일에는 가짜연구소 부스에서 참가자가 직접 논문을 고쳐 제출하고 AI가 어디를 지적하는지 확인할 수 있게 했습니다. 발표에서 설명한 Falsify의 두 역할 중 오류를 심는 쪽을 방문자가 맡은 겁니다. [Paper Workbench](https://shinick-han.github.io/falsify-workbench/)
+Falsify 팀의 한신익 님은 논문 PDF에서 문장이나 수치를 골라 직접 고칠 수 있는 Paper Workbench를 만들어 오셨습니다. 부스에서는 두 가지를 해 봤습니다. 참가자분들은 논문에 직접 오류를 심고 AI가 어디를 지적하는지 확인했습니다. 저희가 미리 고쳐 둔 논문에서는 참가자분들이 직접 오류를 찾았습니다. 체험에 시간이 좀 걸렸는데도 차례를 기다려 주셨고, 쉬는 시간이 끝난 뒤 다시 오신 분도 있었습니다. 공들여 준비한 오류를 곧잘 찾아내시는 모습을 보니 뿌듯했습니다. [Paper Workbench](https://shinick-han.github.io/falsify-workbench/)
 
 행사 뒤 한신익 님이 정리한 기록을 보면 참가자가 제출한 유효한 수정 51건 중 AI가 찾아낸 것은 38건이었습니다. 4건은 일부만 찾아냈고 9건은 놓쳤습니다. 놓친 사례에는 수치를 바꾼 경우가 많았습니다. 다음 날 팀 모임에서도 비슷한 일이 있었습니다. 여러 사람이 같은 논문을 독립적으로 검토했는데, 수식의 상수를 바꾼 오류 하나는 아무도 찾지 못했습니다. 표에 실린 평균으로 다시 계산하면 확인할 수 있는 오류였습니다. 다음 실험에서 같은 지적을 비교할 수 있도록, 어느 문장을 의심했는지와 어떤 근거나 계산으로 확인했는지를 함께 기록하기로 했습니다.
 
 ![가짜연구소 현장 부스의 녹색 Pseudo Lab 현수막과 전시 테이블](/assets/images/posts/aws-community-day-bedrock/booth.jpg)
 *행사 당일 직접 찍은 가짜연구소 부스. 책상 위에는 방문자들이 프로젝트를 살펴볼 수 있도록 노트북을 놓았습니다.*
 
-팀 안에서 실험할 때는 저희가 고친 논문으로 도구를 시험했습니다. 이번에는 부스에 오신 분들이 저마다 다른 대목을 고쳐 주신 덕분에 팀에서 미처 생각하지 못한 수정까지 검토해 볼 수 있었습니다. Paper Workbench를 만들고 현장 체험부터 결과 정리까지 맡아 주신 한신익 님께 감사드립니다.
+팀 안에서 시험할 때는 오류를 준비하는 사람도 몇 명으로 정해져 있었습니다. 부스에 오신 분들이 저마다 다른 문장과 수치를 고쳐 주신 덕분에 다음 실험에서 어떤 사례를 더 살펴볼지 알 수 있었습니다. 체험을 준비하고 결과까지 정리해 주신 한신익 님께 감사드립니다.
 
-행사가 끝난 뒤 LinkedIn에서 다른 연사와 참가자분들의 후기를 먼저 읽었습니다. 가짜연구소에서 연구한 내용을 소개할 자리를 마련해 주신 AWS 한국사용자모임(AWSKRUG) 운영진과 서포터분들, 발표를 들어 주시고 부스에 들러 주신 AWS 커뮤니티 여러분께 감사드립니다. 실험에 쓸 크레딧을 지원해 주신 AWS와 발표를 함께 준비한 가짜연구소 AutoBioX, Falsify 동료들께도 감사드립니다.
+## 오후 세션에서 들은 유전체 분석과 클라우드 운영 사례
+
+오후 3시, 델피노홀에서 예성철 님은 공개 유전체 자료로 AWS HealthOmics에서 종양과 정상 시료를 분석한 경험을 소개하셨습니다. 두 파일만 약 329GB라 어디로 내려받을지부터 고민이었다고 합니다. 데이터가 있는 리전에서 작은 구간을 먼저 돌리면 파일을 옮기고 결과를 기다리는 수고를 줄일 수 있습니다. Kiro Crew에는 분석 절차와 입력 설정의 초안을 작성하고 승인된 작업의 진행 상황을 확인하는 일을 맡기셨습니다.
+
+유전체를 분석하는 제게 특히 와닿은 건 종양과 정상 시료를 뒤바꾼 예였습니다. 파일 경로를 틀리면 분석이 멈춰서 바로 알아차립니다. 두 파일의 경로가 모두 유효하고 시료 이름만 바뀌면 작업은 끝까지 진행될 수 있습니다. 그 상태에서 종양에만 있는 변이를 찾으면 해석이 틀어집니다. 예성철 님이 완료 표시를 본 뒤에도 어떤 시료와 참조 유전체로 만든 결과인지 확인하라고 하신 이유입니다. [예성철 님의 HealthOmics 발표자료](https://docs.google.com/presentation/d/1e7X0H0VuORUZdB7UMmiMQRkTQ1WG24O_/edit)
+
+3시 30분 리젠시홀에서는 정영진 님이 출장 규정 PDF 한 건을 예로 들어, 문서를 처리할 때마다 도구에 별도의 실행 공간을 내주는 방식을 설명하셨습니다. 시연에서는 도구가 짧은 예문을 받아 돌려주는 것부터 확인했습니다. 같은 환경에서 허용한 주소에는 연결됐고 S3의 버킷 목록을 읽으려 하자 권한이 없다는 응답이 나왔습니다. 완성한 보고서를 저장하는 일은 그 권한을 가진 앱이 맡았습니다. Falsify에서도 검토 도구가 열어 볼 수 있는 파일이 중요합니다. 원본이나 정답지가 검토자에게 보이면 무엇을 스스로 찾아냈는지 알 수 없기 때문입니다. [정영진 님의 Agent Sandbox 발표자료](https://docs.google.com/presentation/d/1D0ushQ9PlXbvWmQBPe7aMOpbENXl1e8kDcaZwg48RIE/edit)
+
+4시 30분 델피노홀에서 유주훈 님은 고객지원 에이전트가 다른 에이전트에 분석을 맡기는 상황을 다루셨습니다. 호출이 실패할 때마다 양쪽에서 재시도하면 처음에는 문의 한 건이었던 일이 여러 번의 호출로 불어납니다. 발표에서는 문의 한 건에서 허용할 재시도 횟수를 정하고, 실패가 이어지면 새 요청을 잠시 멈췄습니다. 마지막에 이 설정을 시험한 대상이 고객지원 서비스 한 종류였다고 짚어 주셨습니다. [유주훈 님의 발표자료](https://docs.google.com/presentation/d/19jmo10Ih2mdswYkqd-C3gnC-vnyEXw43/edit)
+
+5시에는 같은 홀에서 토스인컴 김병훈 님이 AWS 계정의 변경을 담당자에게 알리는 과정을 소개하셨습니다. 처음에는 일부 변경의 알림이 빠졌고, 범위를 넓히니 이번에는 평소 배포 작업까지 Slack에 쌓였습니다. 업무 시간 밖에 로그인이 발생하면 누가 언제 접속했는지 적어 담당자를 호출하고, 스테이징 환경에서 한 작업은 채널에 기록해 두는 예를 보여 주셨습니다. 저희도 비평 에이전트가 ‘주의’로 표시한 항목을 연구자가 하나씩 읽습니다. 어떤 지적은 기록해 두고 어떤 지적은 바로 원자료를 열어 봐야 할지, 저희 검토 방식에도 적용해 보고 싶습니다. [김병훈 님의 발표 소개](https://kr.linkedin.com/posts/byeonghunkim_awscommunityday-awskrug-activity-7528799257143840768-wkM2)
+
+## 가짜연구소와 AWS 커뮤니티에서 함께한 분들
+
+전날 PyTorch Day Korea에서는 윤석찬 님의 TorchNeuron 키노트를 듣고 김윤서 님과 Jaebin J. 님의 Python·AWS 에이전트 핸즈온에도 참여했습니다. 이틀 동안 두 사용자 모임 덕분에 직접 실습도 하고 저희 연구도 소개할 수 있었습니다. [PyTorch Day 프로그램](https://pytorchday.kr/)
+
+마지막 퀴즈에는 그날 들은 내용이 다시 나왔습니다. AWS 계정에서 어떤 API를 호출했는지 기록하는 서비스의 이름을 묻는 문제였는데, 바로 앞서 김병훈 님 발표에 나왔던 CloudTrail이 답이었습니다.
+
+이어서 열린 네트워킹 파티에서는 윤석찬 님, 최용호 님을 비롯해 여러 분과 이야기를 나눴습니다. AWS 소모임을 운영해 본 분의 이야기를 들으며 AWS 한국사용자모임(AWSKRUG)에서 관심 분야나 지역별로도 모인다는 걸 알게 됐습니다. 맛있는 음식을 나눠 먹고 게임도 함께하니 그날 처음 뵌 분들과도 편하게 이야기할 수 있어 좋았습니다. [AWSKRUG 소모임 안내](https://www.awskr.org/groups/)
+
+행사 뒤 LinkedIn에 올라온 다른 분들의 후기를 먼저 읽고 조금 늦게 제 발표 이야기도 남깁니다. 가짜연구소를 초대해 주신 AWSKRUG 운영진과 서포터분들, 실험용 크레딧을 지원해 주신 AWS, 발표를 함께 준비한 AutoBioX와 Falsify 동료들, 발표와 부스를 찾아 주신 여러분께 감사드립니다.
 
 발표 후기를 쓰는 사이 최용호 님이 라스베이거스에서 열린 AWS re:Invent 2026 소식을 전해 주셨습니다. 학생 커뮤니티를 이끄는 이은지 님은 Agentic Football Cup에서 2위에 올랐고 AWS Student Builder Group Leader of the Year로도 선정됐습니다. 두 성과 모두 축하드립니다! AUSG 리더 이태경 님은 세계 각국의 사용자 모임 리더가 모인 User Group Mixer에서 Kirothon을 소개했습니다. 박상운 님과 박태성 님은 AWS Heroes를 대표해 맷 가먼 CEO의 키노트 무대에 올랐습니다. 서울에서 발표할 자리를 마련해 주신 커뮤니티의 활동을 이렇게 라스베이거스 소식으로도 접하니 반가웠습니다. [AWS re:Invent CEO 키노트 영상](https://www.youtube.com/watch?v=Q4zmoZfJdEs)
 
