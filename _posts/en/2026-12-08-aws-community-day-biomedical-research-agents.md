@@ -20,7 +20,7 @@ header:
 <figcaption>Entrance to Space Share Samsung Station Center</figcaption>
 </figure>
 
-On November 22, I spoke for PseudoLab at AWS Community Day Seoul 2026. A few days earlier, our team had presented its single-cell and pathology results at GIW. In Seoul I got to share another part of that work. I explained how we decided which findings we could put in a paper. At our booth, visitors tried a version of the experiment themselves by planting errors in papers and looking for ones we had hidden.
+On November 22, I spoke for PseudoLab at AWS Community Day Seoul 2026. We extended the biomedical agent work we had presented at GIW to build a review system on AWS. We tested how consistently a model reviewed the same analysis and which errors an AI reviewer could find when we deliberately introduced them into a paper. At our booth, visitors tried a version of the experiment themselves by planting errors in papers and looking for ones we had hidden.
 
 ## Event schedule
 {: #event-schedule}
@@ -67,11 +67,16 @@ In “Be an Engineer,” Darko Mesaroš put 서울 (Seoul) and 다르코 (Darko)
 
 In PseudoLab's AutoBioX project, we assigned separate roles to agents preparing data, fitting models, reviewing results and looking up evidence. Researchers made the final call on what we could report. In our single-cell study, for instance, two methods largely agreed on which genes had higher transcription rates. Gene rankings were much less consistent when we estimated the delay between chromatin opening and transcription. We could report agreement on the first finding. We had far less support for a claim about timing. [Our single-cell study at GIW](/en/2026/12/05/giw-2026-rna-velocity/)
 
-Our pathology work posed a different problem. We could distinguish HPV-positive from HPV-negative head and neck cancers on tissue slides. In breast cancer we asked what would happen if we entered image predictions and measured receptor values into the same treatment-assignment rule. Patients assigned to the anti-HER2 arm by receptor testing moved to the endocrine arm under image-based assignment. A reviewer looking only at a discrimination score would miss that consequence. I wanted to see how consistently a model could examine the evidence behind a research claim. [Pathology poster and patient-level analysis](/en/2026/12/06/giw-pathology-poster/)
+Our pathology work posed a different problem. We could distinguish HPV-positive from HPV-negative head and neck cancers on tissue slides. In breast cancer we asked what would happen if we entered image predictions and measured receptor values into the same treatment-assignment rule. In our post-conference patient-level comparison, patients assigned to the anti-HER2 arm by receptor testing moved to the endocrine arm under image-based assignment. A reviewer looking only at a discrimination score would miss that consequence. I wanted to see how consistently a model could examine the evidence behind a research claim. [Pathology poster and patient-level analysis](/en/2026/12/06/giw-pathology-poster/)
 
 ## What went to Amazon Bedrock
 
-In FlyGate, our NVIDIA hackathon project, we checked numbers in Nemotron’s drug safety reports against the source documents. For the AWS talk, I wanted to see how consistently a model could review an analysis we had already finished. The pathology slides and code stayed on our server. I chose which result files the model could read and checked for identifiers and email addresses before sending them through the Bedrock Converse API. The model assessed the baseline comparison and the evidence for our claims. We read its responses and ran our preset rules locally. [Architecture diagram from the talk (Korean)](/assets/images/posts/aws-community-day-bedrock/workflow.png)
+In FlyGate, our NVIDIA hackathon project, we checked numbers in Nemotron’s drug safety reports against the source documents. For the AWS talk, I extended that approach to judgments that take more than a numerical cross-check. Would the reviewer reach the same conclusion twice about the choice of a baseline? The pathology slides and code stayed on our server. I chose which result files the model could read and checked for identifiers and email addresses before sending them through the Bedrock Converse API. The model assessed the baseline comparison and the evidence for our claims. We read its responses and ran our preset rules locally. After the move, all 27 decisions we rechecked with those rules matched the earlier results.
+
+<figure>
+<a href="/assets/images/posts/aws-community-day-bedrock/workflow.png"><img src="/assets/images/posts/aws-community-day-bedrock/workflow.png" alt="Slide showing pathology data and code on our local server, with selected results sent to Amazon Bedrock" loading="lazy"></a>
+<figcaption>Slide 17. We kept the slides, code and rule-based checks on our server. Bedrock received only the result files selected for review.</figcaption>
+</figure>
 
 I enabled model invocation logging to S3 and verified that a test call produced a log file through an administrator account. With credentials scoped to model invocation, I received a response and a request ID but lacked the permission to read the log. Matching that request to the stored record still requires a separate reader. [My full slide deck (PDF, Korean)](/assets/decks/aws-community-day-biomedical-research-agents.pdf)
 
@@ -86,9 +91,21 @@ I then reviewed one output ten times. Five of Nova Lite's seven judgments held a
 
 ## Why a planted error scored 0.99
 
-In another PseudoLab project, Falsify, one team plants errors in a paper and a second team tries to find them without seeing the original or the answer key. I had presented an earlier version at Villain Night. For the AWS talk I used the contextual grounding check in Amazon Bedrock Guardrails to compare a statement with an excerpt supplied as its source. [Falsify at Villain Night](/en/2026/10/30/villain-night-2026/)
+In PseudoLab’s Falsify project, one team plants errors in a paper. A second team reads the edited paper with no access to the original or the answer key. Once the review is in, we open the key and check which edits the reviewer caught. [Falsify at Villain Night](/en/2026/10/30/villain-night-2026/)
 
-A true statement supported by the excerpt scored 0.97. Another true statement from the paper scored 0.07 when the relevant passage was missing from the excerpt. A false statement we had planted scored 0.99 when the excerpt contained the same error. All three scores make sense as measures of textual support. Finding an error in the source itself takes independent evidence, much as assessing an image-based treatment assignment took a separate receptor-test result in our pathology study.
+<figure>
+<a href="/assets/images/posts/aws-community-day-bedrock/falsify-blind-review.png"><img src="/assets/images/posts/aws-community-day-bedrock/falsify-blind-review.png" alt="Diagram of one team planting errors, a second team reviewing the edited paper blind, and findings being checked against the key" loading="lazy"></a>
+<figcaption>Slide 25 (Korean). The reviewer receives only the edited paper. Character design by Geongyu Lee.</figcaption>
+</figure>
+
+For the AWS talk, I tested what the contextual grounding check in Amazon Bedrock Guardrails could detect. For each of 14 cases, I supplied a passage from the paper as the source. Keeping that passage fixed, I scored three statements against it: a sentence from the passage, a sentence from elsewhere in the same paper, and a statement in which we had planted an error.
+
+<figure>
+<a href="/assets/images/posts/aws-community-day-bedrock/grounding-scores-en.png"><img src="/assets/images/posts/aws-community-day-bedrock/grounding-scores-en.png" alt="Grounding score distributions across 14 cases. Median scores were 0.97 for source sentences in the excerpt and 0.07 for those outside it. Planted errors scored from 0.04 to 1.00." loading="lazy"></a>
+<figcaption>Each dot is one score. Each row covers the same 14 cases. <a href="/assets/images/posts/aws-community-day-bedrock/guardrails-grounding.png">Original comparison on slide 30 (Korean)</a></figcaption>
+</figure>
+
+The two unedited statements both came from the paper. The median score was 0.97 for sentences in the supplied passage and 0.07 for sentences drawn from elsewhere. One planted error cited a nonexistent figure panel and still scored 0.99. A grounding score tells us how well the passage supports a statement. Checking whether the cited panel actually exists requires opening the figure itself.
 
 In our first four weeks of Falsify, we scored the reviewers against an answer key we had written ourselves. One finding outside the key initially counted as a false positive. When we went back to the paper, it was the key that needed correcting. It helped to record the editor’s change, the reviewer’s finding and the researcher’s check against the paper separately. [Our account of Falsify’s first four weeks at PseudoLab (Korean)](https://pseudo-lab.com/blog/e0592b65-a798-42bf-bd56-bcb3ce192bec)
 
@@ -111,7 +128,7 @@ Letting visitors choose what to change gave us examples we would never have pick
 
 ## Genomics and cloud operations talks I attended after mine
 
-At 3 p.m. in Delpino Hall, Seongcheol Ye (예성철) from Yonsei University described running a tumor–normal pair from the public Genome in a Bottle project on AWS HealthOmics. The two files alone came to about 329 GB. Trying a small interval in the region where the data already lived could save a long transfer and a long wait. Kiro Crew helped draft the workflow and inputs and monitored approved runs.
+At 3 p.m. in Delpino Hall, Sung Chul Yea (예성철) from Yonsei University described running a tumor–normal pair from the public Genome in a Bottle project on AWS HealthOmics. The two files alone came to about 329 GB. Trying a small interval in the region where the data already lived could save a long transfer and a long wait. Kiro Crew helped draft the workflow and inputs and monitored approved runs.
 
 One example felt familiar from my own genomics work. A wrong file path stops a run. Swap the tumor and normal labels, though, and both paths can still be valid. The run can finish and produce a misleading list of tumor-specific variants. This was why the speaker went back to the sample labels and reference genome even after the service reported success. [HealthOmics slides (Korean)](https://docs.google.com/presentation/d/1e7X0H0VuORUZdB7UMmiMQRkTQ1WG24O_/edit)
 
