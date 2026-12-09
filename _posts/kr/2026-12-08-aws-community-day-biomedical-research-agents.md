@@ -29,24 +29,6 @@ header:
 
 <a class="btn btn--primary" href="/assets/decks/aws-community-day-biomedical-research-agents.pdf">발표자료 보기 (PDF, 45쪽)</a>
 
-<div style="overflow-x:auto" role="region" aria-labelledby="event-schedule" tabindex="0">
-<table style="min-width:42em"><thead><tr><th scope="col">시간 (KST)</th><th scope="col">리젠시홀</th><th scope="col">갤럭시홀</th><th scope="col">델피노홀</th><th scope="col">컨퍼런스 B룸</th></tr></thead>
-<tbody>
-<tr><th scope="row">13:00–13:30</th><td>등록·입장</td><td>등록·입장</td><td>등록·입장</td><td>등록·입장</td></tr>
-<tr><th scope="row">13:30–14:00</th><td>Be an Engineer</td><td>키노트 중계</td><td>키노트 중계</td><td>—</td></tr>
-<tr><th scope="row">14:00–14:30</th><td>Codex 제조 AI · 공준호</td><td>Optimum Neuron · 김준재</td><td style="background-color:#eaf3fa;color:#000;border-left:4px solid #477492"><strong>의생명 연구 에이전트 · 김가경</strong></td><td>Strands Agents 시작</td></tr>
-<tr><th scope="row">14:30–14:50</th><td>휴식·부스 투어</td><td>휴식·부스 투어</td><td>휴식·부스 투어</td><td>Strands Agents 계속</td></tr>
-<tr><th scope="row">14:50–15:00</th><td>골든 자켓 · 최영훈</td><td>New Relic 모니터링 · 나요안나</td><td>AUSG와 ASBG · 이태경, 이은지</td><td>Strands Agents 계속</td></tr>
-<tr><th scope="row">15:00–15:30</th><td>삼성계정 · 김제민</td><td>EKS Auto Mode · 신홍석</td><td>유전체 분석 · 예성철</td><td>Strands Agents 계속</td></tr>
-<tr><th scope="row">15:30–16:00</th><td>도구 실행 격리 · 정영진</td><td>Slack 장애 대응 · 이승연</td><td>DevOps Agent 검증 · 김동현</td><td>Strands Agents 계속</td></tr>
-<tr><th scope="row">16:00–16:20</th><td>휴식·부스 투어</td><td>휴식·부스 투어</td><td>휴식·부스 투어</td><td>휴식·부스 투어</td></tr>
-<tr><th scope="row">16:20–16:30</th><td>Athena와 Snowflake · 엄상렬</td><td>GitLab 코드 리뷰 · 안병욱</td><td>AWS 커뮤니티 · 박태성</td><td>Lightsail 시작</td></tr>
-<tr><th scope="row">16:30–17:00</th><td>Lambda MicroVM · 박상운</td><td>AI 가계도 · 임채성</td><td>OWASP 에이전트 보안 · 유주훈</td><td>Lightsail 계속</td></tr>
-<tr><th scope="row">17:00–17:30</th><td>Aurora 장애 전환 · 김수빈</td><td>Bedrock 게이트웨이 · 문재승</td><td>EventBridge 변경 탐지 · 김병훈</td><td>Lightsail 계속</td></tr>
-<tr><th scope="row">17:30–18:00</th><td>클로징·럭키 드로우</td><td>—</td><td>—</td><td>—</td></tr>
-</tbody></table>
-</div>
-
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:0.8rem;align-items:start">
 <figure style="display:block;margin:0;text-align:center">
 <a href="/assets/images/posts/aws-community-day-bedrock/onsite-agenda.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/onsite-agenda.jpg" alt="트랙별 세션과 핸즈온이 인쇄된 행사 시간표" style="width:100%;height:auto;max-height:17rem;object-fit:contain"></a>
@@ -54,14 +36,14 @@ header:
 </figure>
 <figure style="display:block;margin:0;text-align:center">
 <a href="/assets/images/posts/aws-community-day-bedrock/speaker-card.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/speaker-card.jpg" alt="김가경 연사 카드와 의생명 연구 멀티에이전트 발표 안내" style="width:100%;height:auto;max-height:17rem;object-fit:contain"></a>
-<figcaption>김가경 연사 소개 · <a href="https://x.com/awskrug/status/2120306083382133163/photo/2">AWSKRUG</a></figcaption>
+<figcaption>김가경 연사 소개 (<a href="https://x.com/awskrug/status/2120306083382133163/photo/2">AWSKRUG</a>)</figcaption>
 </figure>
 </div>
 
 ![객석 뒤에서 찍은 AWS Community Day Seoul 2026 행사장](/assets/images/posts/aws-community-day-bedrock/hall.jpg)
-*발표 전 객석 뒤에서 찍은 행사장.* [발표 표지](/assets/images/posts/aws-community-day-bedrock/talk-title.png) · [행사 프로그램](https://event-us.kr/awskrug/event/137627)
+*발표 전 객석 뒤에서 찍은 행사장.* [발표 표지](/assets/images/posts/aws-community-day-bedrock/talk-title.png), [행사 프로그램](https://event-us.kr/awskrug/event/137627)
 
-이날 키노트 ‘Be an Engineer’에서 Darko Mesaroš는 무대에 ‘서울’과 자신의 이름 ‘다르코’를 띄우고 한글을 읽었습니다. 한국에 도착한 뒤 공항에서 호텔로 가는 길에 배웠다고 합니다. AI에게 설명을 듣고 나면 이해한 것 같지만 혼자서도 읽을 수 있는지는 직접 해 봐야 안다는 이야기였습니다. 코드 리뷰에 대해서도 AI가 작성한 요약을 읽고 승인하기 전에 어느 줄이 어떻게 바뀌었는지 직접 보라고 했습니다. 바로 다음 시간에 제가 발표할 내용과도 통했습니다. 저희도 에이전트가 논문에서 오류를 찾았다고 하면 해당 문장과 표를 다시 열어 봅니다. [키노트 발표자료](https://docs.google.com/presentation/d/1KavNe8haFHsrKVN3PZxuvSPgTqBmfJec/edit)
+이날 키노트 'Be an Engineer'에서 Darko Mesaroš는 무대에 '서울'과 자신의 이름 '다르코'를 띄우고 한글을 읽었습니다. 한국에 도착한 뒤 공항에서 호텔로 가는 길에 배웠다고 합니다. AI에게 설명을 듣고 나면 이해한 것 같지만 혼자서도 읽을 수 있는지는 직접 해 봐야 안다는 이야기였습니다. 코드 리뷰에 대해서도 AI가 작성한 요약을 읽고 승인하기 전에 어느 줄이 어떻게 바뀌었는지 직접 보라고 했습니다. 바로 다음 시간에 제가 발표할 내용과도 통했습니다. 저희도 에이전트가 논문에서 오류를 찾았다고 하면 해당 문장과 표를 다시 열어 봅니다. [키노트 발표자료](https://docs.google.com/presentation/d/1KavNe8haFHsrKVN3PZxuvSPgTqBmfJec/edit)
 
 ## 가짜연구소에서 연구 결과를 검토하는 방법
 
@@ -85,7 +67,7 @@ NVIDIA 해커톤에서 만든 FlyGate에서는 Nemotron이 작성한 약물 안�
 ![Nova Lite와 Claude Haiku 4.5의 응답 형식 준수 횟수와 두 번의 항목별 판정이 일치한 수를 비교한 그림](/assets/images/posts/aws-community-day-bedrock/review-kr.png)
 *왼쪽은 프로그램이 읽을 수 있었던 응답 수, 오른쪽은 두 번의 판정이 일치한 항목 수입니다. 비교 가능한 분석 건수가 달라 오른쪽 분모도 다릅니다.*
 
-한 건을 골라 열 번 반복했을 때 차이는 더 잘 보였습니다. Nova Lite에서는 일곱 항목 중 다섯 항목의 판정이 열 번 내내 같았습니다. Haiku 4.5에서는 형식을 지킨 여덟 번의 응답만 비교해도 모든 항목에서 한 번 이상 판정이 바뀌었습니다. 예를 들어 같은 분석의 데이터 누출 가능성을 두고 ‘통과’와 ‘주의’가 각각 세 번, ‘반려’가 두 번 나왔습니다. 실제 누출 여부를 확인하려면 연구자가 학습 자료와 평가 자료를 어떻게 나눴는지 살펴야 합니다. 제게 이 반복 검토의 용도는 어느 모델이 더 정확한지 순위를 매기는 것보다, 원자료에서 먼저 확인할 항목을 고르는 데 있었습니다.
+한 건을 골라 열 번 반복했을 때 차이는 더 잘 보였습니다. Nova Lite에서는 일곱 항목 중 다섯 항목의 판정이 열 번 내내 같았습니다. Haiku 4.5에서는 형식을 지킨 여덟 번의 응답만 비교해도 모든 항목에서 한 번 이상 판정이 바뀌었습니다. 예를 들어 같은 분석의 데이터 누출 가능성을 두고 '통과'와 '주의'가 각각 세 번, '반려'가 두 번 나왔습니다. 실제 누출 여부를 확인하려면 연구자가 학습 자료와 평가 자료를 어떻게 나눴는지 살펴야 합니다. 제게 이 반복 검토의 용도는 어느 모델이 더 정확한지 순위를 매기는 것보다, 원자료에서 먼저 확인할 항목을 고르는 데 있었습니다.
 
 ## Falsify에서 거짓 문장이 높은 근거 점수를 받은 이유
 
@@ -134,15 +116,15 @@ Falsify 팀의 한신익 님은 논문 PDF에서 문장이나 수치를 골라 �
 
 4시 30분 델피노홀에서 유주훈 님은 고객지원 에이전트가 다른 에이전트에 분석을 맡기는 상황을 다루셨습니다. 호출이 실패할 때마다 양쪽에서 재시도하면 처음에는 문의 한 건이었던 일이 여러 번의 호출로 불어납니다. 발표에서는 문의 한 건에서 허용할 재시도 횟수를 정하고, 실패가 이어지면 새 요청을 잠시 멈췄습니다. 마지막에 이 설정을 시험한 대상이 고객지원 서비스 한 종류였다고 짚어 주셨습니다. [유주훈 님의 발표자료](https://docs.google.com/presentation/d/19jmo10Ih2mdswYkqd-C3gnC-vnyEXw43/edit)
 
-5시에는 같은 홀에서 토스인컴 김병훈 님이 AWS 계정의 변경을 담당자에게 알리는 과정을 소개하셨습니다. 처음에는 일부 변경의 알림이 빠졌고, 범위를 넓히니 이번에는 평소 배포 작업까지 Slack에 쌓였습니다. 업무 시간 밖에 로그인이 발생하면 누가 언제 접속했는지 적어 담당자를 호출하고, 스테이징 환경에서 한 작업은 채널에 기록해 두는 예를 보여 주셨습니다. 저희도 비평 에이전트가 ‘주의’로 표시한 항목을 연구자가 하나씩 읽습니다. 어떤 지적은 기록해 두고 어떤 지적은 바로 원자료를 열어 봐야 할지, 저희 검토 방식에도 적용해 보고 싶습니다. [김병훈 님의 발표 소개](https://kr.linkedin.com/posts/byeonghunkim_awscommunityday-awskrug-activity-7528799257143840768-wkM2)
+5시에는 같은 홀에서 토스인컴 김병훈 님이 AWS 계정의 변경을 담당자에게 알리는 과정을 소개하셨습니다. 처음에는 일부 변경의 알림이 빠졌고, 범위를 넓히니 이번에는 평소 배포 작업까지 Slack에 쌓였습니다. 업무 시간 밖에 로그인이 발생하면 누가 언제 접속했는지 적어 담당자를 호출하고, 스테이징 환경에서 한 작업은 채널에 기록해 두는 예를 보여 주셨습니다. 저희도 비평 에이전트가 '주의'로 표시한 항목을 연구자가 하나씩 읽습니다. 어떤 지적은 기록해 두고 어떤 지적은 바로 원자료를 열어 봐야 할지, 저희 검토 방식에도 적용해 보고 싶습니다. [김병훈 님의 발표 소개](https://kr.linkedin.com/posts/byeonghunkim_awscommunityday-awskrug-activity-7528799257143840768-wkM2)
 
 ## 가짜연구소와 AWS 커뮤니티에서 함께한 분들
 
-전날 PyTorch Day Korea에서는 윤석찬 님의 TorchNeuron 키노트를 듣고 김윤서 님과 Jaebin J. 님의 Python·AWS 에이전트 핸즈온에도 참여했습니다. 이틀 동안 두 사용자 모임 덕분에 직접 실습도 하고 저희 연구도 소개할 수 있었습니다. [PyTorch Day 프로그램](https://pytorchday.kr/)
+전날 PyTorch Day Korea에서는 윤석찬 님의 TorchNeuron 키노트를 듣고 김윤서 님과 Jaebin J. 님의 Python과 AWS로 에이전트를 만드는 핸즈온에도 참여했습니다. 이틀 동안 두 사용자 모임 덕분에 직접 실습도 하고 저희 연구도 소개할 수 있었습니다. [PyTorch Day 프로그램](https://pytorchday.kr/)
 
 <figure style="display:block;margin:0;text-align:center">
 <a href="/assets/images/posts/aws-community-day-bedrock/closing-audience.jpg"><img src="/assets/images/posts/aws-community-day-bedrock/closing-audience.jpg" alt="폐회 순서에 객석 뒤에서 바라본 참가자들과 무대" style="width:100%;height:auto;object-fit:contain"></a>
-<figcaption>폐회 때 무대와 객석 · <a href="https://photos.app.goo.gl/6DwgB88nGgGQRyaG7">행사 공개 앨범</a></figcaption>
+<figcaption>폐회 때 무대와 객석 (<a href="https://photos.app.goo.gl/6DwgB88nGgGQRyaG7">행사 공개 앨범</a>)</figcaption>
 </figure>
 
 마지막 퀴즈에는 그날 들은 내용이 다시 나왔습니다. AWS 계정에서 어떤 API를 호출했는지 기록하는 서비스의 이름을 묻는 문제였는데, 바로 앞서 김병훈 님 발표에 나왔던 CloudTrail이 답이었습니다.
