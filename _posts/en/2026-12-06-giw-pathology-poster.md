@@ -85,7 +85,7 @@ At the GINGER poster, P-280, the researchers used reference single-cell data to 
 
 ## Award-winning posters I want to follow up on
 
-Looking back through my photos from the poster hall, I picked three award winners to revisit alongside our single-cell project (BIOP01) and our pathology image study (BIOP02).
+Three award-winning posters offered ideas for our single-cell project (BIOP01) and our pathology image study (BIOP02).
 
 **P-271 · SSAF-T · BioNexus Excellent Poster Award.** Yuhui Jeong and colleagues at Pusan National University examined what happens to transcripts near cell boundaries in spatial data. They inferred cell types from spatial expression first, then used those assignments to refine cell boundaries. Their poster placed the resulting maps side by side for the same field of tissue. That comparison suggests a check for our breast study: when a whole slide has a low HER2 score, does the tumor region also score low, or does the score drop when surrounding tissue is included? [SSAF-T preprint](https://doi.org/10.64898/2026.11.05.764509)
 

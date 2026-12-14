@@ -100,14 +100,12 @@ During the Q&A, someone asked how to explain a prediction to a customer unfamili
 
 ## Collaborative research and community tools
 
-I also listened to part of the recording from the parallel track. In the Kuest session, Minjoo Choi discussed the experience of an eight-person team preparing a public dataset, a paper and a poster. I appreciated the emphasis on revisiting approaches that didn’t work. After a poster deadline, I can usually find the final figure far more easily than the reasons we ruled out the alternatives.
+In the Kuest session on Track B, Minjoo Choi discussed the experience of an eight-person team preparing a public dataset, a paper and a poster. I appreciated the emphasis on revisiting approaches that didn’t work. After a poster deadline, I can usually find the final figure far more easily than the reasons we ruled out the alternatives.
 
 I caught the last slide of Winnie Ke’s talk about packaging postloop, a tool for automating recurring tasks at PyCon Taiwan. She suggested asking another group to try installing a tool you built.
 
 ![Winnie Ke’s steps for turning a recurring task into a shareable package.](/assets/images/posts/pyladies-asia/postloop.jpg)
 *Winnie Ke’s steps for turning a recurring task into a shareable package.*
-
-For these notes I grouped photos by time and matched slides to recordings. I know where my files are and which device clock to follow. To share the script, I’d let someone else supply the folder and the time offset between devices.
 
 ## Reading handwritten production logs with a vision-language model
 
@@ -133,7 +131,7 @@ For research papers, getting two patient counts right won’t help if the column
 
 ## Finding a document and understanding a decision
 
-I also reviewed my photos and recordings from the parallel sessions in Track A. Sunyoung Park described moving from research metrics to evaluating an internal search service. Google Drive held the final decision. The Slack discussion explained which alternatives the team had considered and why they chose one. Even a first-place result for the right document left someone looking for the rationale with more searching to do.
+On Track A, Sunyoung Park described moving from research metrics to evaluating an internal search service. Google Drive held the final decision. The Slack discussion explained which alternatives the team had considered and why they chose one. Even a first-place result for the right document left someone looking for the rationale with more searching to do.
 
 ![Sunyoung Park on internal search](/assets/images/posts/pyladies-asia/search-talk.jpg){: width="460" }
 
