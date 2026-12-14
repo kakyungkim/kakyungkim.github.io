@@ -17,6 +17,8 @@ header:
 
 On December 5, I presented the research agents my colleagues and I built this year and the results of our evaluations at the [PyLadies Seoul year-end gathering](https://www.meetup.com/ko-kr/seoul-pyladies-meetup/events/317550305/) in Seongsu.
 
+[View the full presentation (PDF, 18 slides in Korean)](/assets/decks/pyladies-seoul-2026.pdf){: .btn .btn--primary }
+
 ![The entrance to Turing’s Apple in Seongsu.](/assets/images/posts/pyladies-seoul-retrospective/turing.jpg){: width="520" }
 *The entrance to Turing’s Apple in Seongsu.*
 

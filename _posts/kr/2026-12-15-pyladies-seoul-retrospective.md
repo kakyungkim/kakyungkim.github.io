@@ -17,6 +17,8 @@ header:
 
 12월 5일 성수동 튜링의 사과에서 열린 [PyLadies Seoul 연말 회고 모임](https://www.meetup.com/ko-kr/seoul-pyladies-meetup/events/317550305/)에서 올해 동료들과 개발한 연구용 AI 에이전트와 검증 결과를 발표했습니다.
 
+[연말 회고 발표자료 전체 보기 (PDF, 18쪽)](/assets/decks/pyladies-seoul-2026.pdf){: .btn .btn--primary }
+
 ![연말 모임 장소인 튜링의 사과 입구입니다.](/assets/images/posts/pyladies-seoul-retrospective/turing.jpg){: width="520" }
 *연말 모임 장소인 튜링의 사과 입구입니다.*
 
