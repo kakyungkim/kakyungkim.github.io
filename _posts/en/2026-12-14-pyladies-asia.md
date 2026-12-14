@@ -50,7 +50,7 @@ Suppose I change a cell quality threshold in a single-cell analysis. In [Jupyter
 
 [marimo](https://docs.marimo.io/guides/reactivity/) tracks which cells define each variable and which cells use it. By default, running the cell with the new threshold triggers the selection, the proportions and the plot in order. The independent step that loads the dataset stays untouched.
 
-After the conference, I built a marimo notebook using the blood stem and progenitor cell data we analyzed at PseudoLab. Changing the minimum number of genes detected per cell updates both the cell count and lineage proportions.
+After the conference, I built a marimo notebook using the blood stem and progenitor cell data we analyzed at PseudoLab. Changing the minimum number of genes detected per cell updates both the cell count and lineage proportions. I wrote up [the analysis and an interactive example](/en/2026/12/15/marimo-single-cell-qc/).
 
 ### Keeping track of agents across projects
 

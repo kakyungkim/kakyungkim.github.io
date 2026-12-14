@@ -72,6 +72,6 @@ Others told us about conversations that began at PyCon booths and even how they 
 ![A snowman pastry at the year-end gathering.](/assets/images/posts/pyladies-seoul-retrospective/dessert.jpg){: width="320" }
 *A snowman pastry at the year-end gathering.*
 
-After the gathering, I used marimo to recalculate lineage proportions. Next year I’d like to compare how my collaborators review these results in a shared notebook with how we review separate plots for each setting.
+After the gathering, I [used marimo to recalculate lineage proportions](/en/2026/12/15/marimo-single-cell-qc/). Next year I’d like to compare how my collaborators review these results in a shared notebook with how we review separate plots for each setting.
 
 Thank you to the PyLadies Seoul team for organizing the retrospective and to everyone who shared their work.
