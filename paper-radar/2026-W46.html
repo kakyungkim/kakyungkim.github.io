@@ -1,0 +1,88 @@
+<!doctype html><html lang="ko"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>단일세포 모델의 성능을 가르는 비교 조건 | paper-radar</title><style>
+*{box-sizing:border-box}
+:root{color:#152a34;background:#f9f8f3;font:17px/1.85 -apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+body{margin:auto;max-width:810px;padding:0 clamp(18px,5vw,54px) 10vh}
+header{border-top:5px solid #066456;border-bottom:1px solid #cad3ce;display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:.84rem;color:#006557;letter-spacing:.05em}
+header b{font:700 1.42rem Georgia}
+h1,h2,h3{line-height:1.38;letter-spacing:-.035em}
+h1{font:700 clamp(1.7rem,4vw,2.36rem)/1.38 Georgia,'AppleMyungjo',serif;margin:1.25em 0 .55em}
+h2{margin:2.6em 0 .9em;padding-top:1.1em;border-top:2px solid #28413f;font-size:1.24rem;color:#005c51}
+h3{font-size:clamp(1.18rem,3vw,1.48rem);margin:2em 0 .65em;scroll-margin-top:18px}
+h2+h3{margin-top:1em}p{margin:.72em 0}
+a{color:#005e58;text-underline-offset:4px;text-decoration-thickness:1px}
+.meta{color:#51616a;font-size:.85rem;line-height:1.65;word-break:normal}
+.q{background:#e4f1e9;padding:16px 20px;border-left:3px solid #197360}
+.q b{display:block;color:#135e52;font-size:.8rem;margin-bottom:4px}
+nav{display:flex;flex-wrap:wrap;gap:6px 17px;font-size:.84rem;margin:20px 0}
+footer{margin-top:60px;border-top:1px solid #a6bab3;padding:16px 0;font-size:.8rem;color:#526562}
+@media(max-width:640px){:root{font-size:16px}header{font-size:.72rem}nav{gap:5px 12px}}
+@media print{nav{display:none}h2,h3{break-after:avoid}.q{break-inside:avoid}}
+</style>
+<body id="top"><header><b>paper-radar</b><span>2026-W46</span></header>
+<main><h1>단일세포 모델의 성능을 가르는 비교 조건</h1>
+<p class="meta">2026-11-09부터 2026-11-15까지 수집한 초록을 바탕으로 12월 15일에 정리했다. 논문별 날짜와 심사 상태는 수집 당시 기록을 따른다.</p>
+<p>세포의 종류를 맞히는 데 대규모 사전학습이 얼마나 도움이 될까. 이번 주에는 유전자 발현량을 정규화한 뒤 선형 모델만으로도 좋은 성적을 낸 연구부터 읽었다. 비교 대상을 바꾸기 전에, 어떤 세포를 분석에 넣고 어디까지를 한 종류로 묶었는지 따져볼 이유가 있었다.</p>
+<nav><a href="#s1">논문 다섯 편</a><a href="#s2">함께 읽기</a><a href="#s3">후속 연구 설계</a><a href="#s4">더 읽을 논문</a><a href="#s5">바이오 연구와 AWS</a></nav>
+<h2 id="s1">논문 다섯 편</h2>
+<h3 id="p1">1. 처음 보는 세포 유형에서 선형 모델이 거둔 성적</h3>
+<p class="meta">Souza, H.; Mehta, P. / 2026-11-10 / 미동료심사 프리프린트</p>
+<p class="meta"><a href="https://doi.org/10.64898/2026.02.11.705358">Simple models outperform single-cell foundation models on downstream benchmarks</a></p>
+<p>단일세포 RNA 데이터에는 같은 종류의 세포끼리 공유하는 발현 패턴이 있다. 대규모 모델이 높은 점수를 받았을 때, 이 패턴을 더 간단한 방법으로도 읽어낼 수 있는지 궁금해진다.</p>
+<p>Souza와 Mehta는 세포별 유전자 발현량을 정규화하고 선형 방법으로 요약한 뒤, 단일세포 파운데이션 모델을 평가할 때 쓰는 여러 과제에 적용했다. 학습할 때 보지 못한 세포 유형과 생물종도 시험에 포함했다. 여러 과제에서 선형 방법의 성적이 기존 최고 기록에 근접하거나 그 수준에 이르렀다. 새로운 세포 유형이나 생물종을 다룬 일부 평가에서는 파운데이션 모델보다 앞섰다.</p>
+<p>정규화와 모델을 함께 바꾼 비교에서는 어느 단계에서 성능 차이가 생겼는지 가려내기 어렵다. 다른 연구에 적용하려면 먼저 평가에 포함된 종과 세포 유형이 얼마나 비슷한지 살펴봐야 한다.</p>
+<p class="q"><b>연구 질문</b>같은 발현 자료로 정규화 방식과 모델을 하나씩 바꿔 보면, 낯선 종에서 나타난 선형 모델의 우위가 어느 조건까지 유지될까?</p>
+<h3 id="p2">2. 분석에 남길 세포를 정하는 첫 단계</h3>
+<p class="meta">Kim T, Chung YS, Park D, et al. / 2026-11-10 / 동료심사 논문</p>
+<p class="meta"><a href="https://doi.org/10.1093/bioinformatics/btag808">CellSavior: an open-source framework for improved cell calling in targeted single-cell DNA sequencing</a> / <a href="https://github.com/dauer-tgilab/CellSavior">코드</a></p>
+<p>단일세포 DNA 분석에서 바코드마다 실제 세포가 하나씩 대응하는 것은 아니다. 배경 잡음으로 분류해 버린 바코드는 이후의 세포군 분석에서 사라진다.</p>
+<p>Kim 연구진은 여러 거리 척도로 바코드를 각각 묶은 뒤 분류 결과의 신뢰도에 따라 가중치를 주어 합쳤다. 이렇게 만든 CellSavior와 상용 소프트웨어 CellFinder를 공개 자료와 자체 자료에 적용했다. 자료 33개 중 31개에서 두 도구의 세포 판정이 일치했다. 판정이 엇갈린 자료에서는 상용 도구가 놓친 세포군을 CellSavior가 찾아냈고, 그 안에 특정 유전체 변이가 집중돼 있었다.</p>
+<p>31개라는 수치는 두 도구가 같은 결론을 내린 자료의 수다. 두 도구가 모두 놓친 세포가 얼마나 되는지는 이 비교로 알 수 없다.</p>
+<p class="q"><b>연구 질문</b>세포 구성을 별도로 확인한 자료에서 두 도구가 동시에 놓치는 세포의 비율은 희귀 세포군과 흔한 세포군 사이에 얼마나 다를까?</p>
+<h3 id="p3">3. 하나의 세포군을 여러 집단으로 나눴을 가능성</h3>
+<p class="meta">Qian, H.; Wu, H.; Dai, Y.; et al. / 2026-11-10 / 미동료심사 프리프린트</p>
+<p class="meta"><a href="https://doi.org/10.64898/2026.11.08.764985">ProClust provides reliable statistical significance of clusters for single-cell transcriptomic data</a> / <a href="https://github.com/Anonym027/ProClust">코드</a></p>
+<p>세포를 잘게 나누면 드문 하위 집단이 보일 수도 있지만, 한 집단 안의 연속적인 차이에도 별개의 이름을 붙이기 쉽다.</p>
+<p>Qian 연구진은 처음에 세분한 집단들이 하나의 분포에서 왔다고 볼 수 있는지 검정하는 ProClust를 만들었다. 한 집단의 분포가 로그 오목성을 띤다고 가정하고, 여러 방향으로 자료를 투영해 집단을 분리할 근거가 약할 때 다시 합쳤다. 모의 자료에서 실제로 하나인 집단을 잘못 쪼개는 일을 줄였다. 사람 폐와 생쥐 등의 실측 자료에서는 기존 세포 분류와 대체로 일치하면서도 분리할 근거가 있는 하위 집단을 남겼다.</p>
+<p>세포 상태가 연속적으로 변하면서 분포가 휘어지면 한 집단도 연구진의 가정을 벗어날 수 있다. 통계적으로 분리된 두 집단에 서로 다른 생물학적 기능이 있는지는 별도 검증이 필요하다.</p>
+<p class="q"><b>연구 질문</b>하나의 연속적인 상태 변화를 모의한 자료에서 분포의 휘어진 정도에 따라 ProClust가 집단을 잘못 나누는 비율은 어떻게 달라질까?</p>
+<h3 id="p4">4. 여러 세포가 섞인 조직에서 세포별 비율 추정</h3>
+<p class="meta">Oku, A.; Geiger, H.; Robine, N.; et al. / 2026-11-10 / 미동료심사 프리프린트</p>
+<p class="meta"><a href="https://doi.org/10.64898/2026.10.02.756356">DECONVersation: Single Cell Foundation Model-Derived Embeddings for Robust Cell Type Deconvolution of Bulk RNA-seq</a> / <a href="https://github.com/nygenome/DECONVersation">코드</a> / <a href="https://zenodo.org/records/22949405">자료</a></p>
+<p>조직 전체의 RNA를 한꺼번에 측정한 자료에서 세포 구성을 추정할 때는 흔히 특정 세포를 구별해 주는 표지 유전자를 먼저 고른다. 서로 다른 연구에서 이 목록이 달라지면 추정값도 달라질 수 있다.</p>
+<p>Oku 연구진의 DECONVersation은 사전학습 모델이 유전자 발현 정보를 요약한 값으로 각 세포 유형의 비율을 추정한다. 표지 유전자를 따로 고르지 않고, 비율이 음수가 되지 않도록 제한한 최소제곱법을 썼다. 실제 세포 비율을 아는 자료 6개에서 Geneformer 또는 Cell2Sentence-2B를 쓴 방법은 기존 세 가지 방법과 견줄 만한 성적을 냈다. 연구진이 참조 자료에 맞춰 모델을 추가 학습시키자 추정 성능이 더 좋아졌다.</p>
+<p>새 기관의 자료를 받을 때마다 추가 학습을 할 수 있는 연구팀과 이미 학습한 모델을 그대로 써야 하는 연구팀에는 서로 다른 비교 결과가 필요하다.</p>
+<p class="q"><b>연구 질문</b>참조 자료와 평가 자료의 제공자를 완전히 분리해도 추가 학습이 희귀 세포 비율의 추정 오차를 줄일까?</p>
+<h3 id="p5">5. 서로 다른 종의 세포 지도를 비교할 공통 자료</h3>
+<p class="meta">Saraiva-Agostinho N, Becerra A, Pashkovskaia T, et al. / 2026-11-13 / 동료심사 논문</p>
+<p class="meta"><a href="https://doi.org/10.1093/nar/gkag1160">The Biodiversity Cell Atlas database: a curated resource for comparative single-cell genomics across the eukaryotic tree of life</a> / <a href="https://portal.biodiversitycellatlas.org/">자료</a></p>
+<p>다른 생물종에서 얻은 세포 지도를 나란히 놓으면 종의 차이와 연구실별 처리 방식의 차이가 뒤섞인다.</p>
+<p>Saraiva-Agostinho 연구진은 원시 서열 자료부터 같은 절차로 다시 처리하고 품질 지표와 종 사이의 유전자 대응 정보를 덧붙였다. 사용자가 원시 계수 자료와 정규화한 자료를 각각 내려받을 수 있도록 했다. 논문을 쓴 시점에 Biodiversity Cell Atlas는 진핵생물 13개 문에 속하는 33종의 자료 39개를 제공했다. 같은 자료를 서로 다른 처리 단계에서 꺼내 비교할 수 있다.</p>
+<p>처리 절차가 같아도 종마다 관찰한 조직과 발달 시점이 다를 수 있다. 종간 평가에 쓸 세포 유형은 분류 기준이 서로 대응하는지부터 확인해야 한다.</p>
+<p class="q"><b>연구 질문</b>두 종에서 모두 확인할 수 있는 세포 유형만 남기면, 전체 유형을 썼을 때와 비교해 모델 순위가 얼마나 달라질까?</p>
+<h2 id="s2">함께 읽기</h2>
+<p>첫 논문의 선형 모델과 DECONVersation의 사전학습 모델은 얼핏 서로 다른 결론을 내놓는 듯하다. 그런데 첫 연구가 평가한 과제 중 하나는 낯선 세포를 구별하는 일이고, 두 번째 연구가 추정한 값은 혼합물 안에 각 세포 유형이 차지하는 비율이다. 흔한 세포를 정확히 분류해도 드문 세포의 비율은 크게 빗나갈 수 있다. 또 DECONVersation은 사전학습 모델로 자료를 요약한 뒤 선형 방법으로 비율을 구한다. 두 연구를 함께 읽으면 입력을 요약하는 단계와 최종 예측을 내리는 단계를 따로 평가해 볼 이유가 생긴다.</p>
+<h2 id="s3">후속 연구 설계</h2>
+<p>첫 비교에는 DECONVersation 연구진이 공개한 자료 중 세포 비율과 제공자 정보를 함께 확인할 수 있는 자료를 쓴다. 같은 제공자의 표본은 한쪽에만 두고, 훈련 자료에서 정한 정규화 방식을 평가 자료에도 적용한다. 주성분 분석과 사전학습 모델로 각각 입력을 요약하되 비율을 추정하는 최소제곱법은 고정한다. 세포 유형별 절대오차를 먼저 구한 뒤 유형마다 같은 가중치를 주어 평균하고, 드문 유형의 기준은 결과를 보기 전에 정한다. 자료를 하나씩 제외해 볼 때마다 우열이 바뀐다면 사전학습이 희귀 세포의 추정에 일관되게 유리하다는 가설은 지지하기 어렵다.</p>
+<h2 id="s4">더 읽을 논문</h2>
+<h3 id="p6">1. 진료기록 예측과 환자 정보 암기의 구분</h3>
+<p class="meta">Inigo Stibbe, Joshua Placidi, Padmanabhan Ramnarayan, et al. / 2026-11-11 / 미동료심사 프리프린트</p>
+<p class="meta"><a href="https://arxiv.org/abs/2611.15578">Constructing and Validating Memorisation Audits for EHR Foundation Models</a></p>
+<p>전자건강기록 모델에 앞선 기록을 더 많이 보여 주면 다음 내용을 더 잘 복원했다. 다만 학습에 포함된 환자와 제외된 환자 간 차이는 작아, 복원 성적만으로 특정 환자의 기록을 외웠다고 판단하기 어려웠다.</p>
+<h3 id="p7">2. 대용량 유전체 자료의 처리 시간을 줄인 deepTools4</h3>
+<p class="meta">Deboutte, W.; Salatino, A.; Maier, W.; et al. / 2026-11-13 / 미동료심사 프리프린트</p>
+<p class="meta"><a href="https://doi.org/10.64898/2026.11.11.765524">deepTools4: Faster, Scalable, and Modernized Genomic Data Analysis</a> / <a href="https://github.com/deeptools/deepTools/">코드</a></p>
+<p>개발팀은 계산 속도를 높이기 위해 주요 기능을 다시 구현하고 시각화 도구와 자동 검사 범위를 손봤다. 분석 도구를 교체할 때는 같은 자료에서 기존 버전과 요약값이 얼마나 일치하는지도 확인할 만하다.</p>
+<h2 id="s5">바이오 연구와 AWS</h2>
+<h3>Nextflow와 공간전사체 분석 기록</h3>
+<p><a href="https://home.nxavis.com/usecase/genome/geninus">지니너스 사례</a>에서 NDS는 공간전사체 분석 과정을 Nextflow로 재구성하고 AWS HealthOmics를 도입했다. 지니너스는 일본에서 생성한 원시 데이터를 한국의 분석 플랫폼으로 연결했다. 이때 파일 이름은 같지만 참조 자료나 분석 코드가 바뀌었다면 지난번 결과를 그대로 써도 될까?</p>
+<p><a href="https://www.nextflow.io/docs/latest/cache-and-resume.html">Nextflow의 캐시와 재개</a>를 읽고 작업 기록에 입력 버전, 컨테이너 식별자, 워크플로 버전과 결과 위치를 적어 본다. 파일 보존과 계산 재사용은 각각 검증해야 한다.</p>
+<h3>S3에서 같은 이름으로 다시 저장한 결과의 추적</h3>
+<p class="meta">이전 연구 / <a href="https://www.amazon.science/publications/using-lightweight-formal-methods-to-validate-a-key-value-storage-node-in-amazon-s3">Bornholt 외, 2021. ShardStore와 Amazon S3의 저장 검증</a> / <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/Versioning.html">AWS 공식 문서</a></p>
+<p>저장 요청이 성공했다는 응답을 받기 전에 프로그램이 멈췄다고 하자. 다시 실행한 분석에서 어느 파일을 읽었는지 어떻게 알 수 있을까? 연구진은 S3 내부 저장 구성 요소인 ShardStore가 충돌과 동시 실행 상황에서도 설계대로 작동하는지 검사했다. 서비스 내부를 다룬 이 연구와 사용자가 결과물을 구별하는 문제는 층위가 다르다.</p>
+<p>S3 버전 관리를 켜면 한 키에 여러 버전을 보존할 수 있다. 분석 기록에는 파일 이름과 함께 읽은 버전 식별자와 입력의 해시값을 남긴다.</p>
+<h3>가상 자료로 해 볼 실습</h3>
+<p>가상의 결과 파일 두 개를 같은 이름으로 만들고, 이름만 기록한 목록과 버전까지 남긴 목록으로 첫 결과를 찾아본다. 덮어쓰기 뒤에도 원래 입력을 복원한 비율을 비교한다.</p>
+<p>Nextflow에서 같은 이름의 입력 파일을 교체하면 재개한 실행과 처음부터 계산한 실행의 결과가 언제 달라질까?</p>
+<p class="meta">검색어  Nextflow, nf-core, spatial transcriptomics, workflow provenance, AWS HealthOmics</p></main><footer>논문 읽기 노트　 <a href="#top">처음으로</a></footer></body></html>
