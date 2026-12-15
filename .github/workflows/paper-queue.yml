@@ -1,0 +1,39 @@
+name: Paper Radar December releases
+on:
+  schedule:
+    - cron: '17 1,5,9 16-19 12 *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency: paper-december-2026
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check and unpack today's approved issue
+        id: issue
+        env:
+          PAPER_2026_W47: ${{ secrets.PAPER_2026_W47 }}
+          PAPER_2026_W48: ${{ secrets.PAPER_2026_W48 }}
+          PAPER_2026_W49: ${{ secrets.PAPER_2026_W49 }}
+          PAPER_2026_W50: ${{ secrets.PAPER_2026_W50 }}
+        run: |
+          week=$(python3 .github/paper_queue.py)
+          echo "week=$week" >> "$GITHUB_OUTPUT"
+      - name: Publish and build
+        if: steps.issue.outputs.week != ''
+        env:
+          WEEK: ${{ steps.issue.outputs.week }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name kakyungkim
+          git config user.email kakyung.kim@gmail.com
+          git add -- "paper-radar/$WEEK.html" paper-radar/index.html
+          git commit -m "paper-radar $WEEK 발행"
+          git push origin HEAD:main
+          gh workflow run jekyll.yml --ref main
