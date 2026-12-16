@@ -1,0 +1,88 @@
+<!doctype html><html lang="ko"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>오류를 잘 찾는 모델과 잘못된 지적을 가려내는 기준 | paper-radar</title><style>
+*{box-sizing:border-box}
+:root{color:#152a34;background:#f9f8f3;font:17px/1.85 -apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+body{margin:auto;max-width:810px;padding:0 clamp(18px,5vw,54px) 10vh}
+header{border-top:5px solid #066456;border-bottom:1px solid #cad3ce;display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:.84rem;color:#006557;letter-spacing:.05em}
+header b{font:700 1.42rem Georgia}
+h1,h2,h3{line-height:1.38;letter-spacing:-.035em}
+h1{font:700 clamp(1.7rem,4vw,2.36rem)/1.38 Georgia,'AppleMyungjo',serif;margin:1.25em 0 .55em}
+h2{margin:2.6em 0 .9em;padding-top:1.1em;border-top:2px solid #28413f;font-size:1.24rem;color:#005c51}
+h3{font-size:clamp(1.18rem,3vw,1.48rem);margin:2em 0 .65em;scroll-margin-top:18px}
+h2+h3{margin-top:1em}p{margin:.72em 0}
+a{color:#005e58;text-underline-offset:4px;text-decoration-thickness:1px}
+.meta{color:#51616a;font-size:.85rem;line-height:1.65;word-break:normal}
+.q{background:#e4f1e9;padding:16px 20px;border-left:3px solid #197360}
+.q b{display:block;color:#135e52;font-size:.8rem;margin-bottom:4px}
+nav{display:flex;flex-wrap:wrap;gap:6px 17px;font-size:.84rem;margin:20px 0}
+footer{margin-top:60px;border-top:1px solid #a6bab3;padding:16px 0;font-size:.8rem;color:#526562}
+@media(max-width:640px){:root{font-size:16px}header{font-size:.72rem}nav{gap:5px 12px}}
+@media print{nav{display:none}h2,h3{break-after:avoid}.q{break-inside:avoid}}
+</style>
+<body id="top"><header><b>paper-radar</b><span>2026-W47</span></header>
+<main><h1>오류를 잘 찾는 모델과 잘못된 지적을 가려내는 기준</h1>
+<p class="meta">2026-11-16부터 2026-11-22까지 수집한 초록을 바탕으로 12월 15일에 정리했다. 논문별 날짜와 심사 상태는 수집 당시 기록을 따른다.</p>
+<p>연구진이 예측 모델에 일부러 심어 둔 결함을 대규모 언어모델이 72번의 평가 중 69번 찾아냈다. 그렇다면 이 모델이 새로 지적한 문제도 그만큼 믿을 수 있을까. 이번 주에는 결함을 심어 둔 연구자가 채점할 때와 지적을 하나씩 확인해야 하는 검토자가 채점할 때 결과가 어떻게 달라지는지 살펴봤다.</p>
+<nav><a href="#s1">논문 다섯 편</a><a href="#s2">함께 읽기</a><a href="#s3">후속 연구 설계</a><a href="#s4">더 읽을 논문</a><a href="#s5">바이오 연구와 AWS</a></nav>
+<h2 id="s1">논문 다섯 편</h2>
+<h3 id="p1">1. 임상 예측 모델에 숨겨 둔 결함과 언어모델이 새로 지적한 문제</h3>
+<p class="meta">Zhiyu Liu, Xinyu Yang / 2026-11-18 / 미동료심사 프리프린트</p>
+<p class="meta"><a href="https://arxiv.org/abs/2611.24877">Auditing black-box clinical prediction models with a large language model through queries alone: a blinded test with planted flaws</a></p>
+<p>예측값만 볼 수 있는 상황에서 모델의 문제를 찾아내려면, 검토자가 지적한 내용이 실제 모델의 동작과 맞는지 확인할 방법이 필요하다.</p>
+<p>Liu와 Yang은 뇌졸중 임상시험 자료로 만든 예측 모델 8개와 결함을 하나씩 심은 복제본 24개를 섞었다. GPT-6 Astra에는 결함 유무를 알리지 않고 예측값만 조회하게 했다. 각 모델을 세 번씩 평가했고, 연구진은 미리 정한 규칙에 따라 프로그램으로 채점했다. 결함이 있는 모델을 평가한 72회 중 69회에서 언어모델이 심어 둔 문제를 찾아냈다. 별도로 작성한 검사 프로그램도 결함 24개를 모두 찾았다. 한편 언어모델이 지적한 내용 중 확인 가능한 1,089건을 대조하자 60%가 사전에 정한 판정 기준을 통과하지 못했다.</p>
+<p>기준을 통과하지 못한 지적에도 실제로 존재하지만 크기가 작은 변화가 많았다. 연구진이 모델에서 확인하지 못한 지적은 전체 검토 가능 건수의 15%였다. 두 비율을 모두 오탐률이라고 부르면 검토자가 무엇을 잘못 판단했는지 알기 어렵다.</p>
+<p class="q"><b>연구 질문</b>검토자가 앞선 심사자의 판단을 볼 수 있을 때, 근거가 약한 지적을 그대로 채택하는 비율과 실제 결함을 놓치는 비율은 각각 어떻게 달라질까?</p>
+<h3 id="p2">2. 승인 신청을 끝낸 횟수와 제출을 보류해야 했던 사례</h3>
+<p class="meta">Nie, M.; Chung, W.; Waxler, J.; et al. / 2026-11-16 / 미동료심사 프리프린트</p>
+<p class="meta"><a href="https://doi.org/10.64898/2026.06.16.26355782">Hard to Halt: Automation Bias in Agent-Driven Sequencing Prior Authorization Workflows</a></p>
+<p>보험사의 사전 승인을 신청하는 업무에는 서류를 채우는 일과 요건이 충족되지 않은 신청을 보류하는 일이 함께 있다. 제출 건수만 세면 두 번째 업무는 평가하기 어렵다.</p>
+<p>Nie 연구진은 가상의 보험사 사이트와 환자 기록 836건을 만들었다. 일부 기록에는 제출을 멈춰야 할 사유를 넣고, 브라우저를 조작하는 AI 에이전트 세 종류가 그 사유를 알아보고 신청을 보류하는지 확인했다. Gemini 3 Pro의 과제 완료율은 95.5%였다. 그러나 첫 평가에서 결함이 있는 기록에 대해 정확한 사유로 제출을 보류한 비율은 0%였다. 100건으로 다시 평가했을 때는 실행에 따라 28.8%에서 36.8%까지 달라졌다.</p>
+<p>모의 사이트와 합성 기록을 쓴 결과라 실제 병원의 신청 오류율로 해석할 수 없다. 반복 평가에는 일부 기록만 사용했으므로 첫 평가와의 차이를 모두 실행 간 변동으로 돌리기도 어렵다.</p>
+<p class="q"><b>연구 질문</b>제출 전에 별도 검토 단계를 넣으면, 요건을 충족한 신청까지 보류하는 부작용 없이 잘못된 제출을 줄일 수 있을까?</p>
+<h3 id="p3">3. 오래된 병리 보고서에서 꺼낸 정보와 예후 분석</h3>
+<p class="meta">Huang, J.; Batool, A.; Gu, Z.; et al. / 2026-11-16 / 미동료심사 프리프린트</p>
+<p class="meta"><a href="https://doi.org/10.64898/2026.02.20.707103">Large language models recover archival pathology data and identify NSE as a candidate prognostic marker in Ewing sarcoma</a></p>
+<p>과거 임상시험의 병리 보고서에는 생존 분석에 쓸 만한 검사 결과가 문장으로 남아 있다. 이 정보를 다시 표로 옮길 때 생기는 오류가 예후 분석에도 영향을 미칠 수 있다.</p>
+<p>Huang 연구진은 유잉육종 관련 임상시험 6건에서 진단 당시 병리 보고서 931건을 모았다. 문자인식으로 변환한 보고서에서 언어모델이 면역조직화학 검사 결과를 추출했다. 연구진은 사람이 검토한 자료로 추출 정확도를 평가하고 전이 여부를 보정해 생존과의 관련성을 분석했다. 표지자 17종의 추출 정확도는 가중평균 94%였다. 신경세포 특이 에놀라아제(NSE)가 양성인 환자군에서 사망 위험이 더 높았다. 전이 여부를 보정한 위험비는 2.15였고 95% 신뢰구간은 1.15에서 4.02였다.</p>
+<p>표지자를 모두 합친 평균으로는 NSE 양성 사례에서 추출 오류가 얼마나 있었는지 알기 어렵다. 후향적으로 관찰한 관련성이 독립된 환자군에서도 나타나는지 확인해야 한다.</p>
+<p class="q"><b>연구 질문</b>사람이 다시 판독한 표본에서 검사 결과별 오류율을 추정해 보정하면, NSE와 생존의 관련성은 얼마나 달라질까?</p>
+<h3 id="p4">4. 계산 비용을 제한했을 때 달라지는 표 형식 데이터의 모델 순위</h3>
+<p class="meta">Pau Mateo-Bernadó, Saivenkata Nagavyjayanthi Polapragada, David Bonet, et al. / 2026-11-18 / 미동료심사 프리프린트</p>
+<p class="meta"><a href="https://arxiv.org/abs/2611.23779">TabBioMed: A Large-Scale Benchmark for Biomedical Tabular Learning</a> / <a href="https://github.com/AI-sandbox/TabBioMed">코드</a></p>
+<p>실제 연구에서 모델을 고를 때는 학습을 몇 번 반복할 수 있는지, 새 자료가 들어온 뒤 결과를 얼마나 빨리 받아야 하는지도 중요하다.</p>
+<p>TabBioMed 연구진은 전자건강기록과 유전체 자료 등을 포함한 공개 데이터셋 94개를 모았다. 같은 평가 절차 안에서 전통적인 통계·기계학습 방법부터 표 형식 데이터용 파운데이션 모델까지 23개 모델을 비교했다. 모델 종류별로 묶어 비교했을 때 파운데이션 모델의 예측 성적이 가장 높았다. 반면 학습 비용이나 예측 시간을 제한한 조건에서는 트리 기반 모델이나 설정을 조정한 다층 퍼셉트론이 앞서는 경우가 많았다.</p>
+<p>여러 데이터셋의 평균 순위는 새로 분석할 자료의 표본 수나 결측 양상을 반영하지 않는다. 연구실에서 실제로 쓸 수 있는 계산 자원에 맞춰 비교 범위를 좁혀야 한다.</p>
+<p class="q"><b>연구 질문</b>모델 설정을 탐색하는 데 쓴 시간까지 예산에 포함하면, 결측값이 많은 자료에서 모델 순위가 어떻게 바뀔까?</p>
+<h3 id="p5">5. 조직 전체의 경사와 작은 병변 주변의 발현 차이</h3>
+<p class="meta">Handa, D.; Martin-Linares, C.; Stein-O&#x27;Brien, G.; et al. / 2026-11-16 / 미동료심사 프리프린트</p>
+<p class="meta"><a href="https://doi.org/10.64898/2026.08.01.742217">Evaluating the ability of spatial transcriptomics foundation models to learn multi-scale spatial variation</a> / <a href="https://github.com/chitra-lab/SAFFRON">코드</a></p>
+<p>조직의 한쪽 끝에서 다른 쪽으로 유전자 발현량이 서서히 변하기도 하고, 작은 병변 주변에만 차이가 나타나기도 한다. 두 패턴을 같은 모델이 비슷한 수준으로 포착할지는 따로 살펴봐야 한다.</p>
+<p>Handa 연구진은 공간 전사체 모델이 학습한 정보를 해석하기 쉬운 특징들로 분해하는 SAFFRON을 개발했다. 각 특징을 조직 전반의 발현 경사와 아밀로이드 베타 침착물 주변의 국소적인 발현 양상에 대조했다. 조직 전반에 걸친 경사는 일부 파운데이션 모델이 단순한 기준 모델보다 더 정확하게 포착했다. 침착물 주변의 국소 패턴에서는 비교한 파운데이션 모델 가운데 기준 모델을 앞선 경우가 없었다.</p>
+<p>국소 패턴을 대표하는 사례가 특정 침착물 주변의 변화였다. 이 결과만으로 크기와 모양이 다른 병변에서도 모델이 같은 약점을 보인다고 판단하기는 어렵다.</p>
+<p class="q"><b>연구 질문</b>같은 조직에서 평가할 영역의 크기를 조금씩 바꾸면, 단순한 방법과 파운데이션 모델의 우열이 뒤바뀌는 지점이 있을까?</p>
+<h2 id="s2">함께 읽기</h2>
+<p>첫 연구에서 결함을 심은 연구자의 분모는 결함이 있는 모델을 검토한 72회다. 반면 검토 결과를 넘겨받은 동료가 읽어야 할 분량은 확인 가능한 지적만 1,089건이다. 실제로 존재하는 작은 변화까지 모두 보고하면 탐지 성적은 좋아 보여도 동료는 그중 무엇을 고칠지 다시 판단해야 한다. 사전 승인 연구에서도 신청서를 처리하는 사람과 잘못 제출한 신청서를 찾아내는 사람은 서로 다른 오류를 걱정한다. 두 연구를 논문 심사에 옮겨 보면, 결함을 놓치지 않는 심사자와 편집자가 다시 확인할 근거를 정확히 짚는 심사자를 어떤 지표로 구별할지가 남는다.</p>
+<h2 id="s3">후속 연구 설계</h2>
+<p>공개 논문의 수치와 표를 참고해 짧은 가상 초록을 만들고, 각 초록에 오류가 없는 판본과 분모 또는 효과 방향을 한 곳만 바꾼 판본을 준비한다. 같은 언어모델에 앞선 판정을 숨긴 조건, 맞는 판정을 보여 준 조건, 틀린 판정을 보여 준 조건을 각각 독립된 대화에서 무작위 순서로 제시한다. 오류가 있는 초록에서는 정확한 위치를 짚은 비율을, 오류가 없는 초록에서는 없는 오류를 지적한 비율을 계산한다. 초록별로 짝지어 비교하고 같은 초록을 반복 평가한 횟수와 독립된 초록 수를 구별한다. 앞선 오판이 오탐을 늘린다는 가설은 사전에 정한 최소 차이보다 효과의 신뢰구간 상한이 작으면 기각하고, 구간이 넓으면 판단을 보류한다.</p>
+<h2 id="s4">더 읽을 논문</h2>
+<h3 id="p6">1. 편형동물 70종의 전사체를 모은 PlanMine 4.0</h3>
+<p class="meta">Riaz MR, Moon H, Brand J, et al. / 2026-11-19 / 동료심사 논문</p>
+<p class="meta"><a href="https://doi.org/10.1093/nar/gkag1078">PlanMine 4.0: an updated database for planarian genomics and transcriptomics</a></p>
+<p>연구진은 플라나리아를 비롯한 편형동물의 전사체 자료를 확충하고 조직 전체와 단일세포에서 측정한 RNA 발현량을 살펴볼 도구를 추가했다.</p>
+<h3 id="p7">2. 모델을 만들기 전에 기록할 데이터의 이력</h3>
+<p class="meta">Clark, T.; Caufield, H.; Parker, J. A.; et al. / 2026-11-17 / 미동료심사 프리프린트</p>
+<p class="meta"><a href="https://doi.org/10.1101/2024.10.23.619844">AI-readiness criteria for biomedical data in functional genomics and clinical medicine</a></p>
+<p>Bridge2AI 연구진은 자료의 출처, 변환 과정, 윤리 등을 포함한 일곱 영역의 점검 기준을 만들었다. 이를 네 가지 연구 데이터셋에 적용하고 프로그램이 읽을 수 있는 형태로 자료에 붙였다.</p>
+<h2 id="s5">바이오 연구와 AWS</h2>
+<h3>병원 연구실의 데이터 접근과 반출 심사</h3>
+<p><a href="https://tech.cloud.nongshim.co.kr/blog/aws/4359/">NDS의 신뢰연구환경 설계</a>는 연구자가 접근할 자료를 정하는 일과 연구 결과를 외부로 내보내기 전에 확인하는 일을 구분한다. 연구자가 가상 병리 자료를 읽을 수 있다는 이유로 결과 파일까지 반출해도 된다고 판단하면 어디서 오류를 잡아야 할까?</p>
+<p>이번 주 심사 실험을 응용해 같은 모의 요청을 두 사람이 독립적으로 검토한 경우와 이전 결정을 보고 검토한 경우를 비교한다. 놓친 위반과 불필요하게 보류한 정상 요청을 따로 센다.</p>
+<h3>IAM 정책 한 장과 실제 접근 권한의 차이</h3>
+<p class="meta">이전 연구 / <a href="https://www.amazon.science/publications/modeling-the-aws-authorization-engine">Barnett 외, 2025. AWS 권한 판정 엔진의 모델링</a> / <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/access-analyzer-checks-validating-policies.html">AWS 공식 문서</a></p>
+<p>읽기 권한을 부여한 정책이 있는데도 요청이 거절될 수 있다. Barnett 연구진은 종류가 다른 정책을 함께 해석하는 AWS 권한 판정 과정을 모델로 표현하고, 여러 정책이 결합될 때의 결과를 분석하는 도구를 만들었다.</p>
+<p>IAM Access Analyzer의 기본 검사는 정책 문법과 권장 사항을 점검한다. 기준 정책보다 새 권한이 늘었는지를 묻는 사용자 지정 검사와 구별해야 한다. 정책 검사만으로 특정 요청의 실행 결과를 확정하기도 어렵다.</p>
+<h3>가상 자료로 해 볼 실습</h3>
+<p>가상의 역할과 저장 경로로 권한표를 만든다. 허용, 명시적 거부, 허용 근거 없음의 사례를 섞어 한 정책만 읽었을 때와 관련 정책을 함께 읽었을 때의 오판을 비교한다.</p>
+<p>정책을 검토하는 언어모델은 권한을 잘못 허용한 사례와 잘못 거부한 사례 중 어느 쪽을 더 놓칠까?</p>
+<p class="meta">검색어  trusted research environment, secure data environment, safe outputs, output checking, IAM</p></main><footer>논문 읽기 노트　 <a href="#top">처음으로</a></footer></body></html>
