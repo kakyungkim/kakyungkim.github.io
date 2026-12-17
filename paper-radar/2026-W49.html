@@ -1,0 +1,88 @@
+<!doctype html><html lang="ko"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>공개 데이터의 이름표와 모델 평가의 분모 | paper-radar</title><style>
+*{box-sizing:border-box}
+:root{color:#152a34;background:#f9f8f3;font:17px/1.85 -apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+body{margin:auto;max-width:810px;padding:0 clamp(18px,5vw,54px) 10vh}
+header{border-top:5px solid #066456;border-bottom:1px solid #cad3ce;display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:.84rem;color:#006557;letter-spacing:.05em}
+header b{font:700 1.42rem Georgia}
+h1,h2,h3{line-height:1.38;letter-spacing:-.035em}
+h1{font:700 clamp(1.7rem,4vw,2.36rem)/1.38 Georgia,'AppleMyungjo',serif;margin:1.25em 0 .55em}
+h2{margin:2.6em 0 .9em;padding-top:1.1em;border-top:2px solid #28413f;font-size:1.24rem;color:#005c51}
+h3{font-size:clamp(1.18rem,3vw,1.48rem);margin:2em 0 .65em;scroll-margin-top:18px}
+h2+h3{margin-top:1em}p{margin:.72em 0}
+a{color:#005e58;text-underline-offset:4px;text-decoration-thickness:1px}
+.meta{color:#51616a;font-size:.85rem;line-height:1.65;word-break:normal}
+.q{background:#e4f1e9;padding:16px 20px;border-left:3px solid #197360}
+.q b{display:block;color:#135e52;font-size:.8rem;margin-bottom:4px}
+nav{display:flex;flex-wrap:wrap;gap:6px 17px;font-size:.84rem;margin:20px 0}
+footer{margin-top:60px;border-top:1px solid #a6bab3;padding:16px 0;font-size:.8rem;color:#526562}
+@media(max-width:640px){:root{font-size:16px}header{font-size:.72rem}nav{gap:5px 12px}}
+@media print{nav{display:none}h2,h3{break-after:avoid}.q{break-inside:avoid}}
+</style>
+<body id="top"><header><b>paper-radar</b><span>2026-W49</span></header>
+<main><h1>공개 데이터의 이름표와 모델 평가의 분모</h1>
+<p class="meta">2026-11-30부터 2026-12-06까지 수집한 초록을 바탕으로 12월 15일에 정리했다. 논문별 날짜와 심사 상태는 수집 당시 기록을 따른다.</p>
+<p>공개 자료에서 세포주 이름은 대개 정답으로 간주한다. 그 이름을 검증 대상으로 삼은 연구진이 사람 세포주를 사용한 연구 1,194건을 살펴봤다. 약 아홉 건 중 한 건에서 기록된 세포주와 실제 분석한 세포주가 달랐을 것으로 추정했다. 이 자료로 학습한 모델을 평가한다면 어떤 표본부터 다시 봐야 할까?</p>
+<nav><a href="#s1">논문 다섯 편</a><a href="#s2">함께 읽기</a><a href="#s3">후속 연구 설계</a><a href="#s4">더 읽을 논문</a><a href="#s5">바이오 연구와 AWS</a></nav>
+<h2 id="s1">논문 다섯 편</h2>
+<h3 id="p1">1. 공개된 세포주 이름과 유전 정보의 일치 여부</h3>
+<p class="meta">Wang, D.; Jin, J.; Qiao, J.; et al. / 2026-11-30 / 미동료심사 프리프린트</p>
+<p class="meta"><a href="https://doi.org/10.64898/2026.11.27.769708">Misidentified cell lines pervade public sequencing archives and can be stopped at deposition</a></p>
+<p>세포의 유전자 발현 양상을 비교하는 연구에서 이름이 잘못 붙은 표본 하나는 여러 후속 연구에 반복해서 등장할 수 있다. 한 연구팀이 모델 학습에 쓴 자료를 다른 팀이 모델 평가에 선택할 수도 있다.</p>
+<p>연구진은 사람 세포주의 RNA 염기서열을 분석한 공개 연구 가운데 1,194건을 확률 표집했다. 각 연구가 사용했다고 밝힌 세포주의 유전형과 공개한 서열 자료가 들어맞는지 확인했다. 연구진은 표본으로 뽑은 연구 중 11.6%에서 기록과 다른 세포주를 분석한 것으로 추정했다. 이들이 확인한 불일치 사례의 대부분은 소량의 다른 세포가 섞였을 때보다 세포주 자체가 바뀌었을 때의 양상에 가까웠다.</p>
+<p>11.6%의 분모는 연구 건수다. 연구마다 등록한 시료 수가 달라 전체 시료 가운데 몇 퍼센트에 잘못된 이름이 붙었는지는 이 값으로 계산할 수 없다.</p>
+<p class="q"><b>연구 질문</b>표기 오류가 의심되는 시료를 제외했을 때와 같은 수의 시료를 무작위로 제외했을 때, 세포주 분류 모델 간 순위는 얼마나 달라질까?</p>
+<h3 id="p2">2. 전장유전체 자료에서 사람백혈구항원 유전형을 판별하는 정확도</h3>
+<p class="meta">Cremin C, Elavalli S, Paulin LF, et al. / 2026-12-01 / 동료심사 논문</p>
+<p class="meta"><a href="https://doi.org/10.1111/tan.71070">Benchmarking HLA Genotyping From Whole-Genome Sequencing Across Multiple Sequencing Technologies</a></p>
+<p>사람백혈구항원(HLA) 유전자는 개인마다 서열 차이가 크다. 여러 장비에서 같은 유전형이 나오더라도 일부 유전자에서는 공통으로 잘못 판정할 수 있다.</p>
+<p>연구진은 네 종류의 장비로 얻은 전장유전체 자료에 같은 분석 도구를 적용했다. HLA 유전자 여덟 곳에서 기준 검사와 일치하는지, 장비끼리는 얼마나 같은 답을 내는지 따로 계산했다. 장비를 두 개씩 짝지어 비교한 판정 일치율은 모두 98.4% 이상이었다. 기준 검사와 비교한 전체 정확도는 약 93.5%였고, HLA-DQA1에서의 정확도는 77.1%였다.</p>
+<p>여러 시료와 장비에서 같은 사람을 반복해 측정한 설계다. 자료 건수를 모두 다른 사람의 수로 세면 연구가 포괄한 유전적 다양성을 과대평가하게 된다.</p>
+<p class="q"><b>연구 질문</b>참여자마다 같은 가중치를 부여하고 드문 대립유전자를 따로 분석하면 장비 간 일치율과 기준 검사 대비 정확도의 차이는 어떻게 바뀔까?</p>
+<h3 id="p3">3. 변이의 위치를 연결하는 일과 개별 서열의 출처를 가리는 일</h3>
+<p class="meta">Zheng, Z.; Ten, D.; He, M.; et al. / 2026-12-02 / 미동료심사 프리프린트</p>
+<p class="meta"><a href="https://doi.org/10.64898/2026.12.01.770700">Comprehensive assessment of haplotype phasing with long-read sequencing in the era of complete reference genomes</a></p>
+<p>부모에게서 각각 물려받은 두 염색체 중 어느 쪽에 변이들이 함께 놓이는지 알아야 할 때가 있다. 변이끼리의 관계를 밝혀도 두 염색체의 서열이 같은 구간만 읽었다면 두 염색체 중 어디에서 왔는지 가리기 어렵다.</p>
+<p>연구진은 Genome in a Bottle의 표준 시료로 긴 서열을 분석하는 다섯 가지 방법을 비교했다. 여러 참조 유전체와 장비에서 변이를 같은 염색체끼리 묶는 과제와 개별 읽기 서열의 출처를 표시하는 과제를 나눠 평가했다. 평가할 수 있는 이형접합 단일염기변이 중 98% 이상을 염색체별로 묶었다. 반면 개별 읽기 서열에 출처를 표시할 수 있었던 비율은 조건에 따라 최저 62.4%, 최고 76.9%였다. 두 염색체를 구별할 단서가 없는 서열이 많았다.</p>
+<p>앞의 비율은 변이 개수를, 뒤의 비율은 읽기 서열 개수를 기준으로 한다. 두 값의 차이를 모델이 잘못 판정한 비율로 환산할 수 없다.</p>
+<p class="q"><b>연구 질문</b>염색체를 구별할 단서가 비슷하게 많은 구간끼리 비교해도 장비별로 출처를 표시할 수 있는 서열의 비율이 달라질까?</p>
+<h3 id="p4">4. 종양 세포의 가까운 계통 관계를 복원하는 난도</h3>
+<p class="meta">Yuan, W.; Tang, K.; Zhang, L.; et al. / 2026-12-02 / 미동료심사 프리프린트</p>
+<p class="meta"><a href="https://doi.org/10.64898/2026.11.30.770329">Capabilities and limitations of methods for clonal and phylogenetic inference from single-cell DNA sequencing data</a></p>
+<p>한 세포 집단이 다른 집단보다 먼저 생겼다고 해서 바로 다음 세대가 어느 집단이었는지까지 알 수 있는 것은 아니다. 종양의 진화 과정을 그릴 때 두 질문을 구별해야 하는 이유다.</p>
+<p>연구진은 계통을 미리 알고 있는 모의 자료에서 단일세포 DNA 분석법 아홉 가지를 비교했다. 세포를 같은 계통끼리 묶는 일, 유전형을 복원하는 일, 계통도를 그리는 일을 따로 채점하고 환자 자료에도 적용했다. 유전형을 정확히 복원한 방법이 세포를 같은 계통끼리 잘 묶는다는 보장은 없었다. 먼 조상과 후손의 선후 관계를 맞힌 방법도 바로 앞 세대를 연결하는 과제에서는 오류를 보였다.</p>
+<p>실제 환자의 종양이 거쳐 온 모든 분기점을 관찰하기는 어렵다. 환자 자료에서 분석법마다 계통도가 달랐다는 관찰만으로 어느 방법이 맞는지 결정하기 어렵다.</p>
+<p class="q"><b>연구 질문</b>누락된 관측값이 특정 계통에 몰릴 때도 조상과 후손의 선후 관계를 잘 맞히는 방법이 바로 앞 세대를 찾는 과제에서 우세할까?</p>
+<h3 id="p5">5. 여러 분자 자료에서 찾은 행복감과 나이의 관계</h3>
+<p class="meta">Azcona-Granada N, Geijsen AJMR, van Dongen J, et al. / 2026-12-04 / 동료심사 논문</p>
+<p class="meta"><a href="https://doi.org/10.1371/journal.pgen.1012383">The hidden biology of wellbeing: A multi-omics analysis across genomic, epigenomic, and transcriptomic layers</a></p>
+<p>나이가 들면서 달라지는 분자 특성이 주관적인 행복감과도 연관돼 보일 수 있다. 여러 종류의 자료를 한꺼번에 분석하면 이런 영향은 얼마나 남을까?</p>
+<p>네덜란드 쌍둥이 등록 연구 참여자 2,320명의 유전체, 후성유전체, 전사체 자료에서 함께 변하는 패턴을 추출했다. 연구진은 이 패턴과 주관적 안녕감 사이의 관련성을 분석하고 나이와 혈구 수, 측정 배치 등을 고려해 다시 추정했다. 처음에는 후성유전체의 차이를 주로 반영한 패턴 하나가 안녕감과 통계적으로 유의한 관련을 보였다. 관련 변수를 보정한 뒤에는 유의성이 사라졌고, 연구진은 초기 연관성의 상당 부분을 나이가 설명한다고 보고했다.</p>
+<p>보정 후 관련성을 뚜렷하게 확인하지 못했다는 결과로 후성유전체와 안녕감 사이의 모든 연관성을 배제할 수는 없다.</p>
+<p class="q"><b>연구 질문</b>가족 단위로 학습 자료와 평가 자료를 나누고 연령대별 표본 비율까지 맞추면 분자 자료를 추가한 모델의 예측 성능은 얼마나 달라질까?</p>
+<h2 id="s2">함께 읽기</h2>
+<p>세포주 연구의 11.6%와 HLA 연구의 98.4%를 읽을 때 각각 한 줄의 표가 무엇을 뜻하는지 그려 보면 좋다. 세포주 연구에서는 연구 한 건을 한 줄에 적는다. HLA 연구에서 장비마다 한 줄씩 쓰면 같은 사람의 시료가 여러 줄을 차지한다. 시료가 많은 연구 하나에서 이름이 잘못됐다면 연구별로 계산한 오류율은 조금만 바뀌어도 시료별 오류율은 크게 달라질 수 있다. 이 차이는 평가표의 평균을 넘어 어떤 모델이 더 우수한지까지 바꿀 수 있다. 실제 순위가 바뀌는지는 같은 예측 결과를 두 방식으로 다시 집계해 보아야 한다.</p>
+<h2 id="s3">후속 연구 설계</h2>
+<p>먼저 공개 세포주 자료에서 연구 식별자와 표기 오류 의심 목록을 연결할 수 있는지 확인한다. 독립적으로 이름을 확인한 평가 자료를 고정하고, 연구 단위로 분리한 학습 자료에서 오류 의심 시료를 뺀 경우와 같은 연구에서 같은 수의 시료를 무작위로 뺀 경우를 비교한다. 두 조건에서 같은 분류기들을 학습한 뒤 시료별 정확도와 연구별 정확도의 단순평균을 모두 보고한다. 연구 단위로 반복 표집해 순위가 뒤집히는 빈도를 추정한다. 의심 시료를 제외한 효과가 무작위 제외 때의 변동 범위에 머물고 집계 방식을 바꿔도 순위가 유지된다면, 표기 오류가 모델 선택을 좌우한다는 가설은 지지를 얻기 어렵다.</p>
+<h2 id="s4">더 읽을 논문</h2>
+<h3 id="p6">1. 항암제 처방 화면에 도입한 유전형 검사 알림</h3>
+<p class="meta">Jazieh KA, Aksu MD, Wright J, et al. / 2026-12-04 / 동료심사 논문</p>
+<p class="meta"><a href="https://doi.org/10.1200/op-26-00841">Supporting Shared Decision Making in DPYD Pharmacogenomic Testing: An Electronic Health Record Alert Implementation Study</a></p>
+<p>메이요클리닉의 단일기관 진료 개선 연구에서 DPYD 검사 완료율은 알림 도입 전 4.9%에서 도입 후 11.6%로 올랐다. 연구진이 측정한 변화는 검사 이행률로, 환자의 부작용이 줄었는지는 별도로 확인해야 한다.</p>
+<h3 id="p7">2. 신약 연구에서 언어모델의 답과 근거를 함께 읽는 평가 도구</h3>
+<p class="meta">Liu T, Jiang S, Zhang F, et al. / 2026-12-01 / 동료심사 논문</p>
+<p class="meta"><a href="https://doi.org/10.1038/s44386-026-00089-8">DrugPlayGround: benchmarking large language models and embeddings for drug discovery</a></p>
+<p>DrugPlayGround 연구진은 약물의 특성과 상호작용에 대한 모델의 답을 평가하고, 그 답을 정당화하는 설명을 분야 전문가와 함께 검토할 수 있도록 과제를 구성했다.</p>
+<h2 id="s5">바이오 연구와 AWS</h2>
+<h3>Nextflow 실행 기록에서 검체 이력 확인</h3>
+<p><a href="https://doi.org/10.64898/2025.12.30.694452">SNAPIE 프리프린트</a>는 개별 연구용 스크립트로 흩어져 있던 분석을 Nextflow로 묶었다. 계산을 다시 할 수 있어도 입력 시료의 이름이 잘못됐다면 같은 오류가 반복된다.</p>
+<p>가상의 시료표와 작업 이력에서 파일, 시료, 실행 번호를 연결한다. 시료 이름이 바뀐 경우와 파일 내용이 바뀐 경우를 각각 찾아본다. 아래 분산 추적 사례에서는 서비스 요청을 표본으로 수집하지만 검체 이력은 전수 보존해야 하는 이유를 토론한다.</p>
+<h3>X-Ray 표본에서 사라진 느린 요청</h3>
+<p class="meta">이전 연구 / <a href="https://research.google/pubs/dapper-a-large-scale-distributed-systems-tracing-infrastructure/">Sigelman 외, Google 기술 보고서, 2010. Dapper 분산 추적</a> / <a href="https://docs.aws.amazon.com/xray/latest/devguide/xray-console-sampling.html">AWS 공식 문서</a></p>
+<p>서비스 세 개를 거친 요청이 늦어졌다면 어느 구간부터 살펴봐야 할까? Dapper 연구진은 요청이 여러 서비스에 남긴 실행 기록을 연결했다. 전체 시스템에 부담을 적게 주기 위해 일부 요청을 골라 추적했다.</p>
+<p>AWS X-Ray도 규칙에 따라 요청을 표본으로 남긴다. 설정한 비율과 실제 수집 비율이 다를 수 있으므로 경로별 전체 요청 수와 추적된 요청 수를 함께 확인한다.</p>
+<h3>가상 자료로 해 볼 실습</h3>
+<p>가상 요청을 자주 쓰는 경로와 드물게 쓰는 경로로 나눈다. 같은 수의 기록을 남길 때 전체 무작위 추출과 경로별 추출이 느린 요청을 각각 얼마나 놓치는지 반복해 센다.</p>
+<p>시료표를 확인하는 드문 요청에 지연이 집중될 때 어느 표본 추출법이 문제 구간을 더 자주 찾아낼까?</p>
+<p class="meta">검색어  Nextflow trace, samplesheet validation, provenance, workflow run RO-Crate, observability</p></main><footer>논문 읽기 노트　 <a href="#top">처음으로</a></footer></body></html>
