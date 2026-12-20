@@ -1,0 +1,105 @@
+<!doctype html><html lang="ko"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>세포를 먼저 어떻게 묶느냐에 따라 달라지는 언어모델의 정확도 | paper-radar</title><style>
+*{box-sizing:border-box}
+:root{color:#152a34;background:#f9f8f3;font:17px/1.85 -apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+body{margin:auto;max-width:810px;padding:0 clamp(18px,5vw,54px) 10vh}
+header{border-top:5px solid #066456;border-bottom:1px solid #cad3ce;display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:.84rem;color:#006557;letter-spacing:.05em}
+header b{font:700 1.42rem Georgia}
+h1,h2,h3{line-height:1.38;letter-spacing:-.035em}
+h1{font:700 clamp(1.7rem,4vw,2.36rem)/1.38 Georgia,'AppleMyungjo',serif;margin:1.25em 0 .55em}
+h2{margin:2.6em 0 .9em;padding-top:1.1em;border-top:2px solid #28413f;font-size:1.24rem;color:#005c51}
+h3{font-size:clamp(1.18rem,3vw,1.48rem);margin:2em 0 .65em;scroll-margin-top:18px}
+h2+h3{margin-top:1em}p{margin:.72em 0}
+a{color:#005e58;text-underline-offset:4px;text-decoration-thickness:1px}
+.meta{color:#51616a;font-size:.85rem;line-height:1.65;word-break:normal}
+.q{background:#e4f1e9;padding:16px 20px;border-left:3px solid #197360}
+.q b{display:block;color:#135e52;font-size:.8rem;margin-bottom:4px}
+nav{display:flex;flex-wrap:wrap;gap:6px 17px;font-size:.84rem;margin:20px 0}
+footer{margin-top:60px;border-top:1px solid #a6bab3;padding:16px 0;font-size:.8rem;color:#526562}
+@media(max-width:640px){:root{font-size:16px}header{font-size:.72rem}nav{gap:5px 12px}}
+@media print{nav{display:none}h2,h3{break-after:avoid}.q{break-inside:avoid}}
+</style>
+<body id="top"><header><b>paper-radar</b><span>2026-W51</span></header>
+<main><h1>세포를 먼저 어떻게 묶느냐에 따라 달라지는 언어모델의 정확도</h1>
+<p class="meta">2026년 12월 14~20일에 수집한 일곱 편을 공개 초록과 서지 정보에 근거해 소개한다. 프리프린트의 날짜는 첫 버전 게시일이다.</p>
+<p>암 조직에서 얻은 세포를 언어모델이 얼마나 정확하게 구분할 수 있을까? CellTypeAgent의 평균 정확도는 기본 군집을 썼을 때 28.8%, 연구진이 정답인 세포 유형을 미리 보고 군집을 만들어 줬을 때 55.5%였다. 새 자료를 분석할 때는 이 정답을 알 수 없다. 이번 주에는 연구자가 평가 전에 어떤 정보를 제공했는지, 그 정보가 없을 때도 같은 결과를 기대할 수 있는지 살펴본다.</p>
+<nav><a href="#s1">논문 다섯 편</a><a href="#s2">함께 읽기</a><a href="#s3">후속 연구 설계</a><a href="#s4">더 읽을 논문</a><a href="#s5">바이오 연구와 AWS</a></nav>
+<h2 id="s1">논문 다섯 편</h2>
+<h3 id="p1">1. 암 조직의 세포 유형을 판별할 때 군집 분석이 미치는 영향</h3>
+<p class="meta">Chu, V.; Secrier, M.; Pan, S. / 2026-12-16 / 미동료심사 프리프린트 / 데이터셋 73개를 이용한 계산 평가(in silico)</p>
+<p class="meta"><a href="https://doi.org/10.64898/2026.12.14.773953">Workflow Design Limits LLM Agent Performance in Cancer Single-Cell RNA Sequencing Annotation</a> · <a href="https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.14.773953">초록과 게시 이력</a></p>
+<p>해석: 한 군집에 여러 유형의 세포가 섞여 있다면, 언어모델이 군집 전체에 붙인 이름만으로는 어느 단계에서 오류가 생겼는지 구분하기 어렵다.</p>
+<p>연구진은 암 14종에서 얻은 데이터셋 73개로 언어모델 에이전트 다섯 개를 평가했다. BioMaster와 Biomni는 직접 군집을 만들었고 나머지 세 모델은 미리 만들어 둔 군집을 받았다. 직접 군집을 만든 두 모델 모두 한 번 분석한 뒤 결과를 살펴보거나 설정을 조정하지 않았다.</p>
+<p>연구진이 정답으로 쓰인 세포 유형 정보를 토대로 군집을 다시 만들어 주자 데이터셋 73개 중 61개에서 정확도가 올랐다. Biomni의 평균 정확도는 0.514에서 0.652로, CellTypeAgent는 0.288에서 0.555로 올랐다.</p>
+<p>해석: 정답을 이용해 군집을 만든 비교에서 앞 단계가 최종 판정에 미치는 영향을 가늠할 수 있다. 새로 수집한 자료에서 정답을 모르는 상태로 군집을 다시 나눠도 이만큼 개선될지는 남은 문제다.</p>
+<p class="q"><b>연구 질문</b>세포 유형의 정답을 가린 채 군집 안에서 발현 양상이 얼마나 다른지 점검하고 군집을 다시 나누면, 드문 세포 유형을 더 정확히 찾아낼 수 있을까?</p>
+<h3 id="p2">2. 통계 분석의 엄밀성과 코드의 재현성이 엇갈린 전자의무기록 연구</h3>
+<p class="meta">Liu, L.; Su, E.; Wu, X.; et al. / 2026-12-15 / 미동료심사 프리프린트 / 기존 전자의무기록을 활용한 코드 평가(후향, 연구 질문 20개)</p>
+<p class="meta"><a href="https://doi.org/10.64898/2026.12.11.26370269">Large Language Models for Statistical Analysis in Electronic Health Record-Based Real-World Evidence Generation</a> · <a href="https://api.biorxiv.org/details/medrxiv/10.64898/2026.12.11.26370269">초록과 게시 이력</a></p>
+<p>언어모델이 통계 분석법을 선택한 이유와 결과의 불확실성을 충실히 설명했다면, 다른 연구자가 그 모델이 작성한 파일을 실행해 같은 결과를 얻을 수 있을까?</p>
+<p>BioStatLLM 연구진은 통계 방법 선택부터 가정 검토, 효과 크기 추정, 불확실성 평가, 시각화와 해석까지 순서대로 지시하는 프롬프트를 만들었다. 전자의무기록 데이터베이스 MIMIC-IV에서 뽑은 연구 질문 20개에 대해 기본 언어모델과 BioStatLLM에 각각 R Markdown 분석 파일을 작성하게 했다.</p>
+<p>연구진은 파일을 실행해 문서를 생성하고 사전에 정한 130점 만점의 평가표로 채점했다. BioStatLLM은 모든 질문에서 통계적 엄밀성과 결과 전달 항목의 점수가 기본 모델보다 높았다. 반면 재현성 점수는 낮았다.</p>
+<p>해석: 초록에서 확인할 수 있는 결과는 평가 항목별 점수의 차이다. 어떤 코드가 실행을 막았는지, 실행에 성공해도 추정값이 달라졌는지까지 구분하려면 오류 내역을 살펴봐야 한다.</p>
+<p class="q"><b>연구 질문</b>모델이 작성한 분석 파일을 새 환경에서 한 번 실행하고 오류 기록을 돌려주면, 통계적 엄밀성을 유지하면서 재실행 성공률을 높일 수 있을까?</p>
+<h3 id="p3">3. 과거 환자의 기록을 함께 읽은 언어모델의 입원 경과 예측</h3>
+<p class="meta">Xu, Z.; Chen, H.; Xu, Q.; et al. / 2026-12-16 / arXiv 공개본, 동료심사 여부 미확인 / 후향, 과제별 입원 기록 4,000건</p>
+<p class="meta"><a href="https://arxiv.org/abs/2612.27409">Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction</a></p>
+<p>검토필요: 저자들은 arXiv에 ICHI 2027 채택이라고 적었다. <a href="https://ichi2027.github.io/ICHI2027/call-for-papers.html">학회가 공지한 일정</a>과 시점이 달라 이 글에서는 arXiv 공개본만 다룬다.</p>
+<p>과거에 비슷한 경과를 보인 환자를 찾아 그 결과를 알려 주면 언어모델의 예측이 달라질 수 있다. 과거 환자의 입원 결과만 알려 주는 경우와 그 결과에 이르기까지의 기록도 보여 주는 경우에 차이가 있을까?</p>
+<p>연구진은 MIMIC-IV에서 입원 기간이 7일 이상인 경우와 처음 24시간의 관찰 이후 중환자실로 옮긴 경우를 예측하는 두 과제를 만들었다. 과제마다 평가용 입원 기록 4,000건을 따로 두고 Gemma와 Nemotron의 가중치를 고정한 채 입력 자료를 바꿨다.</p>
+<p>대상 환자의 기록만 읽을 때보다 비슷한 과거 환자의 기록과 결과를 함께 읽을 때 두 모델 모두 두 과제에서 성능이 좋았다. 중환자실 전실 예측에서 정밀도와 재현율 곡선 아래 면적(AUPRC)은 Gemma가 0.446, Nemotron이 0.419였다. 과거 환자의 결과만 알려 준 조건에 기록까지 더했을 때 얻은 개선 폭은 장기 입원 예측보다 중환자실 전실 예측에서 컸다.</p>
+<p>해석: 한 데이터베이스 안에서 과거 입원 기록을 검색한 후향 평가다. 다른 기관의 기록을 검색할 때도 비슷한 환자를 같은 수준으로 찾아낼 수 있는지는 이 비교로 알기 어렵다.</p>
+<p class="q"><b>연구 질문</b>과거 환자의 입원 결과 분포를 같게 맞춘 뒤에도 진료 경과가 비슷한 환자의 기록이 무작위로 고른 기록보다 예측에 도움이 될까?</p>
+<h3 id="p4">4. 단백질 언어모델의 출력층 선택과 상동 단백질 검색 성능</h3>
+<p class="meta">Wei, T.; Kandathil, S. M.; Buchan, D. W. A.; et al. / 2026-12-17 / 동료심사 논문 / 계산 평가(in silico)</p>
+<p class="meta"><a href="https://doi.org/10.1093/bioinformatics/btag948">TEDlm: domain-centric protein language models for homology, contact, and function prediction</a></p>
+<p>한 단백질의 전체 아미노산 서열에는 여러 도메인과 그 사이를 잇는 구간이 함께 들어 있다. 구조와 진화적 기원이 비슷한 도메인을 찾는 과제라면 도메인 단위로 학습한 모델이 얼마나 유리할까?</p>
+<p>연구진은 도메인 서열로 TEDlm을 학습하고, 구조 모델에서 얻은 아미노산 간 거리 정보도 학습에 활용한 TEDlm3D를 만들었다. 서열 유사성이 낮은 상동 단백질을 찾는 CATH S40 평가에서 매개변수 6억 5천만 개의 TEDlm은 AUROC1이 0.28로, 매개변수 30억 개의 ESM2보다 높았다.</p>
+<p>매개변수 13억 개의 TEDlm3D는 마지막 층의 출력을 쓰면 AUROC1이 0.50이었다. 교차검증으로 출력층을 고르면 0.61로 올라 같은 평가에서 Foldseek가 기록한 0.52를 웃돌았다. 연구진은 여러 단백질 언어모델의 중간층에 구조 정보가 풍부하게 남아 있다고 보고했다.</p>
+<p>해석: TEDlm3D와 Foldseek의 점수 순서가 어느 층을 쓰느냐에 따라 바뀌었다. 새 단백질 계열을 평가할 때도 앞서 고른 층이 유리한지 살펴볼 필요가 있다.</p>
+<p class="q"><b>연구 질문</b>단백질 계열이 겹치지 않도록 층 선택용 자료와 최종 평가 자료를 나누면, 중간층을 골라 얻은 성능 향상이 얼마나 남을까?</p>
+<h3 id="p5">5. 단백질체 분석을 여러 컴퓨터에 나눠 실행했을 때의 시간과 결과</h3>
+<p class="meta">Kotimoole, C. N.; Arefian, M.; McKay, E. C.; et al. / 2026-12-14 / 동료심사 논문 / 질량분석 자료 재분석(in silico)</p>
+<p class="meta"><a href="https://doi.org/10.1021/acs.jproteome.6c00684">Spectronaut-nf: A Nextflow Pipeline for Parallel Processing of DIA Data with Spectronaut</a></p>
+<p>해석: 여러 컴퓨터에 작업을 나눠 맡길 때는 분석 시간과 함께 최종적으로 찾아낸 단백질이 같은지도 확인해야 한다.</p>
+<p>연구진은 Spectronaut의 데이터 비의존적 획득(DIA) 자료 분석을 스펙트럼 라이브러리 생성, 검색, 결과 병합 단계로 나눠 Nextflow로 실행했다. diaPASEF 원자료 72개를 검색하는 데 Spectronaut-nf는 23.77시간, 윈도 워크스테이션은 39.09시간, 리눅스 고성능 컴퓨팅 환경의 단일 노드는 67.04시간이 걸렸다.</p>
+<p>연구진은 실행 환경에 따라 단백질과 펩타이드 식별 결과에 작은 차이가 있었으며 전반적으로 일치했다고 보고했다. 원자료 1,037개로 규모를 늘린 시험도 수행했다.</p>
+<p>해석: 초록만으로는 작업을 나눈 효과와 실행 환경의 영향을 구분하기 어렵다. 전체 작업을 일찍 마쳤더라도 여러 노드가 사용한 계산 시간을 합치면 자원 사용량의 순서가 달라질 수 있다.</p>
+<p class="q"><b>연구 질문</b>총 CPU와 메모리 사용량에 같은 한도를 두고 작업을 나누는 크기만 바꾸면, 단백질 식별 결과를 유지하면서 분석 시간을 얼마나 줄일 수 있을까?</p>
+<h2 id="s2">함께 읽기</h2>
+<p>해석: 첫 번째 연구와 네 번째 연구를 함께 읽으면 모델 점수를 비교하기 전에 확인할 조건이 두 가지 보인다. 세포 유형을 판별하는 모델에는 어떤 세포끼리 묶어 줄지 정해야 했다. 단백질의 상동성을 찾는 모델에서는 어느 층의 출력을 비교할지 골라야 했다.</p>
+<p>해석: 두 연구에서 정답을 활용한 시점에는 차이가 있다. 첫 번째 연구는 평가 대상 세포의 정답을 이용해 군집을 만들었다. 앞 단계의 오류를 줄였을 때 얻을 수 있는 개선 폭을 살피는 비교다. 네 번째 연구는 교차검증으로 출력층을 선택했다. 여기서 확인할 대목은 층을 선택할 때 본 단백질과 최종 평가에 쓰인 단백질이 얼마나 가까운 관계인지다.</p>
+<p>해석: 두 번째 연구와 다섯 번째 연구를 함께 읽으면 재현성을 평가하는 단위도 달라진다. R Markdown 파일이 끝까지 실행되는지, 실행 후 효과 크기와 신뢰구간이 같은지, 여러 컴퓨터에서 찾아낸 단백질 목록이 일치하는지는 각각 따로 기록할 수 있다. 재현성 점수 하나로 합치면 어느 단계부터 손봐야 할지 찾기 어렵다.</p>
+<h2 id="s3">후속 연구 설계</h2>
+<p>해석: 첫 번째 연구를 이어서 정답을 보지 않고 군집을 다시 나누는 과정이 드문 세포 유형의 판별에 도움이 되는지 평가해 본다. 전문가가 세포 유형을 기록해 둔 공개 암 단일세포 데이터셋을 사용한다. 같은 기증자의 세포가 개발용 자료와 평가용 자료에 나뉘어 들어가지 않도록 하고, 최종 평가에 쓸 암종도 미리 떼어 둔다.</p>
+<p>같은 발현 자료에 세 가지 조건을 적용한다. 첫 번째는 처음 만든 군집을 그대로 쓰고, 두 번째는 군집 안의 발현 차이가 큰 경우에만 다시 나눈다. 세 번째는 두 번째 조건과 최종 군집 수가 같아지도록 처음부터 군집 분석의 해상도를 조정한다. 세 번째 비교군을 두면 군집을 더 많이 만든 효과와 다시 나눌 대상을 골라낸 효과를 구분할 수 있다. 언어모델과 프롬프트, 군집별로 보여 주는 유전자 수는 고정한다.</p>
+<p>드문 세포 유형의 기준은 개발용 자료에서 미리 정한다. 주된 지표는 해당 유형별 F1 점수를 같은 비중으로 평균한 값이다. 흔한 세포를 드문 유형으로 잘못 분류한 비율과 전체 세포의 정확도도 함께 기록한다. 기증자별로 세 조건의 점수 차이를 구하고 기증자 단위로 재표집해 신뢰구간을 계산한다.</p>
+<p>선별적으로 군집을 다시 나눈 조건의 F1 점수가 처음 만든 군집을 쓴 조건보다 높아도, 군집 수를 맞춘 세 번째 조건과 차이가 없다면 발현 차이를 점검해 분할 대상을 고르는 과정이 유리하다는 가설은 지지하기 어렵다. 개발 과정에서 보지 않은 암종에서 개선이 사라지는지도 따로 살핀다.</p>
+<h2 id="s4">더 읽을 논문</h2>
+<h3 id="p6">1. 단일세포 RNA 자료에서 유전변이와 RNA 편집을 혼동하는 경우</h3>
+<p class="meta">Wang, W.; Yamamoto, R.; Li, J. J.; et al. / 2026-12-18 / 미동료심사 프리프린트 / 모의 자료 평가(in silico)</p>
+<p class="meta"><a href="https://doi.org/10.64898/2026.12.15.774305">scVarSim enables nucleotide-resolution simulation of single-cell transcriptomes</a> · <a href="https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.15.774305">초록과 게시 이력</a></p>
+<p>연구진은 세포마다 유전변이와 RNA 편집 위치의 정답을 알 수 있는 모의 자료를 만들고 검출법 열 가지를 비교했다. 유전변이를 RNA 편집으로 잘못 판정하거나 그 반대의 오류를 내는 경우가 있었고, 같은 위치를 더 많이 읽어도 혼동이 해소되지 않았다. 공개 초록에서 확인한 모의 자료 평가 결과다.</p>
+<p>해석: 실제 조직에서 두 오류가 각각 얼마나 자주 나타날지는 별도로 확인해야 한다.</p>
+<h3 id="p7">2. 생쥐의 뇌가 노화할 때 전사와 번역에서 나타나는 변화</h3>
+<p class="meta">Tian, J.; Guo, J.; Roy, A. R.; et al. / 2026-12-16 / 동료심사 논문 / 동물 연구(생쥐 뇌 조직)</p>
+<p class="meta"><a href="https://doi.org/10.1038/s41586-026-11434-2">Spatial single-cell transcriptome–translatome co-profiling in the ageing brain</a></p>
+<p>검토필요: <a href="https://www.nature.com/articles/s41586-026-11434-2.pdf">논문의 이해상충 공개문</a>에 관련 특허 출원과 저자의 기업 공동창업 이력이 명시돼 있다.</p>
+<p>연구진은 어린 생쥐와 늙은 생쥐의 뇌 조직에서 RNA의 양과 단백질 번역에 참여하는 RNA를 세포의 위치와 함께 살폈다. 노화에 따른 차이는 전사체보다 번역체에서 더 크게 나타났고 특히 신경세포에서 두드러졌다. 공개 초록에 보고된 생쥐 조직의 비교 결과다.</p>
+<p>해석: 전사체만으로 노화에 따른 변화를 추정했을 때 어떤 세포 유형에서 가장 많은 정보를 놓치는지 살펴볼 만하다.</p>
+<h2 id="s5">바이오 연구와 AWS</h2>
+<h3>단백질체 분석을 다시 실행할 때 남겨야 할 기록</h3>
+<p class="meta">공개 사례 / <a href="https://doi.org/10.1021/acs.jproteome.6c00684">Spectronaut-nf 논문</a> / <a href="https://github.com/BenCollinsLab/Spectronaut-nf">연구진의 Nextflow 코드</a></p>
+<p>Spectronaut-nf 연구진은 여러 실행 환경에서 단백질과 펩타이드 식별 결과를 비교했다. 이 사례를 이어서 같은 연구팀이 몇 달 뒤 분석을 다시 실행할 때 무엇을 기록해 두면 결과가 달라진 원인을 찾을 수 있을지 생각해 봤다.</p>
+<p>해석: 우선 원자료 목록과 파일별 체크섬, 분석 프로그램과 워크플로 버전, 검색에 사용한 라이브러리와 설정을 한 실행 기록에 묶는다. 최종 단백질 목록에 차이가 생기면 라이브러리 생성 단계부터 결과가 달랐는지, 검색 이후 파일을 합칠 때 달라졌는지 비교할 수 있도록 단계별 산출물의 식별 정보도 남긴다.</p>
+<h3>AWS HealthOmics에서 워크플로 버전을 지정하는 방법</h3>
+<p class="meta">AWS 공식 문서 / <a href="https://docs.aws.amazon.com/omics/latest/dev/workflow-versions.html">Workflow versioning in HealthOmics</a></p>
+<p>AWS HealthOmics는 워크플로의 각 버전에 고유한 자원 식별자(ARN)를 부여한다. 실행을 시작할 때 사용할 버전을 지정할 수 있다. 실행 논리에 영향을 주지 않는 일부 설정을 제외하면 생성한 버전의 내용을 바꿀 수 없다.</p>
+<p>해석: 같은 버전을 지정하더라도 분석에 쓰는 입력 파일과 참조 자료가 같은지는 별도로 대조해야 한다. 실행 기록에 워크플로 버전과 입력 자료의 체크섬을 함께 남기면 두 종류의 변경을 구별할 수 있다. Spectronaut-nf 논문의 비교에는 윈도 워크스테이션과 리눅스 고성능 컴퓨팅 환경이 포함됐다. HealthOmics에서 실행했을 때의 성능과 비용은 이 논문으로 추정하기 어렵다.</p>
+<h3>가상 자료로 해 볼 실습</h3>
+<p>가상의 단백질 식별표 여러 개를 합쳐 검체별 목록을 만드는 작업을 준비한다. 첫 실행의 결과를 보관한 뒤 워크플로 버전만 바꾼 경우, 입력 파일 하나만 교체한 경우, 두 가지를 모두 그대로 둔 경우를 만든다. 각 실행에서 처리한 검체 수는 같게 맞춘다.</p>
+<p>실행 기록에 워크플로 버전과 입력 파일, 최종 결과의 체크섬만 남긴 집단과 입력 파일 및 단계별 산출물의 체크섬까지 남긴 집단에 같은 결과표를 준다. 검체별 단백질 목록의 일치율을 구하고, 어떤 단계에서 차이가 생겼는지 검토자가 정확히 찾아낸 비율과 소요 시간을 비교한다. 추가 기록을 만드는 데 든 계산 시간과 저장량도 집계한다. 실제 운영 성능을 측정하기 전 비교 조건을 정해 보는 실습이다.</p>
+<p>질문: 단계별 체크섬을 보관하면 최종 결과와 입력 파일의 체크섬만 보관할 때보다 분석 결과가 달라진 원인을 얼마나 빨리 찾을 수 있을까?</p>
+<p>해석: 지난 호에서 제안한 중간 결과 보관의 비용 기준은 이번에도 판단을 보류한다. 이번 논문은 실행 시간과 식별 결과를 비교했다. 저장과 재시도에 드는 비용은 따로 측정해야 한다.</p>
+<p class="meta">검색어  Nextflow, AWS HealthOmics, workflow versioning, data provenance, reproducibility, checksum</p></main><footer>논문 읽기 노트　 <a href="#top">처음으로</a></footer></body></html>
