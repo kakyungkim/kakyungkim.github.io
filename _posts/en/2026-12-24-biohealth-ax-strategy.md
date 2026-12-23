@@ -109,12 +109,18 @@ Seers introduced mobiCARE for outpatient and screening visits and thync for inpa
 
 ![Wearable ECG monitoring at Seers](/assets/images/posts/biohealth-ax-strategy/biohealth-ax-strategy-12.jpg)
 
-## Biotech experience in the IT industry
+## The AWS healthcare talk and a conversation over coffee
 
-During a break, I asked Minsung Cho whether AWS partners had roles where I could draw on my experience in genomic analysis and clinical services. He gave me two examples of partners working in healthcare.
+The speakers drew on years of experience to explain the decisions they faced when introducing AI and why they made the choices they did. I also appreciated sitting down with people responsible for those decisions at their companies. One issue they were working through was how to set limits on the information employees could share with AI tools they were already using.
 
-Over coffee after the course, I asked the director of K-MELLODDY about career options. He suggested looking at IT companies that serve biotech clients. His advice was to start with the problems those companies are trying to solve for their customers.
+The AWS healthcare session stood out for me. I had run genomic analysis pipelines on AWS. Hearing how service providers tackled problems I knew firsthand made me curious about working with hospitals and research teams from the provider’s side. During a break, I asked Minsung Cho where that experience might be useful. He told me about two AWS partners working in healthcare.
 
-My thanks to both speakers and to the organizers.
+A week later, I met Professor Kim, the director of K-MELLODDY, for coffee. My first question was how a career in IT had led him to head an AI drug discovery program. He started in data communications and moved into data analysis, big data and AI. When university classes went online during the pandemic, he began studying drug discovery a little each day. He now leads K-MELLODDY, a federated learning initiative for drug discovery at the Korea Pharmaceutical and Bio-Pharma Manufacturers Association.
+
+I switched from computer science to life sciences myself. Hearing how he pursued a new interest until he was leading research in the field, I felt I’d found a role model.
+
+I had been looking mostly at AI roles in pharmaceutical and biotech companies. Professor Kim suggested I also consider IT companies that serve biotech clients. They might need someone who understood the problems their customers faced. I thought back to the two companies Minsung had mentioned just days earlier.
+
+I took two days off work to learn how people in healthcare and biotech were using AI. Those two days turned out to be a turning point in my career. My thanks to Minsung and Professor Kim for their advice, to the speakers and fellow participants for sharing their experience, and to the organizers at KOHI.
 
 [The December forum on AI training in biohealth](/en/2026/12/24/biohealth-ai-training/)
