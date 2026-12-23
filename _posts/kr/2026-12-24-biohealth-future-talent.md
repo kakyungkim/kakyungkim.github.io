@@ -3,12 +3,12 @@ layout: single
 published: true
 event_review: true
 title: "2026 바이오헬스 미래인재 포럼과 아카데미 성과교류회, 의사과학자 연구와 기업 실습"
-date: 2026-12-23 09:30:00 +0900
+date: 2026-12-24 00:08:00 +0900
 lang: kr
 ref: biohealth-future-talent
 categories: [Life Science, Research & Community]
 tags: [의료 AI, 의사과학자, 바이오헬스, 임상연구]
-permalink: /kr/2026/12/23/biohealth-future-talent/
+permalink: /kr/2026/12/24/biohealth-future-talent/
 excerpt: "수술 중 조직 검사와 재활 연구, 약물 기록 검토 AI의 누락 건수, 의대와 공대 공동 수업, 기업 실습과 채용 사례를 소개합니다."
 header:
   teaser: /assets/images/posts/biohealth-future-talent/photo-009.jpg
@@ -19,13 +19,14 @@ header:
 
 12월 17일 서울드래곤시티에서 열린 2026 바이오헬스 미래인재 Awards & Forum에 다녀왔습니다. 오전에는 창업팀과 의사과학자들이 진료 중 마주친 문제를 어떻게 연구로 발전시켰는지 소개했습니다. 오후에는 한라홀의 의사과학자 연구 발표와 랑데부홀의 바이오헬스 아카데미 성과교류회가 겹쳐 두 행사장별로 나눠 정리했습니다.
 
+특히 인상 깊었던 발표는 네이버헬스케어 나군호 소장님의 특별강연이었습니다. 네이버 지도에서 방문을 인증할 때 영수증을 읽던 기술이 사내병원에서는 환자의 지난 검진 결과를 정리하는 데 쓰였습니다. 창업 수업에서 기획한 게임을 전향 연구로 이어 간 학생들의 발표와 함께, 익숙한 기술에서 새로운 쓰임을 찾은 과정을 소개합니다. [나군호 소장님 강연 바로 보기](#naver-healthcare)
+
 [![행사장 안내](/assets/images/posts/biohealth-future-talent/photo-009.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/photo-009.jpg)
 *행사장 안내*
 
 ## 수술 중 조직을 확인하는 POCHA Vision
 
 백진우 님은 수술 중 동결절편 검사 결과를 기다리는 데 30~40분이 걸린다는 점에서 출발했습니다. 병리학자 3명이 참여한 비교에서 POCHA Vision 영상과 동결절편 영상의 유사도는 93.3%였습니다. 절제면에 암이 남았을 때 얼마나 잘 찾아내는지는 별도의 평가가 필요합니다.
-
 
 [![수술 중 조직을 확인하는 POCHA Vision](/assets/images/posts/biohealth-future-talent/photo-019.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/photo-019.jpg)
 *수술 중 조직을 확인하는 POCHA Vision*
@@ -34,14 +35,12 @@ header:
 
 임정현 님은 카테터를 밀어 넣을 때 표면이 조직과 마찰하는 문제를 다뤘습니다. 주사기로 압력을 가하면 끝에서부터 소재가 펼쳐져 앞으로 나아갑니다. 연구팀은 삽입에 필요한 힘을 비교했고 향후 요관에도 적용할 계획이라고 합니다.
 
-
 [![Eversio-U의 삽입 방식](/assets/images/posts/biohealth-future-talent/photo-033.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/photo-033.jpg)
 *Eversio-U의 삽입 방식*
 
 ## HairReset에서 체중과 두피 사진을 함께 기록하는 이유
 
 이승희 님은 체중 감량 중 머리카락이 빠지기 시작하면 무엇을 기록하고 언제 진료를 받아야 할지 판단하기 어렵다는 점에 주목했습니다. HairReset은 체중과 탈모 기록, 두피 사진을 4주 단위로 나란히 보여 줍니다. 진료 때 변화 시점을 짚어 보는 용도로 제안했습니다.
-
 
 [![HairReset에서 체중과 두피 사진을 함께 기록하는 이유](/assets/images/posts/biohealth-future-talent/photo-045.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/photo-045.jpg)
 *HairReset에서 체중과 두피 사진을 함께 기록하는 이유*
@@ -50,14 +49,12 @@ header:
 
 연세대 김한상 교수님은 대장암 환자 중 이후 간 전이가 생긴 분들과 그렇지 않은 분들을 나눠 이전 자료를 비교했습니다. 전이를 확인하기 전부터 간에서 어떤 변화가 나타나는지 살펴본 연구입니다. 새 환자의 전이 여부를 얼마나 정확히 예측하는지는 별도로 검증해야 합니다.
 
-
 [![대장암이 간으로 전이되기 전의 변화](/assets/images/posts/biohealth-future-talent/photo-056.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/photo-056.jpg)
 *대장암이 간으로 전이되기 전의 변화*
 
 ## 재활 자전거의 좌우 페달에 실리는 힘
 
 고려대 강성현 교수님은 한쪽 다리에 힘을 더 줘도 자전거 페달이 한 바퀴 돌아간다는 점을 설명하셨습니다. 수술 후 환자 한 분의 좌우 페달에 실린 힘을 따로 그려 보니 회전수만으로 알기 어려운 양쪽 다리의 차이가 드러났습니다.
-
 
 [![재활 자전거의 좌우 페달에 실리는 힘](/assets/images/posts/biohealth-future-talent/photo-066.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/photo-066.jpg)
 *재활 자전거의 좌우 페달에 실리는 힘*
@@ -66,14 +63,12 @@ header:
 
 서울대 최형진 교수님은 음식 자극에 반응하는 행동과 연속혈당 기록을 함께 살펴보셨습니다. 혈당이 변한 시간에 앞서 어떤 상황에서 음식을 먹었는지 확인하면 개인별로 어떤 행동을 바꿔 볼지 구체적으로 상담할 수 있다는 설명이었습니다.
 
-
 [![식사 행동과 연속혈당 기록](/assets/images/posts/biohealth-future-talent/photo-075.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/photo-075.jpg)
 *식사 행동과 연속혈당 기록*
 
 ## 시신경 염증 이후의 시력 손상
 
 성균관대 박경아 교수님은 다발성경화증과 시신경척수염, MOG 항체질환에서 염증 이후에도 시력 손상이 남는 사례를 소개하셨습니다. 병원에서는 환자의 시력 변화를 추적하고 국내외 기초 연구진과 함께 시신경 주변 조직의 변화를 살펴보며 환자마다 경과가 다른 이유를 연구했습니다.
-
 
 [![시신경 염증 이후의 시력 손상](/assets/images/posts/biohealth-future-talent/photo-085.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/photo-085.jpg)
 *시신경 염증 이후의 시력 손상*
@@ -94,14 +89,12 @@ header:
 
 서울대 신채범 님은 췌장암 중입자 치료에서 장내 가스 등으로 장기 주변 상태가 달라지면 같은 계획에서도 선량 분포가 바뀔 수 있다고 설명했습니다. 환자별로 실제 선량이 어떻게 달라질지 비교하는 이유입니다. 별도의 RNA 연구에서는 원하는 구조와 제조 가능성을 함께 고려했습니다.
 
-
 [![췌장암 치료 계획과 환자별 차이](/assets/images/posts/biohealth-future-talent/photo-112.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/photo-112.jpg)
 *췌장암 치료 계획과 환자별 차이*
 
 ## 좌심방 디지털 트윈에서 48.3%의 의미
 
 연세대 안도영 님은 50명의 좌심방 모형 가운데 추가 절제 부위를 찾은 29명을 대상으로 가상 시술을 진행했습니다. 11명의 모형에서 심방세동이 멈췄고 3명은 해당 영역이 줄었습니다. 발표의 반응률 48.3%는 이 두 결과를 합친 14명을 29명으로 나눈 값입니다. 실제 시술 후 재발 여부는 이 수치로 알 수 없습니다.
-
 
 [![좌심방 디지털 트윈에서 48.3%의 의미](/assets/images/posts/biohealth-future-talent/photo-120.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/photo-120.jpg)
 *좌심방 디지털 트윈에서 48.3%의 의미*
@@ -114,9 +107,11 @@ header:
 
 연세대 조윤진 님은 괴로운 기억이 미치는 영향을 줄이기 위한 게임을 다른 전공의 동료들과 기획했습니다. 게임을 만든 뒤 참여자의 변화를 어떻게 추적할지 논의하며 전향적 연구로 발전시킨 과정을 공유했습니다.
 
+출발점은 창업 교양 수업이었습니다. 조윤진 님과 다른 학과 학생 4명이 함께 구상한 게임을 연구로 발전시키면서, 게임을 하는 동안 잠시 주의가 다른 곳으로 옮겨 간 것과 이후에 괴로운 기억을 떠올리는 빈도가 달라진 것을 구분할 필요가 생겼습니다. 연구팀은 2023년 7월에 전향 연구를 시작했습니다.
 
-[![TEAM SOOTHING의 게임과 연구 설계](/assets/images/posts/biohealth-future-talent/photo-128.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/photo-128.jpg)
-*TEAM SOOTHING의 게임과 연구 설계*
+[![TEAM SOOTHING의 연구 절차와 게임 참여 장면](/assets/images/posts/biohealth-future-talent/scene-133351.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/scene-133351.jpg)
+
+[COMEUP에서 만난 학생 창업팀](/kr/2026/12/24/comeup-2026/) 중에는 소비자 전시회에서 제품을 바로 구매하고 싶다는 고객을 만난 팀도 있었습니다. 마노아가 전시회에서 확인한 것은 구매 의사였고, TEAM SOOTHING이 게임을 만든 뒤 확인하고자 한 것은 참여자의 기억에 생긴 변화였습니다.
 
 ## 비만대사수술 전 지표와 수술 후 체중 변화
 
@@ -125,7 +120,6 @@ header:
 ## 눈의 움직임으로 측정하는 전정안반사
 
 고려대 김정환 님은 머리를 돌릴 때 시선을 유지하기 위해 눈이 반대 방향으로 움직이는 전정안반사를 설명했습니다. 제브라피시의 반응을 영상으로 기록해 자극에 따라 눈이 어떻게 움직이는지 정량적으로 비교했습니다.
-
 
 [![눈의 움직임으로 측정하는 전정안반사](/assets/images/posts/biohealth-future-talent/photo-131.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/photo-131.jpg)
 *눈의 움직임으로 측정하는 전정안반사*
@@ -138,10 +132,13 @@ header:
 
 고려대 윤호진 님은 언어 모델에 신경전도검사표를 통째로 맡겼을 때 수치 비교에서 오류가 발생했다고 설명했습니다. 연구팀은 규칙에 따라 수치를 비교해 정해진 양식으로 판독문을 만든 뒤 판독문에서 진단 결론을 도출하는 일만 언어 모델에 맡겼습니다. 여러 병원 자료로 평가할 때는 전체 성능과 질환별 성능을 따로 살폈습니다.
 
+뒤이어 소개한 길랭바레증후군 연구에서는 첫 신경전도검사로 질환의 아형을 구분할 수 있는지 살펴봤습니다. 연구팀은 어떤 신경의 어떤 측정값이 분류에 크게 작용했는지 확인해 임상의가 예상한 소견과 대조했습니다. 앞서 판독문을 작성할 때와 달리 여기서는 초기 검사에서 얻을 수 있는 정보가 연구의 초점이었습니다.
+
+여러 병원의 검사표를 모으는 과정에서는 같은 검사를 해도 장비에 따라 결과를 저장하는 방식이 달랐다고 합니다. 한 병원 자료에서만 특정 항목이 비어 있다면 실제 검사를 하지 않았는지, 장비가 다른 칸에 값을 기록했는지에 따라 해석이 달라집니다.
+
 ## 병원과 집에서 확인하는 노쇠의 변화
 
 성균관대 지성환 님은 병원에서 촬영한 흉부 엑스선으로 노쇠를 평가하는 연구와 집에서 자동전화로 상태를 확인하는 방법을 소개했습니다. 매일 답변을 받으면 다음 내원일까지 기다리지 않고 평소와 달라진 점을 파악할 수 있다는 제안입니다.
-
 
 [![병원과 집에서 확인하는 노쇠의 변화](/assets/images/posts/biohealth-future-talent/photo-138.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/photo-138.jpg)
 *병원과 집에서 확인하는 노쇠의 변화*
@@ -158,7 +155,6 @@ header:
 
 서울대 SNU AI MED는 의료 AI 기초 소양과 실무, 공동 연구로 교육을 세 단계로 나눴습니다. 의대생은 데이터 분석과 계산 방법을 배우고 공대생은 임상 문제를 정의하고 현장에서 검증하는 경험을 쌓습니다. 발표에서 소개한 39학점 과정은 2027년 운영을 목표로 준비하고 있습니다.
 
-
 [![서울대 SNU AI MED의 의대와 공대 공동 교육과정](/assets/images/posts/biohealth-future-talent/photo-153.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/photo-153.jpg)
 *서울대 SNU AI MED의 의대와 공대 공동 교육과정*
 
@@ -172,14 +168,12 @@ GC녹십자 조연서 님은 공정 개발 실습을 마친 뒤 품질보증 업
 
 교육생 80명 중 셀트리온 자체 채용은 14명으로 보고됐습니다. 취업 연계 40명과 일부 겹칠 수 있어 두 수치를 합산하지 않았습니다.
 
-
 [![셀트리온 Cell-On의 실습과 금요일 수업](/assets/images/posts/biohealth-future-talent/photo-157.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/photo-157.jpg)
 *셀트리온 Cell-On의 실습과 금요일 수업*
 
 ## 충북바이오산학융합원과 참여 기업의 직무 설계
 
 충북바이오산학융합원 여대웅 님은 여러 기업과 교육생이 맡을 업무를 먼저 정한 뒤 실습과 프로젝트를 설계했다고 합니다. 참여 기업에서는 실습 중 지원자의 역량을 확인하고 사내 교육 내용도 돌아볼 수 있었다는 의견을 전했습니다. 올해 교육생 117명 중 발표 당시 수료자는 45명이고 72명은 교육 중이었습니다.
-
 
 [![충북바이오산학융합원과 참여 기업의 직무 설계](/assets/images/posts/biohealth-future-talent/photo-162.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/photo-162.jpg)
 *충북바이오산학융합원과 참여 기업의 직무 설계*
@@ -188,18 +182,50 @@ GC녹십자 조연서 님은 공정 개발 실습을 마친 뒤 품질보증 업
 
 질의응답에서는 실습 이후 셀트리온 입사 지원을 어떻게 준비하면 좋을지 질문이 나왔습니다. 답변에서는 후속 교육과 현장 경험을 이어 가는 방법을 다뤘습니다. 품질 분야 과정은 당시 계획 단계였습니다.
 
+질문하신 분은 이미 세포치료제와 유전자치료제 공정 개발 교육을 받은 상태였습니다. 답변에서는 배양과 정제, 완제 공정을 배운 뒤 실제 작업을 경험할 기회를 넓혀 보라고 권했습니다.
+
+<span id="naver-healthcare"></span>
+
 ## 네이버헬스케어 나군호 소장의 AI와 전문가 교육 강연
 
 네이버헬스케어 나군호 소장님은 신진서 기사를 비롯한 바둑 기사들이 AI가 선택한 수를 복기하는 과정을 예로 드셨습니다. 진료에서는 방문 전에 AI가 증상을 미리 물어 정리해 두면 의료진이 같은 질문을 반복하는 시간을 줄이고 추가로 확인할 내용에 집중할 수 있다고 설명하셨습니다.
 
-
 [![네이버헬스케어 나군호 소장의 AI와 전문가 교육 강연](/assets/images/posts/biohealth-future-talent/photo-168.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/photo-168.jpg)
 *네이버헬스케어 나군호 소장의 AI와 전문가 교육 강연*
+
+### 진료실에서 처음 건네는 질문이 달라졌습니다
+
+네이버 사내병원에서는 환자가 예약할 때 약 30초 동안 질문 3개에 답합니다. 석 달 동안 약을 먹었는데도 증상이 나아지지 않았다고 적어 두면 의사는 진료를 시작하면서 그동안 어떤 약을 먹었는지부터 물어볼 수 있습니다. 환자는 처음부터 같은 설명을 되풀이할 필요가 없습니다. 나 소장님이 달라졌다고 느낀 부분은 진료실에서 오가는 대화의 내용이었습니다.
+
+[![예약할 때 작성한 문진 내용을 진료 전에 확인하는 Smart Survey](/assets/images/posts/biohealth-future-talent/scene-151148.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/scene-151148.jpg)
+
+진료 중에는 CLOVA Note의 음성 인식 기술로 대화를 의무기록으로 정리하는 화면도 보여 주셨습니다. [12월 3일 닥터펜슬 강연](/kr/2026/12/24/biohealth-ai-training/)에서 의사마다 선호하는 기록 양식이 다르다는 이야기를 들었는데, 이번에는 진료 전에 환자가 직접 남긴 정보가 진료 중 대화와 기록으로 이어지는 과정까지 볼 수 있었습니다.
+
+### 네이버 지도에서 영수증을 읽던 기술을 검진표에 적용하다
+
+네이버 지도에서 영수증 사진으로 방문을 인증하면 문자 인식 기술로 상호와 주소를 읽어 지도 정보를 갱신할 수 있습니다. 사내병원에서는 이 기술로 환자가 가져온 검진표 사진을 읽고 과거 검사 결과와 함께 요약해 다음 검진을 상담할 때 참고했습니다.
+
+[![영수증에서 상호와 주소 등 필요한 항목을 구분해 읽는 CLOVA OCR](/assets/images/posts/biohealth-future-talent/scene-151250.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/scene-151250.jpg)
+
+앞서 KMI에서는 여러 검진센터의 검사명과 단위를 맞춰 한 사람의 연도별 변화를 연구할 수 있게 했습니다. 네이버 사내병원 사례에서 제게 특히 와닿았던 점은 환자가 종이로 들고 온 검진표까지 그날의 상담에 활용할 수 있었다는 것입니다.
+
+### 안부 전화에서 복약 확인까지
+
+부산 해운대구에서는 AI 안부 전화를 받은 어르신이 방금 통화한 직원과 이야기를 더 나누고 싶다며 구청에 다시 전화하신 일도 있었다고 합니다. 지난번에 나눈 이야기를 기억하고 들어 줘서 좋았다고 하셨답니다. 이후 구청의 요청으로 식사와 수면, 복약, 외출과 운동 여부까지 대화 중에 확인하도록 바꿨습니다.
+
+[![부산 해운대구에서 시작한 CLOVA CareCall 사례](/assets/images/posts/biohealth-future-talent/scene-151616.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/scene-151616.jpg)
+
+### 의료진이 AI의 오답을 검토한 방식
+
+환자가 얼굴이 푸석푸석하다고 말할 때 어떤 증상을 뜻하는지, 해외 자료에 나온 약을 국내에서도 처방할 수 있는지처럼 언어와 진료 환경이 함께 영향을 미치는 예도 나왔습니다. 네이버와 서울대병원 의료진은 검증용 문제를 만들고 모델이 틀린 답을 함께 검토했습니다. 관련 문헌을 찾고 여러 답을 생성한 뒤 검토를 거쳐 최종 답을 고르는 과정도 보여 주셨습니다.
+
+[![의료법과 신경과, 신장내과 문항을 나눠 비교한 화면](/assets/images/posts/biohealth-future-talent/scene-152051.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/scene-152051.jpg)
+
+강연 첫머리에 바둑 기사들이 AI와 대국을 복기하던 장면을 보여 주신 이유를 이 대목에서 이해할 수 있었습니다. 의료진이 오답을 살펴봐야 모델이 환자의 표현을 잘못 읽었는지, 국내 진료 환경과 맞지 않는 자료를 참고했는지 구분할 수 있기 때문입니다.
 
 ## 어지럼증 문진과 눈의 움직임을 담은 영상
 
 연세대 미래캠퍼스 공태훈 교수님은 어지럼증이 언제 시작돼 얼마나 지속됐고 어떤 상황에서 나타났는지 묻는 과정과 눈의 움직임을 촬영하는 검사를 소개했습니다. 영상을 분석해 눈의 움직임을 정량화하더라도 증상이 나타난 상황은 문진을 통해 파악해야 한다는 점을 두 자료의 차이로 설명하셨습니다.
-
 
 [![어지럼증 문진과 눈의 움직임을 담은 영상](/assets/images/posts/biohealth-future-talent/photo-205.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/photo-205.jpg)
 *어지럼증 문진과 눈의 움직임을 담은 영상*
@@ -208,12 +234,11 @@ GC녹십자 조연서 님은 공정 개발 실습을 마친 뒤 품질보증 업
 
 김태훈 사업단장님은 병원에서 제기한 문제에 맞춰 의사과학자와 공학 연구자를 연결하는 K-MediST 사업을 소개했습니다. 첫해 9개월 동안 논문 59편을 발표했고 그중 57편은 SCIE 학술지에 실렸습니다. 지식재산권 32건은 국내 출원 20건과 등록 4건, 해외 출원 5건과 등록 3건을 합한 수치입니다.
 
-
 [![고려대와 UNIST의 K-MediST 공동연구](/assets/images/posts/biohealth-future-talent/photo-215.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/photo-215.jpg)
 *고려대와 UNIST의 K-MediST 공동연구*
 
-조연서 님의 사례에 특히 공감했습니다. 저도 유전체 데이터를 분석하다 직접 실험에 참여하면서 세포를 어떻게 분리하고 관찰했는지에 따라 분석 기준이 달라지는 이유를 더 잘 이해하게 됐습니다. 유전체 분석을 가르친다면 같은 검체의 실험 기록과 분석 결과를 함께 놓고 어떤 세포를 분석에 포함할지 토론하는 시간을 마련하고 싶습니다.
+저도 유전체 데이터를 주로 분석하다가 세포를 직접 분리하고 관찰하는 과정에 참여하면서, 실험 기록을 읽는 방식이 달라졌습니다. 조연서 님이 실습에서 배운 용어 덕분에 제조기록서를 이해하기 수월했다고 하신 대목에 특히 공감했습니다.
 
 연구와 실무 경험을 나눠 주신 연사분들과 행사를 준비해 주신 분들께 감사드립니다.
 
-함께 읽기 [바이오헬스 AI 교육 성과교류회](/kr/2026/12/23/biohealth-ai-training/)
+함께 읽기 [바이오헬스 AI 교육 성과교류회](/kr/2026/12/24/biohealth-ai-training/)

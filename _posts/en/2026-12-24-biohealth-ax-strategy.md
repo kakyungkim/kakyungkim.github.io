@@ -19,7 +19,7 @@ header:
 
 I attended the Biohealth AX Executive Strategy Program at Hotel PJ in Seoul on August 31 and September 1. The Korea Human Resource Development Institute for Health and Welfare brought together people working in hospitals, pharmaceuticals and medical technology. We spent the first day on the practicalities of introducing AI and the second on evaluating its use in research and patient care.
 
-After the opening remarks, we introduced our work in small groups. Companies could also seek advice on adopting AI after the course. The kinds of data we worked with shaped the questions we brought to the discussion.
+After the opening remarks, we introduced our work in small groups. Companies could also seek advice on adopting AI after the course.
 
 ![Opening session and group discussions](/assets/images/posts/biohealth-ax-strategy/biohealth-ax-strategy-01.jpg)
 
@@ -31,7 +31,7 @@ Minsung Cho of AWS described how Children’s Hospital of Philadelphia used AWS 
 
 Another example asked an agent to compare response rates in a phase 2 lung cancer study and a competitor’s trial. Patients whose tumors shrink on imaging may differ from those whose circulating tumor DNA levels fall. The endpoint and assessment date determine whom the agent counts.
 
-I would put the protocol definition, assessment date and denominator beside each estimate. That would give a reviewer a starting point for deciding whether the trials are comparable.
+I wondered whether showing the response definition, assessment time and number of patients alongside each rate would make it easier to judge whether the trials are comparable.
 
 ![Information an agent needs to interpret a trial endpoint](/assets/images/posts/biohealth-ax-strategy/biohealth-ax-strategy-03.jpg)
 
@@ -39,23 +39,19 @@ I would put the protocol definition, assessment date and denominator beside each
 
 The speaker from Visionary Data walked through the sources a pharmaceutical team consults for a single product. Papers describe its mechanism, approval documents define its indications and dated notices establish reimbursement. Supplying the retrieved documents with their sources lets the team update a notice when coverage changes.
 
-To check an older report, I would still need the version in effect at the time. The speaker suggested testing retrieval on public documents while preparing internal data codes and permissions. A clinical study report review eventually needs both the external criteria and the trial results.
-
-I’d test the search system by changing only the reference date and checking which notice it cites.
+The speaker suggested testing retrieval on public documents while preparing internal data codes and permissions. Reimbursement rules can change, so checking an older report requires the notice in force when it was written.
 
 ![Retrieving company documents](/assets/images/posts/biohealth-ax-strategy/biohealth-ax-strategy-04.jpg)
 
 Tomocube’s fundraising session covered new uses for its label-free cell imaging technology. Passing a technology evaluation still left questions for the listing review.
 
-During due diligence, a company may also need to account for information entered into external AI services. The speaker distinguished public material, contract clauses requiring redaction, and unpublished inventions or raw research data kept out of those services.
+Tomocube’s speaker explained that using an external AI service to review contracts could prompt questions during future due diligence about what had been shared. He distinguished public documents, clauses that could be reviewed after redaction, and unfiled inventions and raw research data kept out of external tools.
 
 ![Tomocube on fundraising](/assets/images/posts/biohealth-ax-strategy/biohealth-ax-strategy-05.jpg)
 
 ## Using screening results at the next visit
 
 The Syntekabio session ranged from searching lab notes and papers to looking up clinical trials. One screening service linked results to a consultation and brought activity records from the intervening months into the next checkup.
-
-I would first measure how many people who received a report booked and completed a consultation. To interpret any change in a later test, I’d also want to know about treatment between visits.
 
 ![AI applications across the industry](/assets/images/posts/biohealth-ax-strategy/biohealth-ax-strategy-06.jpg)
 
@@ -73,7 +69,7 @@ The course recommended documenting the intended use and naming the reviewer up f
 
 The K-MELLODDY session covered regulation in drug discovery and precision medicine, then introduced federated learning. Organizations train a shared model while keeping their records locally.
 
-Having combined genomic results from several hospitals, I’d still want to compare how each site defines a field and which values are missing. I’d also hold out one site at a time and evaluate the model on that site’s data.
+When combining genomic test results from several hospitals, I had to reconcile different ways of recording the same measurement. That experience made me appreciate why shared definitions and units still matter when the data stay at each site.
 
 ![K-MELLODDY and federated learning](/assets/images/posts/biohealth-ax-strategy/biohealth-ax-strategy-08.jpg)
 
@@ -84,8 +80,6 @@ In a session on companies including Recursion, we saw how experimental findings 
 ![Drug discovery and experimental validation](/assets/images/posts/biohealth-ax-strategy/biohealth-ax-strategy-09.jpg)
 
 The discussion turned to where researchers exercise judgment. They can test only a subset of the suggested candidates, so they select some and feed the results into the next round. Even rapid predictions can leave teams waiting on experimental validation.
-
-For research agents, I’d record why a reviewer changed the shortlist and what happened afterward. That would distinguish a candidate the agent missed from one a reviewer set aside for lack of evidence.
 
 ![Selecting a research project](/assets/images/posts/biohealth-ax-strategy/biohealth-ax-strategy-10.jpg)
 
@@ -99,4 +93,4 @@ Seers introduced mobiCARE for outpatient and screening visits and thync for inpa
 
 At the course, Minsung Cho and I talked about healthcare work at IT companies. A later conversation over coffee with the director of K-MELLODDY helped me consider where my biotech experience might be useful. My thanks to both of them and to the organizers.
 
-[The December forum on AI training in biohealth](/en/2026/12/23/biohealth-ai-training/)
+[The December forum on AI training in biohealth](/en/2026/12/24/biohealth-ai-training/)
