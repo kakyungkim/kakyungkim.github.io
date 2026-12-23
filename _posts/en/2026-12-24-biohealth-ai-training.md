@@ -24,7 +24,7 @@ I took the [Biohealth AX Executive Strategy Program](/en/2026/12/24/biohealth-ax
 [![At the venue](/assets/images/posts/biohealth-ai-training/photo-000.jpg){: width="740" }](/assets/images/posts/biohealth-ai-training/photo-000.jpg)
 *At the venue*
 
-## Why clinicians wanted different note formats
+## Individual preferences in clinical notes
 
 The opening speaker described how clinicians wanted different details and ordering in their notes, even for the same consultation. Dr. Pencil allowed clinicians to adapt the output to their usual format. When they started recording also mattered. The speaker’s estimates of how many users might find the tool suitable did not measure adoption or time saved.
 
@@ -37,7 +37,7 @@ The speaker proposed a three-week window for reviewing an AI adoption decision.
 
 [![Professor Kim’s proposed timeline for reviewing an AI tool](/assets/images/posts/biohealth-ai-training/scene-103909.jpg){: width="740" }](/assets/images/posts/biohealth-ai-training/scene-103909.jpg)
 
-## What a company could test in 90 days
+## A 90-day pilot for companies
 
 The Korea Human Resource Development Institute for Health and Welfare reported a target of 210 trainees and 22 responses to a needs assessment. It proposed a 90-day pilot in which companies would choose a task to try at work. The target and the survey responses describe different stages of the program. Neither tells us how many employers subsequently changed a process.
 
@@ -97,12 +97,12 @@ A flag calls for review. It does not tell us whether the reviewer ultimately nee
 
 At the [NAVER Healthcare keynote on December 17](/en/2026/12/24/biohealth-future-talent/#naver-healthcare), I saw a related use of longitudinal records. KMI made them available for research, while NAVER’s in-house clinic used a patient’s past reports to prepare for the next consultation.
 
-## Which sites should follow an amended MRI schedule?
+## Site-specific MRI schedules after a protocol amendment
 
 A proposal from Trial Informatics used a hypothetical change to the window for a follow-up MRI. Before rescheduling a visit, a coordinator needs the effective date and the sites covered by the amendment. The proposed screen placed both versions beside page references and flagged details the source could not establish.
 
-[![Which sites should follow an amended MRI schedule?](/assets/images/posts/biohealth-ai-training/photo-001.jpg){: width="740" }](/assets/images/posts/biohealth-ai-training/photo-001.jpg)
-*Which sites should follow an amended MRI schedule?*
+[![Site-specific MRI schedules after a protocol amendment](/assets/images/posts/biohealth-ai-training/photo-001.jpg){: width="740" }](/assets/images/posts/biohealth-ai-training/photo-001.jpg)
+*Site-specific MRI schedules after a protocol amendment*
 
 Previously acquired images raised another question. If a team reviews a scan again, which protocol version applied when it was acquired? The proposed workflow had a reviewer check the source, update the checklist and record the version and reviewer together.
 

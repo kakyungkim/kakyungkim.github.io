@@ -19,7 +19,9 @@ header:
 
 I attended the Biohealth AX Executive Strategy Program at Hotel PJ in Seoul on August 31 and September 1. The Korea Human Resource Development Institute for Health and Welfare brought together people working in hospitals, pharmaceuticals and medical technology. We spent the first day on the practicalities of introducing AI and the second on evaluating its use in research and patient care.
 
-After the opening remarks, we introduced our work in small groups. Companies could also seek advice on adopting AI after the course.
+At the time, I was studying circulating tumor cells at Cytogen. My group, Group 2, included participants from KMI, DKSH and Samjung, among others. Before the first talk, we discussed how quickly blood samples need to be processed to isolate living tumor cells and how the information needed for diagnosis differs from what helps assess prognosis.
+
+Someone asked a participant how they came to be CTO of a startup developing drugs from natural products. Their co-founder had an idea while producing raw materials and invited them to join the company to turn it into a research project.
 
 ![Opening session and group discussions](/assets/images/posts/biohealth-ax-strategy/biohealth-ax-strategy-01.jpg)
 
@@ -35,15 +37,21 @@ I wondered whether showing the response definition, assessment time and number o
 
 ![Information an agent needs to interpret a trial endpoint](/assets/images/posts/biohealth-ax-strategy/biohealth-ax-strategy-03.jpg)
 
-## Company documents and investor due diligence
+## Assessing the effect of drug reimbursement changes
 
-The speaker from Visionary Data walked through the sources a pharmaceutical team consults for a single product. Papers describe its mechanism, approval documents define its indications and dated notices establish reimbursement. Supplying the retrieved documents with their sources lets the team update a notice when coverage changes.
+The speaker from Visionary Data described how pharmaceutical teams assess the impact of a change in reimbursement. Matching a new notice to a company’s product list by hand and calculating the effect on sales in Excel could take days.
 
-The speaker suggested testing retrieval on public documents while preparing internal data codes and permissions. Reimbursement rules can change, so checking an older report requires the notice in force when it was written.
+He proposed linking individual provisions in each notice to internal product records using product codes. He said this would let staff see which products were affected and estimate the impact on sales the morning a notice was published.
 
 ![Retrieving company documents](/assets/images/posts/biohealth-ax-strategy/biohealth-ax-strategy-04.jpg)
 
-Tomocube’s fundraising session covered new uses for its label-free cell imaging technology. Passing a technology evaluation still left questions for the listing review.
+## Research records and knowledge sharing at Tomocube
+
+Tomocube’s fundraising session covered new uses for its label-free cell imaging technology. What struck me most was the emphasis the CEO placed on keeping lab records. The speaker explained that researchers create a separate page for even the smallest experiment, documenting the sample and what they did with it.
+
+In a demonstration using a fictional diagnostics company, AI turned a 47-minute transcript into meeting minutes and updated the relevant project pages. It then drew on earlier emails and meeting notes to draft a follow-up message.
+
+For me, this is where AI transformation starts. A record of one person’s work becomes a resource the rest of the company can use when they pick up a related task.
 
 Tomocube’s speaker explained that using an external AI service to review contracts could prompt questions during future due diligence about what had been shared. He distinguished public documents, clauses that could be reviewed after redaction, and unfiled inventions and raw research data kept out of external tools.
 
@@ -69,28 +77,42 @@ The course recommended documenting the intended use and naming the reviewer up f
 
 The K-MELLODDY session covered regulation in drug discovery and precision medicine, then introduced federated learning. Organizations train a shared model while keeping their records locally.
 
+An attendee working with medical images asked about privacy and computing costs. The speaker drew on drug discovery, where researchers can compare compact molecular fingerprints to find similar compounds without comparing every structure in full.
+
 When combining genomic test results from several hospitals, I had to reconcile different ways of recording the same measurement. That experience made me appreciate why shared definitions and units still matter when the data stay at each site.
 
 ![K-MELLODDY and federated learning](/assets/images/posts/biohealth-ax-strategy/biohealth-ax-strategy-08.jpg)
 
-## Choosing which predictions to test
+## Drug candidate selection and experimental feedback
 
 In a session on companies including Recursion, we saw how experimental findings inform predictions and how those predictions guide the next experiment. Keeping only successful experiments leaves a team with little information about conditions under which a prediction failed.
 
 ![Drug discovery and experimental validation](/assets/images/posts/biohealth-ax-strategy/biohealth-ax-strategy-09.jpg)
 
-The discussion turned to where researchers exercise judgment. They can test only a subset of the suggested candidates, so they select some and feed the results into the next round. Even rapid predictions can leave teams waiting on experimental validation.
+An attendee asked how to integrate lab experiments into the process of narrowing down drug candidates with AI. The speaker pointed out that researchers can test only a small subset of candidates, generating far less data than is available in public datasets. Continual learning was key so that even a small batch of results can inform the next predictions.
 
 ![Selecting a research project](/assets/images/posts/biohealth-ax-strategy/biohealth-ax-strategy-10.jpg)
 
+## User feedback in research app development
+
 INSILICOX used Claude 3 Haiku on Amazon Bedrock to interpret requests and summarize results. Its server controlled the order of analysis steps. Fixed templates made it hard to combine several analyses. Planning and executing those steps with an agent was a proposed next step.
 
+Asked how users shaped the apps, the speaker described gathering requests from outside labs and drawing on personal experience with gene and protein analysis to suggest improvements to the developers.
+
 ![Connecting a request to an analysis tool](/assets/images/posts/biohealth-ax-strategy/biohealth-ax-strategy-11.jpg)
+
+## Monitoring duration and arrhythmia detection
 
 Seers introduced mobiCARE for outpatient and screening visits and thync for inpatient monitoring. The course materials showed daily and cumulative arrhythmia detections over time. Longer monitoring gives more opportunities to observe intermittent events. Comparing algorithm accuracy would require the same observation window.
 
 ![Wearable ECG monitoring at Seers](/assets/images/posts/biohealth-ax-strategy/biohealth-ax-strategy-12.jpg)
 
-At the course, Minsung Cho and I talked about healthcare work at IT companies. A later conversation over coffee with the director of K-MELLODDY helped me consider where my biotech experience might be useful. My thanks to both of them and to the organizers.
+## Biotech experience in the IT industry
+
+During a break, I asked Minsung Cho whether AWS partners had roles where I could draw on my experience in genomic analysis and clinical services. He gave me two examples of partners working in healthcare.
+
+Over coffee after the course, I asked the director of K-MELLODDY about career options. He suggested looking at IT companies that serve biotech clients. His advice was to start with the problems those companies are trying to solve for their customers.
+
+My thanks to both speakers and to the organizers.
 
 [The December forum on AI training in biohealth](/en/2026/12/24/biohealth-ai-training/)
