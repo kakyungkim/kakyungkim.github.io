@@ -77,7 +77,7 @@ The course recommended documenting the intended use and naming the reviewer up f
 
 The K-MELLODDY session covered regulation in drug discovery and precision medicine, then introduced federated learning. Organizations train a shared model while keeping their records locally.
 
-An attendee working with medical images asked about privacy and computing costs. The speaker drew on drug discovery, where researchers can compare compact molecular fingerprints to find similar compounds without comparing every structure in full.
+Another attendee whose main work was image analysis asked about privacy and computing costs. The speaker drew on drug discovery, where researchers can compare compact molecular fingerprints to find similar compounds without comparing every structure in full.
 
 When combining genomic test results from several hospitals, I had to reconcile different ways of recording the same measurement. That experience made me appreciate why shared definitions and units still matter when the data stay at each site.
 
@@ -89,7 +89,7 @@ In a session on companies including Recursion, we saw how experimental findings 
 
 ![Drug discovery and experimental validation](/assets/images/posts/biohealth-ax-strategy/biohealth-ax-strategy-09.jpg)
 
-An attendee asked how to integrate lab experiments into the process of narrowing down drug candidates with AI. The speaker pointed out that researchers can test only a small subset of candidates, generating far less data than is available in public datasets. Continual learning was key so that even a small batch of results can inform the next predictions.
+I asked how to integrate lab experiments into AI-based drug candidate selection and feed the results back into the model. The speaker explained that researchers can test only a fraction of the candidates, so their experiments yield far less data than public datasets provide. Continual learning lets even a small batch of experimental results inform the next round of predictions.
 
 ![Selecting a research project](/assets/images/posts/biohealth-ax-strategy/biohealth-ax-strategy-10.jpg)
 
@@ -97,7 +97,9 @@ An attendee asked how to integrate lab experiments into the process of narrowing
 
 INSILICOX used Claude 3 Haiku on Amazon Bedrock to interpret requests and summarize results. Its server controlled the order of analysis steps. Fixed templates made it hard to combine several analyses. Planning and executing those steps with an agent was a proposed next step.
 
-Asked how users shaped the apps, the speaker described gathering requests from outside labs and drawing on personal experience with gene and protein analysis to suggest improvements to the developers.
+I asked the INSILICOX speaker how user feedback shaped the apps and whether researchers could transfer data between them. The speaker described passing on requests from outside labs and drawing on personal experience with gene and protein analysis to suggest improvements to the developers.
+
+I also asked how the team checks for AI hallucinations. The speaker said they were considering using papers and databases to reduce errors and would need to keep testing how well that works.
 
 ![Connecting a request to an analysis tool](/assets/images/posts/biohealth-ax-strategy/biohealth-ax-strategy-11.jpg)
 
