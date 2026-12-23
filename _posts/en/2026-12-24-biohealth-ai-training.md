@@ -129,9 +129,13 @@ At Jeonbuk National University Hospital, the speaker taught residents and clinic
 
 After the keynote, I spoke with Professor Kim of Konyang University Hospital about my work in data analysis and what I wanted to do next. He pointed out that AI can help one person take on tasks that once required a team. He also offered advice on potential commercial applications of AI.
 
-It was a pleasure to see familiar faces from the summer program again. The training staff gave me a warm welcome, and lunch gave us time to catch up.
+It was a pleasure to catch up with people I’d met over the summer and enjoy a good meal together. I appreciated the warm welcome from the training staff.
 
 I was particularly struck by the progression from trainee to mentor. Someone who has worked with chest CT scans from several hospitals can tell the next researcher where difficulties arose and how the team handled them. That exchange gives colleagues who never attended the original course a chance to benefit from it.
+
+This summer the organizers gave us “AX 전략 마스터클래스.” At the forum I received “최재붕의 AI 트렌드 2027” and “AI는 어떻게 기업의 무기가 되는가.” Thank you for choosing books so relevant to my work. I look forward to reading them.
+
+[![The two books I received at the December forum](/assets/images/posts/biohealth-ai-training/books-20261203_131948.jpg){: width="430" }](/assets/images/posts/biohealth-ai-training/books-20261203_131948.jpg)
 
 Later that day at [Oracle Clinical Forum Seoul](/en/2026/12/23/oracle-clinical-forum-seoul/), a medical writer showed how to separate actual tests from calculated outcomes in an AI draft. The earlier proposal dealt with deciding which sites should act when a schedule changes.
 

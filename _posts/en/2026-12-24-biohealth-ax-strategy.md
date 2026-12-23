@@ -127,6 +127,10 @@ I studied computer science as an undergraduate and switched to life sciences for
 
 Professor Kim encouraged me to consider IT companies serving biotech clients. He pointed out how useful it can be to understand which tasks take up researchers’ time and where they run into difficulties. After working mainly in genomics and biotech, that advice helped me think more concretely about the work I wanted to do next.
 
+I received a copy of “AX 전략 마스터클래스” at the end of the program. I’m looking forward to comparing the first changes these companies made with the examples we heard from healthcare and biotech teams.
+
+[![Cover of the book I received at the summer program](/assets/images/posts/biohealth-ax-strategy/books-20260901_161052.jpg){: width="360" }](/assets/images/posts/biohealth-ax-strategy/books-20260901_161052.jpg)
+
 I took two days off work to learn how people in healthcare and biotech were using AI. Those two days turned out to be a turning point in my career. My thanks to Minsung and Professor Kim for their advice, to the speakers and fellow participants for sharing their experience, and to the organizers at KOHI.
 
 [The December forum on AI training in biohealth](/en/2026/12/24/biohealth-ai-training/)
