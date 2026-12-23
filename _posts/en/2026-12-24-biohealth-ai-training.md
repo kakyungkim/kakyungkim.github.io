@@ -31,6 +31,8 @@ The opening speaker described how clinicians wanted different details and orderi
 [![Why clinicians wanted different note formats](/assets/images/posts/biohealth-ai-training/photo-002.jpg){: width="740" }](/assets/images/posts/biohealth-ai-training/photo-002.jpg)
 *Why clinicians wanted different note formats*
 
+This reminded me of automating genomic test reports. When an entry is missing, the first step is to distinguish a result that was never available from one that was lost while generating the report.
+
 Professor Kim’s DoctorPencil example made me think about two reasons a clinician might edit a note. If recording starts after the patient has described the main symptom, changing the template won’t recover that information. If the audio is complete but the clinician always rearranges the sections, the template may need adjusting.
 
 The speaker proposed a three-week window for reviewing an AI adoption decision.
@@ -122,6 +124,14 @@ One trainee applied the course to a study predicting lung function from chest CT
 At Jeonbuk National University Hospital, the speaker taught residents and clinicians how to use generative AI at work. He also mentored seven cohorts across four professional courses in 13 sessions.
 
 [![Mentoring across four professional training programs](/assets/images/posts/biohealth-ai-training/scene-122239.jpg){: width="740" }](/assets/images/posts/biohealth-ai-training/scene-122239.jpg)
+
+## Conversations after the keynote and over lunch
+
+After the keynote, I spoke with Professor Kim of Konyang University Hospital about my work in data analysis and what I wanted to do next. He encouraged me to consider starting a business, pointing out that AI lets one person take on tasks that once required a team. His encouragement came at a time when I was weighing my career options.
+
+It was a pleasure to see familiar faces from the summer program again. The training staff gave me a warm welcome, and lunch gave us time to catch up.
+
+I was particularly struck by the progression from trainee to mentor. Someone who has worked with chest CT scans from several hospitals can tell the next researcher where difficulties arose and how the team handled them. That exchange gives colleagues who never attended the original course a chance to benefit from it.
 
 Later that day at [Oracle Clinical Forum Seoul](/en/2026/12/23/oracle-clinical-forum-seoul/), a medical writer showed how to separate actual tests from calculated outcomes in an AI draft. The earlier proposal dealt with deciding which sites should act when a schedule changes.
 
