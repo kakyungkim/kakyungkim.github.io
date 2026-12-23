@@ -127,7 +127,7 @@ At Jeonbuk National University Hospital, the speaker taught residents and clinic
 
 ## Conversations after the keynote and over lunch
 
-After the keynote, I spoke with Professor Kim of Konyang University Hospital about my work in data analysis and what I wanted to do next. He encouraged me to consider starting a business, pointing out that AI lets one person take on tasks that once required a team. His encouragement came at a time when I was weighing my career options.
+After the keynote, I spoke with Professor Kim of Konyang University Hospital about my work in data analysis and what I wanted to do next. He pointed out that AI can help one person take on tasks that once required a team. He also offered advice on potential commercial applications of AI.
 
 It was a pleasure to see familiar faces from the summer program again. The training staff gave me a warm welcome, and lunch gave us time to catch up.
 
