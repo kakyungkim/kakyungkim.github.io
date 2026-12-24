@@ -55,3 +55,5 @@ The team built eight workflows using nf-core templates. One calculated quality m
 For me, the useful distinction was between the cost of processing a sample and the work needed to answer a query about one position. Precomputing shared quality metrics saves research groups from repeating the same aggregation and lets them examine frequency and site quality together.
 
 Thank you to the organizers who selected, subtitled and explained the talk, and to everyone who shared their experience.
+
+I followed up on the question from the room in [a technical guide to AWS Step Functions and Nextflow](/en/2026/12/25/step-functions-nextflow/). A diagram traces the sample sheet through Seqera Platform to the researcher’s files.
