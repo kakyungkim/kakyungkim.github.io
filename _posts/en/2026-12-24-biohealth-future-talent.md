@@ -111,7 +111,7 @@ The team began a prospective study in July 2023. The idea grew out of an entrepr
 
 [![TEAM SOOTHING’s study design and a participant using the game](/assets/images/posts/biohealth-future-talent/scene-133351.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/scene-133351.jpg)
 
-At [COMEUP](/en/2026/12/24/comeup-2026/), Manoa’s founder described visitors who wanted to buy a product on the spot. That exhibition gave Manoa evidence of purchase intent. TEAM SOOTHING needed to follow participants over time to find out whether their experience of distressing memories changed.
+At [COMEUP](/en/2026/12/25/comeup-2026/), Manoa’s founder described visitors who wanted to buy a product on the spot. That exhibition gave Manoa evidence of purchase intent. TEAM SOOTHING needed to follow participants over time to find out whether their experience of distressing memories changed.
 
 ## Metabolic profiles before surgery
 

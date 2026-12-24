@@ -111,7 +111,7 @@ header:
 
 [![TEAM SOOTHING의 연구 절차와 게임 참여 장면](/assets/images/posts/biohealth-future-talent/scene-133351.jpg){: width="740" }](/assets/images/posts/biohealth-future-talent/scene-133351.jpg)
 
-[COMEUP에서 만난 학생 창업팀](/kr/2026/12/24/comeup-2026/) 중에는 소비자 전시회에서 제품을 바로 구매하고 싶다는 고객을 만난 팀도 있었습니다. 마노아가 전시회에서 확인한 것은 구매 의사였고, TEAM SOOTHING이 게임을 만든 뒤 확인하고자 한 것은 참여자의 기억에 생긴 변화였습니다.
+[COMEUP에서 만난 학생 창업팀](/kr/2026/12/25/comeup-2026/) 중에는 소비자 전시회에서 제품을 바로 구매하고 싶다는 고객을 만난 팀도 있었습니다. 마노아가 전시회에서 확인한 것은 구매 의사였고, TEAM SOOTHING이 게임을 만든 뒤 확인하고자 한 것은 참여자의 기억에 생긴 변화였습니다.
 
 ## 비만대사수술 전 지표와 수술 후 체중 변화
 
