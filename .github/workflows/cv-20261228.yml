@@ -1,0 +1,39 @@
+name: CV December 2026
+on:
+  schedule:
+    - cron: '0,18,45 3 28 12 *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency: cv-20261228
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - name: Release at or after 12 noon KST on December 28
+        env:
+          KEY: ${{ secrets.CV_RELEASE_20261228 }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          test "$(date -u +%F)" = 2026-12-28 || exit 0
+          test "$(date -u +%H%M)" -ge 0300 || exit 0
+          test -f .github/cv-20261228.enc || exit 0
+          patch="$RUNNER_TEMP/cv.patch"
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -md sha256 -pass env:KEY -in .github/cv-20261228.enc -out "$patch"
+          echo "d764cb9d9e787c39ce09a04f991f3355977d19601cdefee0d53dd0dce27e51e2  $patch" | sha256sum --check
+          git apply --check "$patch"
+          git apply "$patch"
+          git config user.name kakyungkim
+          git config user.email kakyung.kim@gmail.com
+          git add -- index.html _pages/about-kr.md _pages/about-en.md assets/home/KaKyung-Kim-CV.pdf assets/home/KaKyung-Kim-CV_KR.pdf
+          git rm -- .github/cv-20261228.enc
+          git commit -m '한영 CV와 홈페이지 경력 소개 갱신'
+          git push origin HEAD:main
+          gh workflow run jekyll.yml --ref main
