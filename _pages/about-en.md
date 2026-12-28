@@ -4,7 +4,7 @@ title: "About"
 author_profile: true
 ---
 
-I studied cancer genomes with hospital researchers and led oncology trial analyses for pharmaceutical companies. At Cytogen I ran liquid biopsy services based on circulating tumor cells and deployed an AI model to assist cell review. I also design AI agents for drug development. At FlyGate, I separated drafting from evidence review and tested whether the reviewing agent could detect overinterpretation.
+I work in healthcare business development at NDS (Nongshim). I studied cancer genomes with hospital researchers and led oncology trial analyses for pharmaceutical companies. At Cytogen, I built a single-cell RNA sequencing analysis pipeline for circulating tumor cells and developed and validated an AI model to prioritize cell images for review. I also design AI agents for drug development. At FlyGate, I separated drafting from evidence review and tested whether the reviewing agent could detect overinterpretation.
 
 ## 2026 highlights
 
@@ -26,8 +26,7 @@ in November 2026.
 
 ## Research and development
 
-- Built a model that assists cell image review, deployed it in house, and documented where it
-  applies and where it does not.
+- Evaluated the cell image model using specimen-level cross-validation and documented its intended use and limitations.
 - Designed, built, and ran four internal data tools together with the portal that ties them
   together.
 - Leading two Pseudo Lab projects: AutoBioX, a multi-agent research harness, and Falsify, a benchmark
@@ -44,8 +43,8 @@ I write about methods I use in pathology and genomics, findings I revisit during
 ## Links and contact
 
 - One-page profile: [kakyungkim.github.io](/)
-- English CV: [KaKyung-Kim-CV.pdf](/assets/home/KaKyung-Kim-CV.pdf?v=20261204)
-- Korean CV: [KaKyung-Kim-CV_KR.pdf](/assets/home/KaKyung-Kim-CV_KR.pdf?v=20261204b)
+- English CV: [KaKyung-Kim-CV.pdf](/assets/home/KaKyung-Kim-CV.pdf?v=20261228)
+- Korean CV: [KaKyung-Kim-CV_KR.pdf](/assets/home/KaKyung-Kim-CV_KR.pdf?v=20261228)
 - GitHub: [kakyungkim](https://github.com/kakyungkim)
 - LinkedIn: [kakyungkim](https://www.linkedin.com/in/kakyungkim/)
 - Google Scholar: [profile](https://scholar.google.com/citations?user=jSjoINAAAAAJ)

@@ -4,7 +4,7 @@ title: "소개"
 author_profile: true
 ---
 
-병원 연구진과 암 유전체를 분석하고 제약사의 항암제 임상시험 분석을 이끌었습니다. 싸이토젠에서는 순환종양세포를 이용한 액체생검 서비스를 운영하고 암세포 판독을 돕는 AI 모델을 사내에 배포했습니다. 최근에는 신약개발 연구를 위한 AI 에이전트를 설계합니다. FlyGate에서는 분석 초안을 쓰는 역할과 결론의 근거를 검토하는 역할을 분리하고, 검토 에이전트가 과잉 해석을 찾아내는지 평가했습니다.
+농심NDS에서 헬스케어 사업개발을 맡고 있습니다. 병원 연구진과 암 유전체를 분석하고 제약사의 항암제 임상시험 분석을 이끌었습니다. 싸이토젠에서는 순환종양세포의 단일세포 RNA 분석 파이프라인을 구축하고, 세포 이미지에서 우선 검토할 대상을 선별하는 AI 모델을 개발하고 검증했습니다. 최근에는 신약개발 연구를 위한 AI 에이전트를 설계합니다. FlyGate에서는 분석 초안을 쓰는 역할과 결론의 근거를 검토하는 역할을 분리하고, 검토 에이전트가 과잉 해석을 찾아내는지 평가했습니다.
 
 ## 2026년 주요 성과
 
@@ -23,7 +23,7 @@ FlyGate에서는 NeMo Agent Toolkit과 Nemotron으로 분석 초안을 작성하
 
 ## 연구와 개발 경험
 
-- 세포 이미지 판독을 돕는 모델을 만들어 사내에 배포하고 적용 범위와 한계를 문서로 남겼습니다.
+- 기존 판독 기록으로 학습한 세포 이미지 모델을 검체 단위로 평가하고 적용 범위와 한계를 문서로 남겼습니다.
 - 사내 데이터 도구 네 가지와 통합 포털을 기획하고 구현해 운영했습니다.
 - 가짜연구소에서 AI가 연구 자료 준비와 분석, 원고 검토를 나눠 맡는 AutoBioX와 AI가 논문의 오류를 얼마나 잘 찾는지 평가하는 Falsify를 이끌고 있습니다.
 - 인용 검증을 갖춘 LLM 변이 해석 파이프라인 VeriVar를 11월 14일 춘천 K-BioX Global Bio Innovation
@@ -37,8 +37,8 @@ FlyGate에서는 NeMo Agent Toolkit과 Nemotron으로 분석 초안을 작성하
 ## 링크와 연락처
 
 - 프로필 한 장 요약: [kakyungkim.github.io](/)
-- 국문 이력서: [KaKyung-Kim-CV_KR.pdf](/assets/home/KaKyung-Kim-CV_KR.pdf?v=20261204b)
-- English CV: [KaKyung-Kim-CV.pdf](/assets/home/KaKyung-Kim-CV.pdf?v=20261204)
+- 국문 이력서: [KaKyung-Kim-CV_KR.pdf](/assets/home/KaKyung-Kim-CV_KR.pdf?v=20261228)
+- English CV: [KaKyung-Kim-CV.pdf](/assets/home/KaKyung-Kim-CV.pdf?v=20261228)
 - GitHub: [kakyungkim](https://github.com/kakyungkim)
 - LinkedIn: [kakyungkim](https://www.linkedin.com/in/kakyungkim/)
 - Google Scholar: [프로필](https://scholar.google.com/citations?user=jSjoINAAAAAJ)
