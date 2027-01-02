@@ -10,6 +10,8 @@ categories: [Life Science, Research & Community]
 tags: [Nextflow, Seqera, Genomics, AWS]
 permalink: /en/2026/12/25/nextflow-kr-year-end/
 excerpt: "Notes from Seoul on realigning genomes across programs, counting participants and samples, and the questions behind workflow automation."
+header:
+  og_image: /assets/images/posts/nextflow-kr-year-end/og.jpg
 ---
 {% include lang-switch.html %}
 

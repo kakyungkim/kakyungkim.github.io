@@ -10,6 +10,8 @@ categories: [Life Science, Research & Community]
 tags: [Nextflow, Seqera, Genomics, AWS]
 permalink: /kr/2026/12/25/nextflow-kr-year-end/
 excerpt: "여러 연구사업의 유전체를 같은 조건에서 다시 분석한 이유와 13만 명이 넘는 참여자의 변이를 비교하는 방법, 서울 밋업에서 오간 질문을 정리했습니다."
+header:
+  og_image: /assets/images/posts/nextflow-kr-year-end/og.jpg
 ---
 {% include lang-switch.html %}
 

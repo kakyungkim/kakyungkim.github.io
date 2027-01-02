@@ -10,6 +10,8 @@ categories: [Life Science, Research & Community]
 tags: [AWS, Upstage, AI Agents, Document AI]
 permalink: /en/2026/12/25/aws-upstage-year-end/
 excerpt: "Four talks on document recognition, search feedback, usage accounting and access controls, with an example from research review."
+header:
+  og_image: /assets/images/posts/aws-upstage-year-end/og.jpg
 ---
 {% include lang-switch.html %}
 

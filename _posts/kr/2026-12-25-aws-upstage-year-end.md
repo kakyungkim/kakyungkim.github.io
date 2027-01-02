@@ -10,6 +10,8 @@ categories: [Life Science, Research & Community]
 tags: [AWS, Upstage, AI Agents, Document AI]
 permalink: /kr/2026/12/25/aws-upstage-year-end/
 excerpt: "약제비 영수증 인식, 다음의 검색 답변 평가, KT의 이용료 정산과 AWS의 에이전트 권한 관리를 실제 업무의 단위로 살펴봤습니다."
+header:
+  og_image: /assets/images/posts/aws-upstage-year-end/og.jpg
 ---
 {% include lang-switch.html %}
 
