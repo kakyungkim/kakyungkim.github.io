@@ -1,0 +1,90 @@
+<!doctype html><html lang="ko"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>비교 조건이 어디까지 같았는지에 따라 달라지는 벤치마크의 무게 | paper-radar</title><style>
+*{box-sizing:border-box}
+:root{color:#152a34;background:#f9f8f3;font:17px/1.85 -apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+body{margin:auto;max-width:810px;padding:0 clamp(18px,5vw,54px) 10vh}
+header{border-top:5px solid #066456;border-bottom:1px solid #cad3ce;display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:.84rem;color:#006557;letter-spacing:.05em}
+header b{font:700 1.42rem Georgia}
+h1,h2,h3{line-height:1.38;letter-spacing:-.035em}
+h1{font:700 clamp(1.7rem,4vw,2.36rem)/1.38 Georgia,'AppleMyungjo',serif;margin:1.25em 0 .55em}
+h2{margin:2.6em 0 .9em;padding-top:1.1em;border-top:2px solid #28413f;font-size:1.24rem;color:#005c51}
+h3{font-size:clamp(1.18rem,3vw,1.48rem);margin:2em 0 .65em;scroll-margin-top:18px}
+h2+h3{margin-top:1em}p{margin:.72em 0}
+a{color:#005e58;text-underline-offset:4px;text-decoration-thickness:1px}
+.meta{color:#51616a;font-size:.85rem;line-height:1.65;word-break:normal}
+.q{background:#e4f1e9;padding:16px 20px;border-left:3px solid #197360}
+.q b{display:block;color:#135e52;font-size:.8rem;margin-bottom:4px}
+nav{display:flex;flex-wrap:wrap;gap:6px 17px;font-size:.84rem;margin:20px 0}
+footer{margin-top:60px;border-top:1px solid #a6bab3;padding:16px 0;font-size:.8rem;color:#526562}
+@media(max-width:640px){:root{font-size:16px}header{font-size:.72rem}nav{gap:5px 12px}}
+@media print{nav{display:none}h2,h3{break-after:avoid}.q{break-inside:avoid}}
+</style>
+<body id="top"><header><b>paper-radar</b><span>2026-W52</span></header>
+<main><h1>비교 조건이 어디까지 같았는지에 따라 달라지는 벤치마크의 무게</h1>
+<p class="meta">2026-12-21부터 2026-12-27까지 수집한 후보에서 일곱 편을 골라 2027-01-03에 정리했다. 이 가운데 한 편(논문 5)은 10월에 처음 게시된 프리프린트의 개정판이다. 논문별 날짜는 원문 페이지에 표시된 게시일이나 출판일이다. 원문 페이지나 공개 서지 기록의 초록과 대조했고, PLOS ONE 논문은 원문 페이지를 발췌로 훑었다. 보충자료까지 전부 읽은 논문은 없다. 읽은 범위는 논문마다 적었다.</p>
+<p>같은 표준 시료 HG002를 쓴 두 평가의 비교 조건은 서로 달랐다. 미동료심사 프리프린트인 Pan4NGS는 30배 커버리지에서 BWA-MEM과 DeepVariant 조합보다 단일염기 오류를 25%, 짧은 삽입결실 오류를 13% 줄였다고 보고했다. 구조변이 사건 검출의 평균 F1 74.8%(PanGenie와 CPC2 핵심 패널) 대 53.6%(GraphTyper2)는 도구뿐 아니라 기준 조립본, 패널, 시퀀싱 실행도 서로 달랐던 비교였다. 반면 Leduc 연구진은 네 가지 시퀀싱 기술을 같은 시료로 비교하면서 세 기술은 5배부터 30배까지 같은 깊이로 낮춰 보았고, ICLR만 30.87배로 분석했다. 이번 주에는 논문이 보고한 점수가 어떤 기준과 어떤 조건에서 나온 값인지 나눠 읽었다.</p>
+<nav><a href="#s1">논문 다섯 편</a><a href="#s2">함께 읽기</a><a href="#s3">후속 연구 설계</a><a href="#s4">더 읽을 논문</a><a href="#s5">바이오 연구와 AWS</a></nav>
+<h2 id="s1">논문 다섯 편</h2>
+<h3 id="p1">1. 판게놈 기준을 쓰는 Nextflow 분석 파이프라인과 비교 조건</h3>
+<p class="meta">Chai, Y.; Tang, X.; Yang, Z.; et al. / 2026-12-22 / 미동료심사 프리프린트</p>
+<p class="meta"><a href="https://doi.org/10.64898/2026.12.21.775863">Pan4NGS: A pangenome-guided framework for germline and somatic variant analysis from short-read whole-genome sequencing</a> / <a href="https://github.com/Shuhua-Group/Pan4NGS">코드</a></p>
+<p>사람의 염기서열을 하나의 선형 기준 유전체에 맞추면 기준과 다른 서열을 가진 사람의 변이를 놓치기 쉽다. 이것을 기준 편향이라고 한다. 판게놈은 여러 사람의 서열을 그래프로 묶은 기준이다. 다만 일상적으로 쓰려면 재현할 수 있는 실행 절차가 필요하다.</p>
+<p>연구진은 Nextflow로 Pan4NGS를 만들었다. 시료마다 판독 정보로 개인별 그래프를 만들고, 그래프 정렬과 딥러닝 기반 소규모 변이 호출을 수행한다. 구조변이는 시료별 패널을 대상으로 정렬 없이 유전형을 판정한다. 입력은 FASTQ, BAM, CRAM을 받는다. Genome in a Bottle의 HG002를 30배 커버리지로 평가했을 때 단일염기 변이의 F1은 99.21%, 짧은 삽입결실은 96.28%였다. BWA-MEM과 DeepVariant 조합보다 오류가 각각 25%와 13% 적었다. 구조변이 사건 검출에서는 PanGenie와 CPC2 핵심 패널의 평균 F1이 74.8%, GraphTyper2는 53.6%였다. 초록은 이 비교에서 기준 조립본, 패널, 시퀀싱 실행이 워크플로마다 달랐다고 밝힌다. 교신저자는 Fudan University의 Shuhua Xu로 표기돼 있다. 코드는 GitHub에 공개돼 있다. 읽은 범위는 bioRxiv 초록, 공식 서버 기록, 저장소 README이며 본문은 읽지 못했다. 미제공: 읽은 범위에서 실행 시간과 계산 비용이 없었다. (in silico)</p>
+<p>해석: 구조변이 격차 21.2%포인트에는 도구의 효과와 기준 조립본 및 패널의 효과가 섞여 있어, 이 초록만으로는 도구 효과를 따로 나눌 수 없다. 한 시료의 한 커버리지에서 얻은 값이기도 하다.</p>
+<p class="q"><b>연구 질문</b>기준 조립본과 패널, 시퀀싱 실행을 모두 같게 맞추면 구조변이 F1의 격차는 얼마나 남고, 그때 시료당 실행 비용은 얼마일까?</p>
+<h3 id="p2">2. 환자 기록에서 언어모델이 빠뜨린 사실을 세는 자동 벤치마크</h3>
+<p class="meta">Fleming, S.; Beniwal, A.; Bhave, S.; et al. / 2026-12-24 / 미동료심사 프리프린트</p>
+<p class="meta"><a href="https://arxiv.org/abs/2612.40628">Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records</a> / <a href="https://github.com/frieslab-stanford/blindspot">코드 저장소(2027-01-03 확인 시 코드 공개 예정)</a></p>
+<p>환자의 여러 해에 걸친 전자의무기록을 보고 답할 때 언어모델이 중요한 과거력을 빼먹을 수 있다. 이 누락 오류를 재려면 임상의가 응답을 전체 기록과 일일이 대조해야 해서 비용이 크다.</p>
+<p>BlindSpot은 비식별 환자 타임라인 137건에서 합성 지시문 640개와 누락을 찾는 채점 기준을 자동으로 만든다. 벤치마크를 만드는 비용은 지시문 하나에 2.81달러였다. 연구진은 이 자동 벤치마크로 18개 모델의 순위를 매기고, 임상의 세 명이 AI 도구의 도움을 받아 채점 기준을 만든 37개 지시문 벤치마크의 순위와 비교했다. 모델은 전체 기록 대신, 채점에 필요한 근거를 모두 담아 최대 9만 5,000토큰으로 구성한 발췌본을 읽었다. 근거만으로 이 한도를 넘는 지시문 38개는 제외했다. 여기서 누락은 응답이 인용한 기록 항목이 채점 기준이 요구하는 근거를 채우지 못한 경우다. LLM 판정기(GPT-6 Luna)가 인용을 보고 채점했고, 응답에 실패한 경우는 모든 기준을 놓친 것으로 계산했다. 임상의 벤치마크(37개 지시문) 순위와의 스피어만 상관은, 자동 벤치마크를 137건 전체로 매기면 0.95(95% 구간 0.82에서 0.96), 공유한 37건으로 좁히면 0.92(0.80에서 0.95)였다. 여러 시점이나 사실을 종합해야 하는 지시문(오즈비 1.43), 프롬프트가 두 배로 길어질 때(오즈비 1.59), 필요한 근거가 프롬프트 가운데 3분의 1에서 시작할 때(오즈비 1.26) 누락이 많았다. 완료된 응답에서 누락의 74.0%는 필요한 사실이 본문과 인용 모두에 없었고, 21.8%는 본문에 사실을 맞게 썼지만 인용이 부족한 경우였다. 자동 벤치마크에서 가장 나은 모델은 Claude Opus 5.5로, 지시문당 누락이 0.47건이었다. 같은 자동 벤치마크에서 Claude Haiku 5.5는 지시문당 누락 1.40건에 지시문 1,000건당 추론 비용 13.63달러였고, Claude Opus 5.5는 0.47건에 538.68달러로 비용이 약 40배였다(Bedrock 정가 기준, 채점 비용 제외). 읽은 범위는 후보 초록, arXiv 초록 페이지, 본문 HTML의 앞쪽 절반 정도와 보충표 S7이다. (후향, 비식별 기록 137건, in silico)</p>
+<p>해석: 순위가 임상의 벤치마크와 일치한다는 것은 모델의 상대적 순서가 비슷하다는 뜻이다. 모델의 절대 누락률이 임상의 판정과 같다는 뜻은 아니다. 이 누락 수치에는 전체 기록에서 근거를 찾아내는 단계의 실패가 반영되지 않는다. 임상의 기준 벤치마크는 37개 지시문으로 작다. 검토필요: arXiv 서지에 오른 저자 일곱 명 중 여섯 명의 소속이 기업(SmarterDx, Sprinter Health)으로 표기돼 있다. 읽은 범위에서 이해상충 공개 문구는 찾지 못했다.</p>
+<p class="q"><b>연구 질문</b>같은 환자 기록을 원래 순서 대신 주제별로 재배열해 보여 주면, 프롬프트 가운데에 있는 근거의 누락이 줄어들까?</p>
+<h3 id="p3">3. 같은 표준 시료로 비교한 짧은 판독과 긴 판독의 변이 검출</h3>
+<p class="meta">Leduc, A.; Bachr, A.; Sandron, F.; et al. / 2026-12-22 / 동료심사 논문</p>
+<p class="meta"><a href="https://doi.org/10.1371/journal.pone.0363564">Unraveling the potential of short and long read sequencing for human genome profiling</a></p>
+<p>짧은 판독은 비용과 처리량, 정확도에서 전장유전체 분석을 오래 지배해 왔다. 긴 판독 기술이 경쟁력을 갖추면서 어느 기술이 어떤 변이에 강한지를 같은 조건에서 다시 확인해야 한다.</p>
+<p>연구진은 HG002 한 시료로 Illumina 짧은 판독, Illumina Complete Long Reads(ICLR), PacBio HiFi, Oxford Nanopore(ONT)를 비교했다. 각 기술의 변이 검출 성능을 최신 참값 집합에 대고 여러 커버리지에서 평가했다. 단일염기 변이는 모든 기술이 비슷했다. ONT는 삽입결실 정확도가 다른 기술에 뒤처졌다. 구조변이에서는 긴 판독의 F1이 짧은 판독을 크게 앞섰고, ICLR은 중간이었다. 30배 커버리지에서 PacBio와 ONT는 유전체의 80% 넘는 영역을 위상 분리했다. 커버리지는 짧은 판독과 PacBio, ONT를 samtools로 5배부터 30배까지 여러 단계로 낮춰 비교했다. ICLR은 분석 도구(DRAGEN) 안에서 자유롭게 낮출 수 없어 평균 30.87배로 분석했다. 30배로 맞춘 원시 서열은 ENA(PRJEB87691), 모든 커버리지의 변이 호출 파일은 Zenodo(DOI 10.5281/zenodo.15212389)에 공개돼 있다. 읽은 범위는 후보 초록과 PLOS 원문 페이지(약 14만 자 전체를 도구 발췌로 읽음)이며 보충자료는 확인하지 못했다. 미제공: 읽은 범위에서 분석 코드 저장소 진술이 없었다. (표준 시료 HG002 한 명의 시퀀싱 벤치마크)</p>
+<p>해석: ICLR은 다른 기술과 같은 커버리지 곡선 위에서 비교되지 않았다. 중간 성능이라는 결과를 읽을 때 이 조건을 함께 봐야 한다. 표준 시료 한 명의 결과이므로 집단 수준의 일반화는 별도 과제다.</p>
+<p class="q"><b>연구 질문</b>총 염기량을 같게 고정했을 때 깊이를 높이는 쪽과 시료 수를 늘리는 쪽 중 어느 쪽이 구조변이 검출과 위상 분리에 유리할까?</p>
+<h3 id="p4">4. 원래 크기의 4분의 1 이하로 줄인 단일세포 파운데이션 모델</h3>
+<p class="meta">Shi, E.; Xie, Y.; Sun, J.; et al. / 2026-12-21 / 동료심사 논문</p>
+<p class="meta"><a href="https://doi.org/10.1371/journal.pcbi.1015027">scHLC: Exploring the compressibility of single-cell foundation models with heterogeneous low-rank compression</a></p>
+<p>단일세포 파운데이션 모델인 scGPT와 scFoundation은 매개변수가 많아 배포가 부담스럽다. 그 크기가 생물학적 정보를 보존하는 데 꼭 필요한지는 분명하지 않았다.</p>
+<p>scHLC는 큰 가중치 행렬을 작은 행렬 둘의 곱으로 근사하는 저순위 분해를 모델 구성요소마다 다르게 적용한다. 활성화를 반영해 정보를 보존하고, 순위를 적응적으로 배분하며, 일부는 원래 크기로 남긴다. scGPT는 원래 매개변수의 24.20%, scFoundation은 21.28%로 줄었다. 압축한 모델마다 네 과제를 평가했고, 두 모델을 합치면 세포 유형 주석, 배치 통합, 약물 반응 예측, 다중 오믹스 통합, 유전자 섭동 예측의 다섯 과제가 된다. 전 과제에서 주요 지표는 압축 전 모델 대비 scGPT에서 최소 94.13%, scFoundation에서 최소 96.50%를 유지했고(초록의 &quot;at least&quot;), 일부 지표는 오히려 나아졌다. 세포 유형 주석에서는 기존 압축 기준선과 비슷하거나 나았다. 세포 정체성과 집단 구조는 대체로 보존됐지만 세밀한 섭동 반응과 약물별 신호는 순위를 줄일 때 더 민감했다. 교신저자는 Yang Li와 Guohua Wang이다. 읽은 범위는 후보 초록과 PLOS 페이지의 앞쪽(약 13.9만 자 중 앞 10만 자)이다. 페이지에는 교정 전 교정쇄(uncorrected proof)로 표시돼 있다. 미제공: 읽은 범위에서 코드 주소가 없었다. (in silico)</p>
+<p>원문은 표본이 적은 약물 하위 집합이 압축에 더 민감할 수 있다고 적었다. 위의 최저 유지율은 주요 지표의 값이고 하위 집합 값은 따로 봐야 한다. scFoundation의 WZ-1-84(표본 6개)에서 피어슨 상관은 0.9053에서 0.9171로 올랐지만 스피어만 상관은 0.9856에서 0.8857로 낮아졌다. 같은 scFoundation에서 표본이 73개인 저등급 신경교종(LGG) 집합의 스피어만 상관은 0.9081에서 0.9008로 변화가 작았다.</p>
+<p>해석: 주요 지표의 최저 유지율이 높아도 섭동 예측이나 약물 반응에 쓸 모델이라면 그 과제의 지표를 따로 확인해야 한다.</p>
+<p class="q"><b>연구 질문</b>압축 모델과 원래 모델의 요약 지표가 같을 때 두 모델은 같은 세포에서 틀릴까, 아니면 서로 다른 세포에서 틀릴까?</p>
+<h3 id="p5">5. 단백질 변화는 작아 보이지만 스플라이싱을 바꾸는 미스센스 변이</h3>
+<p class="meta">Rintari, M. R.; Chundru, V. K.; Oquendo, C. J.; et al. / 2026-12-21(3판, 첫 게시 2026-10-12) / 미동료심사 프리프린트</p>
+<p class="meta"><a href="https://doi.org/10.64898/2026.10.09.26365070">Investigating the pathogenicity of missense spliceogenic variants using whole-genome sequencing, RNA-sequencing, and proteomics data from population and clinical research cohorts</a> / <a href="https://github.com/MRintari/Missense-Spliceogenic-Variant-Analysis">코드</a></p>
+<p>미스센스 변이는 아미노산 하나를 바꾸는 염기 치환이다. 보통은 단백질이 어떻게 달라지는지를 예측해 해석한다. 그러나 같은 변이가 RNA에서 엑손을 이어 붙이는 스플라이싱을 깨뜨려 병을 일으킬 수도 있다. 연구진은 이것을 미스센스 스플라이싱 변이(MSV)라 부른다.</p>
+<p>연구진은 UK Biobank 약 5만 명의 전장유전체와 혈중 단백체 자료로 약 830만 개의 미스센스 변이를 분석했다. SpliceAI 점수 0.2 이상인 변이는 2.7%였고, 동의 변이의 2.8%와 비슷했다. 이 변이의 57%는 AlphaMissense와 REVEL 점수가 양성 또는 중립 범위(각각 0.34 미만, 0.5 미만)였으며, 고유무질서 영역에서는 85.2%였다. MSV는 해당 단백질의 혈중 농도 감소와 연관됐고 그 폭은 기능소실 예측 변이에 가까웠다. 새 은닉 스플라이싱 위치가 기존 위치보다 높게 예측된 사건, 특히 조기 틀이동이 생긴 경우에서 단백질 감소가 가장 컸다. 연구진은 임상 코호트에서 의미 불확실 변이 14개를 검증해 강한 병원성 근거를 얻었다고 보고했고, 10만 게놈 프로젝트의 미해결 사례에서 새 후보 변이 두 개를 찾았다. 읽은 범위는 공식 서버 기록, 후보 초록, medRxiv 3판 페이지의 초록과 코드 및 자료 공개 문구다. 본문 결과 절은 읽지 못했다. (후향, 약 50,000명)</p>
+<p>해석: SpliceAI 0.2라는 기준에 따라 비율이 달라질 수 있다. 혈중 단백질 농도가 조직 안의 변화를 그대로 대표하는지도 별도로 확인해야 한다. 이 결과는 임상 해석 지침이 아니다. 검토필요: 2026-10-12에 처음 게시된 프리프린트이며, 이번 호에서 다룬 것은 2026-12-21에 게시된 3판이다. 이전 판과의 차이는 대조하지 않았다. 일부 자료(National Genomic Research Library)는 Genomics England Research Environment에서 승인된 연구자만 쓸 수 있다.</p>
+<p class="q"><b>연구 질문</b>SpliceAI 기준값을 바꿔도 혈중 단백질 감소 순위가 유지되고, 기준값이 낮아질수록 RNA 자료에서 확인되는 스플라이싱 변화의 비율은 어떻게 달라질까?</p>
+<h2 id="s2">함께 읽기</h2>
+<p>해석: 첫 번째와 세 번째 연구는 모두 HG002를 쓰지만 비교 조건이 같지 않다. Pan4NGS의 구조변이 비교는 기준 조립본과 패널, 시퀀싱 실행이 달랐다. Leduc 연구는 세 기술의 커버리지를 맞추었지만 ICLR은 30.87배로 분석했다. 두 연구 모두 참값 집합이 어느 버전인지, 어느 영역을 평가했는지를 확인해야 다른 연구와 수치를 나란히 놓을 수 있다. 두 번째와 네 번째 연구는 요약 점수와 순위 일치가 무엇을 보장하는지를 보여 준다. BlindSpot은 순위가 잘 맞았지만, 순위 일치가 절대 누락률의 일치를 뜻하지는 않는다. Claude Opus 5.5의 지시문당 누락(인용 기준)은 임상의 벤치마크(37개 지시문)에서 0.57건(95% 구간 0.42부터 0.72), 자동 벤치마크 전체(640개)에서 0.47건(0.37부터 0.58), 같은 차트를 공유한 자동 지시문(173개)에서 0.60건(0.38부터 0.84)이었다(보충표 S7). 구간은 겹치지만 겹침만으로 차이 유무를 판정할 수는 없고, 순위 일치만으로 절대 누락률이 같다고 확인되는 것도 아니다. scHLC는 주요 지표의 최저 유지율이 높아도 섭동 반응이 더 민감했다.</p>
+<h2 id="s3">후속 연구 설계</h2>
+<p>후속 연구에서는 첫 번째 연구를 이어서 구조변이 비교의 조건을 통일해 본다. 자료는 Leduc 연구가 ENA에 공개한 30배 HG002 Illumina 짧은 판독 원시 서열을 쓰고 참값 집합과 평가 영역을 하나로 고정한다. 비교군은 세 가지다. 선형 기준 유전체에 BWA-MEM으로 정렬한 뒤 GraphTyper2로 유전형을 판정하는 조합, 판게놈 파이프라인의 기본 설정, 기준 조립본과 구조변이 후보 패널을 첫 비교군에 최대한 맞춘 판게놈 파이프라인이다. 입력 시퀀싱 실행, 참값 집합, 평가 영역은 셋 모두 같게 둔다. 커버리지는 samtools로 낮은 깊이부터 30배까지 반복해서 내리고, 깊이마다 같은 판독 집합을 세 비교군에 공통으로 넣는다. 평가 단위는 염색체와 구조변이 유형과 크기 구간이며, 주된 지표는 유형별 F1이다. 보조 지표는 실패한 실행까지 합친 시료당 실행 시간과 비용이다. 염색체를 단위로 재표집해 세 비교군 사이의 F1 차이에 신뢰구간을 구한다. 세 번째 비교군에서 첫 번째 비교군을 뺀 F1 차이의 신뢰구간 하한이 0 이하이면 판게놈 파이프라인이 구조변이를 더 잘 검출한다는 가설은 지지하기 어렵다. 격차가 커버리지에 따라 달라지는지도 따로 확인한다. 시료가 HG002 한 명이므로 결과는 이 시료의 평가로 한정해 해석한다.</p>
+<h2 id="s4">더 읽을 논문</h2>
+<h3 id="p6">1. Nextflow로 설치하는 시료 뒤바뀜 탐지 도구</h3>
+<p class="meta">Feng, B.; Ye, M.; Han, H.; et al. / 2026-12-22 / 학술지 레터(심사 절차 미확인)</p>
+<p class="meta"><a href="https://doi.org/10.1002/imo2.70169">BioMatch: A data-driven framework for comprehensive sample identification and genetic relationship inference in diploid multi-omics studies</a> / <a href="https://github.com/VonPoo/BioMatch">코드</a> / <a href="https://github.com/VonPoo/biomatch-nf">Nextflow 파이프라인</a></p>
+<p>BioMatch는 FASTQ에는 k-mer 방식을, VCF나 PLINK 형식의 유전형에는 DeepKin 통계 모델을 적용해 시료가 뒤바뀌었는지와 유전적 관계를 추정한다. 63,895개체의 유전체 자료를 토대로 40개 이배체 종의 기준 패널을 제공하고, 한 번 계산한 시료 지문을 데이터베이스에 두고 반복해서 조회하는 방식이다. 설치는 conda를 쓰며, Nextflow 파이프라인은 별도 저장소 biomatch-nf로 제공한다. 돼지 시료의 DNA와 RNA를 짝짓는 평가에서 F1은 DeepKin이 0.9691(264,032쌍), k-mer 방식이 0.9530(705,078쌍)이었다. 두 방법이 비교한 쌍의 수가 달라 이 값으로 우열을 가릴 수는 없다. 검토 범위는 Europe PMC에 공개된 전문이며 보충자료는 읽지 않았다. (in silico)</p>
+<h3 id="p7">2. 수치 주장에 근거 도구를 붙인 코로나19 감시 시스템</h3>
+<p class="meta">Xu, X.; Wang, Y.; Shen, Y.; et al. / 2026-12-25 / 미동료심사 프리프린트</p>
+<p class="meta"><a href="https://doi.org/10.64898/2026.12.17.774799">CoVEvoAgent: linking a quantitative protein language model to traceable LLM reporting for SARS-CoV-2 genomic surveillance</a> / <a href="https://github.com/zjupgx/CoVEvoAgent">코드</a></p>
+<p>연구진은 스파이크 서열 1,740만 개와 심층 돌연변이 스캔 라벨 29,051개로 ESM2 기반 모델을 두 단계로 학습했다. 미세조정 뒤 같은 표적 안의 스피어만 상관은 수용체 결합 0.666, 단백질 발현 0.671, 항체 회피 0.165였다. 보고서 단계에서는 tool-guarded 조건에서 수치 주장의 99.8%가 도구 호출로 추적됐고, 이 조건의 보고서 12건 모두에 필요한 보류(abstention)가 명시됐다. 해석: 추적된다는 것은 수치의 출처를 찾을 수 있다는 뜻이고, 그 수치가 옳다는 뜻은 아니다. 항체 회피 예측의 상관이 낮은 점도 함께 읽어야 한다. 검토 범위는 공개 초록과 공식 서버 기록이며 본문은 읽지 못했다. 코드는 GitHub에 공개돼 있다. 교신저자는 Zhejiang University의 Zhan Zhou로 표기돼 있다. (in silico)</p>
+<h2 id="s5">바이오 연구와 AWS</h2>
+<h3>신뢰연구환경에서 결과를 꺼내기 전의 검사</h3>
+<p class="meta">공개 사례 / <a href="https://doi.org/10.64898/2026.10.09.26365070">Rintari 외 프리프린트</a> / 원전 / <a href="https://hdruk.github.io/TRE/Five-Safe-Framework/SAFE-Outputs">HDR UK TRE 기준, SAFE Outputs</a></p>
+<p>다섯 번째 연구의 일부 자료는 승인된 연구자만 Genomics England Research Environment에서 쓸 수 있다. 신뢰연구환경(TRE)에서는 분석을 환경 안에서 하고, 결과를 밖으로 내보내기 전에 반출 검토를 거친다.</p>
+<p>HDR UK의 TRE 기준은 공개 가능한 결과를 개인이 드러날 위험이 없는(non-disclosive) 출력으로 한정한다. 가능한 곳에서는 출력 검사를 자동화하고, 반복 가능하고 제때 이루어지는 판정 절차를 갖추라고 요구한다. 임계값과 반올림 같은 고정 규칙으로 판정하는 방식과, 공개 위험과 결과의 유용성을 맥락에서 따지는 방식을 구분하며 실제로는 둘을 섞어 쓴다고 설명한다. 같은 페이지는 반출 절차(Airlock)를 시작하고 관리하는 방식으로 이메일, 공유 폴더, 웹 API를 쓰는 임시 구현이 몇 가지 알려져 있지만, TRE 사이에 표준화된 것은 없다고 적었다. AWS 위에서 운영하는 TRE의 반출 성능을 다룬 자료는 이번 호에서 보류한다.</p>
+<h3>HealthOmics에서 Nextflow 실행 기록을 꺼내는 경로</h3>
+<p class="meta">AWS 공식 문서 / <a href="https://docs.aws.amazon.com/omics/latest/dev/workflow-definition-nextflow.html">Nextflow workflow definition specifics</a></p>
+<p>Pan4NGS는 Nextflow 기반이고 BioMatch는 별도 저장소(biomatch-nf)에서 Nextflow 파이프라인을 제공한다. AWS HealthOmics 문서는 Nextflow v25.10 이상에서 nf-schema, nf-core-utils, nf-fgbio, nf-prov 플러그인을 미리 설치해 두며, 실행 중에 다른 플러그인을 받을 수 없고 nextflow.config에 적은 다른 플러그인 버전은 무시한다고 설명한다. v25.10 이상에서 nf-prov의 출처 보고서와 report, timeline, trace, dag 파일은 기본적으로 `/mnt/workflow/output/` 아래에 써야 S3 출력 위치로 내보내진다. 이 경로 밖에 상대경로 `file`만 지정한 보고서는 내보내지 않는다. 예외로 Nextflow v26.10 이상에서는 report, timeline, trace, dag에 상대경로 `directory` 옵션을 쓸 수 있고, 이 파일들도 실행 출력과 함께 내보내진다. 작업이 오류로 끝나면 기본적으로 HealthOmics가 실행 전체를 종료하고, `errorStrategy`를 `retry`로 두면 한 번 재시도하며 `maxRetries`로 횟수를 늘린다. 서비스 오류(5XX)는 Nextflow v23 이상에서 기본 두 번까지 재시도하며, `omicsRetryOn5xx`로 끌 수 있다.</p>
+<p>해석: 재시도 횟수는 시료당 비용에 들어가는 실행 시간에 영향을 줄 수 있다. Pan4NGS와 BioMatch를 HealthOmics에서 실행했을 때의 동작과 검체당 비용은 이 자료로 알 수 없어 보류한다.</p>
+<h3>가상 자료로 해 볼 실습</h3>
+<p>가상의 집계 결과표 30개를 만든다. 일부 표에는 셀 값이 작아 개인이 드러날 수 있는 칸을 정해진 개수만큼 심는다. 고정 임계값 자동 검사만 하는 집단과 자동 검사 뒤 검토자 두 명이 추가로 확인하는 집단에 같은 표를 준다. 심어 둔 위험 칸을 놓친 건수, 위험이 없는 표를 반려한 건수, 표당 검토 시간을 비교한다. 실제 환경의 반출 성능을 재는 것이 아니라 비교 조건을 미리 정해 보는 실습이다.</p>
+<p>질문: 고정 임계값 검사에 사람의 검토를 더하면 놓친 위험 칸이 얼마나 줄고, 잘못 반려하는 표는 얼마나 늘까?</p>
+<p class="meta">검색어  trusted research environment, output checking, airlock, AWS HealthOmics, Nextflow plugins, nf-prov, pangenome, sample swap</p></main><footer>논문 읽기 노트　 <a href="#top">처음으로</a></footer></body></html>
